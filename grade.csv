@@ -16,60 +16,18 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Terça 24/11/2026 (arte EQC)
 # Quarta 25/11/2026 (arte EQC)
 # Quinta 26/11/2026 (arte EQC)
-# Sexta 27/11/2026 (arte EQC)
-27/11/2026;14:30;Saudi Pro League;Al-Ittihad;NEOM;;Band Sports/X Sports;Canal GOAT;
-27/11/2026;14:00;Süper Lig Turca;Alanyaspor;Konyaspor;;;Disney+;
-27/11/2026;14:30;2. Bundesliga;Bochum;Darmstadt 98;;;JP Esportes;
-27/11/2026;14:30;2. Bundesliga;Heidenheim;Nürnberg;;;Romário TV;
-27/11/2026;16:00;2ª Divisão Holandesa;Ajax Jong;Heracles;;;Link Alviverde;
-27/11/2026;16:00;2ª Divisão Holandesa;VVV Venlo;RKC Waalwijk;;;Link Alviverde;
-27/11/2026;16:30;Bundesliga;Werder Bremen;Borussia Mönchengladbach;;SportyNet;CazéTV;11ª rodada
-27/11/2026;16:45;Campeonato Italiano;Venezia;Bologna;;;Disney+;13ª rodada
-27/11/2026;16:45;Campeonato Francês;Brest;Paris FC;;X Sports;CazéTV;12ª rodada
-27/11/2026;17:00;LaLiga;Levante;Racing Santander;;;CazéTV;14ª rodada
-27/11/2026;17:00;Premier League;Nottingham Forest;Chelsea;;ESPN;Disney+;11ª rodada
-27/11/2026;17:00;EFL Championship;Southampton;Middlesbrough;;ESPN 4;Disney+;
-27/11/2026;17:15;Liga Portugal;Marítimo;Nacional da Madeira;;;Disney+;
-27/11/2026;20:00;Brasileirão Série A;Fluminense;Cruzeiro;;SporTV/Premiere;;37ª rodada
-27/11/2026;20:00;Brasileirão Série B;Vila Nova;Atlético-GO;;X Sports/ESPN;Canal GOAT/Disney+;Playoffs - volta (ida 1-1)
-27/11/2026;20:30;Liga Uruguaia;Racing Montevideo;Liverpool Montevideo;;;Disney+;
-27/11/2026;22:00;MLS;Columbus Crew;Inter Miami;;;Apple TV;
-27/11/2026;23:55;MLS;Real Salt Lake;Vancouver Whitecaps;;;Apple TV;
 # Sábado 28/11/2026 (arte EQC)
-28/11/2026;03:00;Campeonato Japonês;Kashima Antlers;Cerezo Osaka;;;Canal Zico 10;
-28/11/2026;03:00;Liga Australiana;Central Coast Mariners;Auckland FC;;;Canal GOL;
 28/11/2026;23:00;Liga Australiana;Wellington Phoenix;Adelaide United;;;Canal GOL;
-28/11/2026;09:00;2. Bundesliga;Dynamo Dresden;St. Pauli;;;JP Esportes;
-28/11/2026;09:00;2. Bundesliga;Hertha Berlin;Karlsruher;;;Canal GOAT;
-28/11/2026;09:00;2. Bundesliga;Holstein Kiel;Kaiserslautern;;;OneFootball;
 28/11/2026;16:30;2. Bundesliga;VfL Osnabrück;Hannover 96;;;OneFootball;
-28/11/2026;09:15;Saudi Pro League;Al-Hazem;Al-Nassr;;X Sports/Band Sports;Canal GOAT;
-28/11/2026;11:20;Saudi Pro League;Al-Ettifaq;Al-Hilal;;SporTV;Canal GOAT;
 28/11/2026;14:30;Saudi Pro League;Al-Ahli;Al-Taawoun;;Band;Canal GOAT;
-28/11/2026;09:30;EFL Championship;Preston North End;Norwich City;;ESPN;Disney+;
-28/11/2026;12:00;EFL Championship;West Bromwich;Bristol City;;ESPN 4;Disney+;
-28/11/2026;10:00;LaLiga;Real Bétis;Rayo Vallecano;;SportyNet;SportyNet;13ª rodada
-28/11/2026;12:15;LaLiga;Málaga;Athletic Bilbao;;;CazéTV;13ª rodada
 28/11/2026;14:30;LaLiga;Elche;Atlético de Madrid;;;CazéTV;13ª rodada
 28/11/2026;17:00;LaLiga;Real Madrid;Alavés;;;CazéTV;13ª rodada
-28/11/2026;10:30;Campeonato Russo;CSKA Moscou;Zenit;;Band Sports/X Sports;;
-28/11/2026;11:00;Campeonato Italiano;Frosinone;Parma;;ESPN 2;Disney+;12ª rodada
-28/11/2026;14:00;Campeonato Italiano;Torino;Lazio;;ESPN 2;Disney+;12ª rodada
 28/11/2026;16:45;Campeonato Italiano;Inter de Milão;Genoa;;ESPN 4;Disney+;12ª rodada
-28/11/2026;11:30;Bundesliga;Hamburgo;Bayern;;SportyNet;SportyNet;11ª rodada
-28/11/2026;11:30;Bundesliga;Köln;Elversberg;;;Canal GOAT;11ª rodada
-28/11/2026;11:30;Bundesliga;Paderborn;Schalke 04;;;OneFootball;11ª rodada
-28/11/2026;11:30;Bundesliga;Mainz 05;Union Berlin;;;OneFootball;11ª rodada
-28/11/2026;12:00;Premier League;Leeds United;Coventry City;;ESPN;Disney+;12ª rodada
-28/11/2026;12:00;Premier League;Manchester United;Brentford;;;CazéTV/Disney+;12ª rodada
 28/11/2026;14:30;Premier League;Ipswich Town;Aston Villa;;ESPN 4;Disney+;12ª rodada
-28/11/2026;13:15;Série B Italiana;Sampdoria;Cremonese;;;SportyNet;
-28/11/2026;13:15;Campeonato Francês;Angers;Lens;;;CazéTV;12ª rodada
 28/11/2026;16:45;Campeonato Francês;PSG;Lorient;;X Sports;CazéTV;12ª rodada
 28/11/2026;16:45;Campeonato Francês;Nice;Troyes;;;CazéTV;12ª rodada
 28/11/2026;16:45;Campeonato Francês;Le Mans;Lille;;;CazéTV;12ª rodada
 28/11/2026;16:45;Campeonato Francês;Le Havre;Strasbourg;;;CazéTV;12ª rodada
-28/11/2026;14:00;Campeonato Suíço;Grasshopper;Basel;;;Canal GOL;
 28/11/2026;14:30;Bundesliga;Stuttgart;Eintracht Frankfurt;;X Sports;SportyNet;11ª rodada
 28/11/2026;14:30;Campeonato Holandês;PSV;Go Ahead Eagles;;;Disney+;
 28/11/2026;14:30;MLS;Charlotte FC;Chicago Fire;;;Apple TV;
@@ -85,3 +43,58 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 28/11/2026;21:00;Brasileirão Série A;Botafogo;Bahia;;SporTV/Premiere;;37ª rodada
 28/11/2026;22:00;Campeonato Mexicano;Atlas;Toluca;;;SportyNet;
 28/11/2026;23:55;Campeonato Mexicano;América-MEX;Monterrey;;;SportyNet;
+# Domingo 29/11/2026 (arte EQC)
+29/11/2026;01:55;Amistoso Feminino;Japão;Brasil;Globo;SporTV;ge tv;
+29/11/2026;08:30;Campeonato Italiano;Udinese;Fiorentina;;;Disney+;13ª rodada
+29/11/2026;11:00;Campeonato Italiano;Sassuolo;Napoli;;SportyNet;SportyNet/Disney+;13ª rodada
+29/11/2026;14:00;Campeonato Italiano;Roma;Monza;;SportyNet;SportyNet/Disney+;13ª rodada
+29/11/2026;16:45;Campeonato Italiano;Como 1907;Juventus;;ESPN 3;Disney+;13ª rodada
+29/11/2026;09:00;EFL Championship;Swansea City;Cardiff City;;;Disney+;
+29/11/2026;09:00;Premier League;Everton;Liverpool;;ESPN;Disney+;12ª rodada
+29/11/2026;11:05;Premier League;Brighton;Newcastle;;;ESPN Brasil/Disney+;12ª rodada
+29/11/2026;11:05;Premier League;Fulham;Bournemouth;;ESPN 4;Disney+;12ª rodada
+29/11/2026;11:05;Premier League;Sunderland;Tottenham;;ESPN;Disney+;12ª rodada
+29/11/2026;11:05;Premier League;Crystal Palace;Hull City;;;Disney+;12ª rodada
+29/11/2026;13:30;Premier League;Arsenal;Manchester City;;ESPN;Disney+;12ª rodada
+29/11/2026;09:00;Campeonato Tcheco;Slavia Praga;Baník Ostrava;;;Canal GOL;
+29/11/2026;14:00;Campeonato Tcheco;Zlín;Sparta Praga;;;Canal GOL;
+29/11/2026;09:15;Campeonato Russo;Rostov;Krasnodar;;Band Sports/X Sports;;
+29/11/2026;11:30;Campeonato Russo;Krylya Sovetov;Dynamo Moscou;;Band Sports;;
+29/11/2026;09:30;2. Bundesliga;Eintracht Braunschweig;Wolfsburg;;;Canal GOAT;
+29/11/2026;09:30;2. Bundesliga;Greuther Fürth;Arminia Bielefeld;;;OneFootball;
+29/11/2026;09:30;2. Bundesliga;Magdeburg;Energie Cottbus;;;OneFootball;
+29/11/2026;10:00;LaLiga;Valencia;Osasuna;;;CazéTV;14ª rodada
+29/11/2026;12:15;LaLiga;Deportivo La Coruña;Barcelona;;;CazéTV;14ª rodada
+29/11/2026;14:30;LaLiga;Celta de Vigo;Villarreal;;;CazéTV;14ª rodada
+29/11/2026;17:00;LaLiga;Real Sociedad;Sevilla;;SportyNet;SportyNet;14ª rodada
+29/11/2026;10:30;Campeonato Holandês;Feyenoord;Ajax;;ESPN 2;Disney+;
+29/11/2026;11:00;Campeonato Francês;Auxerre;Olympique de Marseille;;;CNN Esportes;12ª rodada
+29/11/2026;13:15;Campeonato Francês;Toulouse;Rennes;;;CazéTV;12ª rodada
+29/11/2026;16:45;Campeonato Francês;Lyon;Monaco;;X Sports;CazéTV;12ª rodada
+29/11/2026;11:00;Campeonato Sueco;Västerås;Hammarby;;;Canal GOL;
+29/11/2026;11:30;Bundesliga;Freiburg;RB Leipzig;;SporTV;Canal GOAT;11ª rodada
+29/11/2026;13:30;Bundesliga;Hoffenheim;Augsburg;;;Canal GOAT;11ª rodada
+29/11/2026;15:30;Bundesliga;Borussia Dortmund;Bayer Leverkusen;;SporTV;CazéTV;11ª rodada
+29/11/2026;12:00;Campeonato Belga;Antwerp;Anderlecht;;;DAZN;
+29/11/2026;14:30;Campeonato Belga;Standard Liège;Club Brugge;;;DAZN;
+29/11/2026;12:00;Campeonato Dinamarquês;Copenhague;Midtjylland;;;Canal GOL;
+29/11/2026;13:00;Süper Lig Turca;Fenerbahçe;Erzurumspor;;;Disney+;
+29/11/2026;13:15;Série B Italiana;Sampdoria;Cremonese;;;SportyNet;
+29/11/2026;15:00;Copa Santa Catarina;Joinville;Marcílio Dias;;;Metrópoles Esportes;Final
+29/11/2026;15:00;Carioca Série B2;Serra Macaense;Belford Roxo;;;Cariocão TV;Final
+29/11/2026;16:00;Campeonato Pernambucano;Central;Petrolina;;;TV FPF;1º turno
+29/11/2026;16:00;Campeonato Pernambucano;Íbis;América-PE;;;TV FPF;1º turno
+29/11/2026;16:00;Campeonato Grego;AEK Atenas;PAOK;;;SportyNet;
+29/11/2026;16:00;Brasileirão Série A;Vitória;Santos;Globo;Premiere;ge tv;37ª rodada
+29/11/2026;16:00;Brasileirão Série A;Coritiba;Flamengo;Globo (RJ/PR);Premiere;;37ª rodada
+29/11/2026;18:30;Brasileirão Série A;Corinthians;Grêmio;;;Prime Video;37ª rodada
+29/11/2026;18:30;Brasileirão Série A;Internacional;RB Bragantino;;SporTV/Premiere;;37ª rodada
+29/11/2026;18:30;Brasileirão Série A;Mirassol;Athletico-PR;;Premiere;;37ª rodada
+29/11/2026;19:30;Brasileirão Série A;Atlético-MG;Vasco;;Premiere;;37ª rodada
+29/11/2026;17:00;Copa Paraíba 2026;Serra Branca;Treze;;;Metrópoles Esportes;Final (ida)
+29/11/2026;17:00;Taça Fares Lopes;Icasa;Ceará B;;;Metrópoles Esportes;Semifinal
+29/11/2026;17:00;Campeonato Peruano;Sport Huancayo;Universitário;;;Canal GOL;Semifinal (ida)
+29/11/2026;17:30;Campeonato Português;Porto;Sporting;;;Disney+;
+29/11/2026;19:30;Campeonato Venezuelano;Deportivo Táchira;Carabobo;;;Liga FUTVE;
+29/11/2026;20:30;Campeonato Argentino;Boca Juniors;Gimnasia La Plata;;ESPN;Disney+;Quartas de final
+29/11/2026;23:55;Campeonato Mexicano;Cruz Azul;León;;;SportyNet;Quartas de final (volta)
