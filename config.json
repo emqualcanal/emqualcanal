@@ -118,8 +118,30 @@
     "ea fc",
     "ea sports fc",
     "gameplay",
-    "simulação"
+    "simulação",
+    "aldeia cup",
+    "aldia cup",
+    "kings cup",
+    "kings league",
+    "futebol de areia",
+    "beach soccer",
+    "beach football",
+    "beachsoccer"
   ],
   "gradeUrl": "",
-  "streamingPago": ["Disney+", "Star+", "DAZN", "OneFootball", "HBO Max", "Max", "Prime Video", "Amazon Prime Video", "Paramount+", "Apple TV+", "Apple TV", "Netflix", "Globoplay"]
+  "streamingPago": [
+    "Disney+",
+    "Star+",
+    "DAZN",
+    "OneFootball",
+    "HBO Max",
+    "Max",
+    "Prime Video",
+    "Amazon Prime Video",
+    "Paramount+",
+    "Apple TV+",
+    "Apple TV",
+    "Netflix",
+    "Globoplay"
+  ]
 }
