@@ -11,21 +11,6 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Champions League Feminina: horários e canais conforme informado (17:00 do PSG x Bayern deduzido do texto "simultaneamente"/"enquanto").
 # Quinta-feira, 12/11 (artes EQC)
 # Sexta-feira, 13/11 (artes EQC)
-# Domingo 29/11/2026 (arte EQC)
-29/11/2026;16:45;Campeonato Italiano;Como 1907;Juventus;;ESPN 3;Disney+;13ª rodada
-29/11/2026;17:00;LaLiga;Real Sociedad;Sevilla;;SportyNet;SportyNet;14ª rodada
-29/11/2026;16:45;Campeonato Francês;Lyon;Monaco;;X Sports;CazéTV;12ª rodada
-29/11/2026;18:30;Brasileirão Série A;Corinthians;Grêmio;;;Prime Video;37ª rodada
-29/11/2026;18:30;Brasileirão Série A;Internacional;RB Bragantino;;SporTV/Premiere;;37ª rodada
-29/11/2026;18:30;Brasileirão Série A;Mirassol;Athletico-PR;;Premiere;;37ª rodada
-29/11/2026;19:30;Brasileirão Série A;Atlético-MG;Vasco;;Premiere;;37ª rodada
-29/11/2026;17:00;Copa Paraíba 2026;Serra Branca;Treze;;;Metrópoles Esportes;Final (ida)
-29/11/2026;17:00;Taça Fares Lopes;Icasa;Ceará B;;;Metrópoles Esportes;Semifinal
-29/11/2026;17:00;Campeonato Peruano;Sport Huancayo;Universitário;;;Canal GOL;Semifinal (ida)
-29/11/2026;17:30;Campeonato Português;Porto;Sporting;;;Disney+;
-29/11/2026;19:30;Campeonato Venezuelano;Deportivo Táchira;Carabobo;;;Liga FUTVE;
-29/11/2026;20:30;Campeonato Argentino;Boca Juniors;Gimnasia La Plata;;ESPN;Disney+;Quartas de final
-29/11/2026;23:55;Campeonato Mexicano;Cruz Azul;León;;;SportyNet;Quartas de final (volta)
 # Segunda 30/11/2026 (arte EQC)
 30/11/2026;12:00;Copa do Mundo Sub-17;Brasil;Moçambique;;SporTV 2;CazéTV;16 avos de final
 30/11/2026;13:00;Süper Lig Turca;Göztepe;Trabzonspor;;ESPN 4;Disney+;
@@ -38,3 +23,20 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 30/11/2026;17:15;Campeonato Português;Casa Pia;Braga;;;ESPN Brasil/Disney+;
 30/11/2026;19:00;Taça Fares Lopes;Vila Real;Tirol;;;Metrópoles Esportes;Semifinal
 30/11/2026;20:00;Paulistão Sub-20;Palmeiras;Corinthians;;X Sports;Ulisses TV;Final (volta)
+# Terça 01/12/2026 (arte EQC)
+01/12/2026;12:30;Copa do Mundo Sub-17;França;Uganda;;;CazéTV;
+01/12/2026;14:00;Copa da Alemanha;Stuttgart;Dynamo Dresden;;ESPN 4;Disney+;
+01/12/2026;14:00;Copa da Alemanha;Holstein Kiel;Köln;;;Disney+;
+01/12/2026;16:45;Copa da Alemanha;Bayern;Hertha Berlin;;ESPN;Disney+;
+01/12/2026;16:45;Copa da Alemanha;Borussia M'Gladbach;Darmstadt 98;;;Disney+;
+01/12/2026;15:00;Copa do Rei;Reus FC;Racing Santander;;;Disney+;
+01/12/2026;15:00;Copa do Rei;Antequera;Levante;;;Disney+;
+01/12/2026;17:00;Copa do Rei;CE Europa;Rayo Vallecano;;;Disney+;
+01/12/2026;17:00;Copa do Rei;Numancia;Athletic Bilbao;;;Disney+;
+01/12/2026;17:00;Copa do Rei;Cartagena;Elche;;;Disney+;
+01/12/2026;17:00;Copa do Rei;Gimnástica Torrelavega;Alavés;;;Disney+;
+01/12/2026;17:00;Copa do Rei;Extremadura;Real Bétis;;ESPN 2;Disney+;
+01/12/2026;17:00;Copa da Itália;Inter de Milão;Genoa;;SportyNet;SportyNet;
+01/12/2026;17:00;Premier League;Coventry City;Ipswich Town;;ESPN 4;Disney+;13ª rodada
+01/12/2026;19:00;Concacaf Caribbean Cup;Sando;Violette;;;Disney+;Caribbean Cup
+01/12/2026;21:00;Concacaf Caribbean Cup;Portmore United;Mount Pleasant;;;Disney+;Caribbean Cup
