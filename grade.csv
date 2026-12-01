@@ -11,18 +11,6 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Champions League Feminina: horários e canais conforme informado (17:00 do PSG x Bayern deduzido do texto "simultaneamente"/"enquanto").
 # Quinta-feira, 12/11 (artes EQC)
 # Sexta-feira, 13/11 (artes EQC)
-# Segunda 30/11/2026 (arte EQC)
-30/11/2026;12:00;Copa do Mundo Sub-17;Brasil;Moçambique;;SporTV 2;CazéTV;16 avos de final
-30/11/2026;13:00;Süper Lig Turca;Göztepe;Trabzonspor;;ESPN 4;Disney+;
-30/11/2026;15:00;Süper Lig Turca;Besiktas;Galatasaray;;ESPN 4;Disney+;
-30/11/2026;13:30;Campeonato Russo;Fakel;Spartak Moscou;;X Sports;;
-30/11/2026;14:30;Campeonato Italiano;Lecce;Atalanta;;;ESPN Brasil/Disney+;13ª rodada
-30/11/2026;16:45;Campeonato Italiano;Cagliari;Milan;;;CazéTV/Disney+;13ª rodada
-30/11/2026;17:00;LaLiga;Espanyol;Getafe;;;CazéTV;14ª rodada
-30/11/2026;17:15;Campeonato Português;Benfica;Famalicão;;ESPN;Disney+;
-30/11/2026;17:15;Campeonato Português;Casa Pia;Braga;;;ESPN Brasil/Disney+;
-30/11/2026;19:00;Taça Fares Lopes;Vila Real;Tirol;;;Metrópoles Esportes;Semifinal
-30/11/2026;20:00;Paulistão Sub-20;Palmeiras;Corinthians;;X Sports;Ulisses TV;Final (volta)
 # Terça 01/12/2026 (arte EQC)
 01/12/2026;12:30;Copa do Mundo Sub-17;França;Uganda;;;CazéTV;
 01/12/2026;14:00;Copa da Alemanha;Stuttgart;Dynamo Dresden;;ESPN 4;Disney+;
@@ -40,3 +28,40 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 01/12/2026;17:00;Premier League;Coventry City;Ipswich Town;;ESPN 4;Disney+;13ª rodada
 01/12/2026;19:00;Concacaf Caribbean Cup;Sando;Violette;;;Disney+;Caribbean Cup
 01/12/2026;21:00;Concacaf Caribbean Cup;Portmore United;Mount Pleasant;;;Disney+;Caribbean Cup
+# Quarta 02/12/2026 (artes EQC)
+02/12/2026;07:00;AFC Champions League Elite;Jeonbuk;Gamba Osaka;;;Disney+;
+02/12/2026;14:00;Copa da Alemanha;Bayer Leverkusen;RB Leipzig;;ESPN 2;Disney+;
+02/12/2026;14:00;Copa da Alemanha;Kaiserslautern;Freiburg;;;Disney+;
+02/12/2026;16:45;Copa da Alemanha;Eintracht Frankfurt;Borussia Dortmund;;ESPN 3;Disney+;
+02/12/2026;16:45;Copa da Alemanha;Bochum;Augsburg;;;Disney+;
+02/12/2026;15:00;Copa do Rei;Portugalete;Deportivo La Coruña;;;Disney+;
+02/12/2026;15:00;Copa do Rei;Arosa SC;Celta de Vigo;;;Disney+;
+02/12/2026;17:00;Copa do Rei;Sestão River;Villarreal;;;Disney+;
+02/12/2026;15:00;LaLiga;Real Sociedad;Real Madrid;;;CazéTV;23ª rodada
+02/12/2026;17:30;LaLiga;Barcelona;Atlético de Madrid;;;CazéTV;23ª rodada
+02/12/2026;15:00;Concacaf Championship Feminina;El Salvador;Costa Rica;;;Disney+;
+02/12/2026;18:30;Concacaf Championship Feminina;Panamá;Haiti;;;Disney+;
+02/12/2026;16:30;Premier League;Liverpool;Sunderland;;ESPN 4;Disney+;13ª rodada
+02/12/2026;16:30;Premier League;Chelsea;Crystal Palace;;;Disney+;13ª rodada
+02/12/2026;16:30;Premier League;Manchester City;Leeds;;;CazéTV/Disney+;13ª rodada
+02/12/2026;16:30;Premier League;Hull City;Nottingham Forest;;;Disney+;13ª rodada
+02/12/2026;17:15;Premier League;Brentford;Arsenal;;ESPN;Disney+;13ª rodada
+02/12/2026;17:15;Premier League;Newcastle;Manchester United;;ESPN 2;Disney+;13ª rodada
+02/12/2026;17:15;Premier League;Bournemouth;Brighton;;;ESPN Brasil/Disney+;13ª rodada
+02/12/2026;17:15;Premier League;Aston Villa;Everton;;;Disney+;13ª rodada
+02/12/2026;17:00;Copa da Itália;Como 1907;Cremonese;;SportyNet;SportyNet;
+02/12/2026;20:00;Copa Argentina;Boca Juniors;Platense;;X Sports;X Sports;Final
+02/12/2026;21:00;MLS;New England Revolution;Philadelphia Union;;;Apple TV;
+02/12/2026;22:30;MLS;St. Louis City;LA FC;;;Apple TV;
+02/12/2026;21:30;Brasileirão Série A;Santos;Botafogo;Globo (RJ e Santos);Premiere;ge tv;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Grêmio;Mirassol;Globo (RS);Premiere;;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Bahia;Atlético-MG;Globo (BA e MG);Premiere;;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Remo;Corinthians;Globo (SP);Premiere;;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Cruzeiro;Internacional;;SporTV/Premiere;;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Athletico-PR;São Paulo;RecordTV;Premiere;CazéTV;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Vasco da Gama;Vitória;;;Prime Video;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Flamengo;Chapecoense;;Premiere;;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;Palmeiras;Coritiba;;Premiere;;38ª rodada
+02/12/2026;21:30;Brasileirão Série A;RB Bragantino;Fluminense;;Premiere;;38ª rodada
+02/12/2026;22:00;Concacaf Central American Cup;Cartaginés;Alajuelense;;;Disney+;
+02/12/2026;23:00;Campeonato Mexicano;Toluca;Cruz Azul;;SportyNet;SportyNet;
