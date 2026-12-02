@@ -7,6 +7,13 @@
 <meta name="description" content="Em Qual Canal? O jogo vai passar em qual canal? Transmissões de futebol na TV aberta, na TV fechada, no streaming e no YouTube, atualizadas automaticamente.">
 <meta property="og:title" content="Em Qual Canal?">
 <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0e12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="EQC">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='50 5 340 400'%3E%3Crect x='50' y='5' width='340' height='400' rx='60' fill='%230E1A14'/%3E%3Cg fill='none' stroke='%23F2BE2D' stroke-width='19' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M186 52 L240 108 L296 52'/%3E%3Crect x='96' y='112' width='288' height='224' rx='72'/%3E%3Cpath d='M180 330 L174 382 L236 336'/%3E%3C/g%3E%3Cpath d='M203 190 C203 150 288 150 288 192 C288 228 244 228 244 262' fill='none' stroke='%23fff' stroke-width='28' stroke-linecap='round'/%3E%3Ccircle cx='243' cy='290' r='17' fill='%23fff'/%3E%3C/svg%3E">
 <style>
 :root{--bg:#F6F8F5;--card:#fff;--fg:#14201A;--muted:#566559;--line:#DCE4DD;--accent:#0F8A4B;--on:#fff;--live:#D92D20;--onlive:#fff;--chip:#E9EFEA;--head:#E2E6E3;--today:#C58A00;--logo:#E0A100;--logoq:#14201A;--edge:#9AA89E;--lgbg:#E3E7E4;color-scheme:light}
@@ -396,5 +403,6 @@ $('theme').addEventListener('click',()=>{const t=effTheme()==='dark'?'light':'da
 load();setInterval(load,3e5);
 paintTheme();
 </script>
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
 </body>
 </html>
