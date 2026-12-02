@@ -68,8 +68,8 @@ h2:first-child{margin-top:0}
 .colbar{display:flex;justify-content:flex-end;gap:16px;margin:0 0 4px}
 .lnk{border:0;background:none;color:var(--accent);font:inherit;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:36px;padding:0}
 .gh:first-child{margin-top:0}
-.gh .hr{color:var(--muted);font-weight:500;margin-left:-4px}
-.gh small{color:var(--muted);font-weight:500;margin-left:auto}
+.gh .gt{flex:1 1 0;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:0}.gh .gn{min-width:0;overflow-wrap:anywhere}.gh .hr{color:var(--muted);font-weight:500;white-space:nowrap}
+.gh small{color:var(--muted);font-weight:500;margin-left:auto;white-space:nowrap;flex:none}
 .pill{background:var(--live);color:var(--onlive);font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
 @media (max-width:900px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none;display:none}aside.open{display:block}#toggleF{display:inline-block}}
 .sw{position:relative;flex:1;min-width:160px;display:flex}
@@ -356,7 +356,7 @@ return when(a[1][0])-when(b[1][0])||ra-rb||a[0].localeCompare(b[0],'pt-BR')}).fo
 const open=searching||!st.col.has(name);
 const h=el('button','gh'),f=flag(list[0].flag);h.type='button';h.setAttribute('aria-expanded',open);h.title=open?'Recolher':'Expandir';if(f)h.append(f);
 const rt=roundsText(list);roundInHeader=rt.single;
-h.append(el('span',null,name));if(rt.text)h.append(el('span','hr','· '+rt.text));h.append(el('small',null,list.length+(list.length===1?' jogo':' jogos')));
+const gt=el('span','gt');gt.append(el('span','gn',name));if(rt.text)gt.append(el('span','hr',rt.text));h.append(gt);h.append(el('small',null,list.length+(list.length===1?' jogo':' jogos')));
 h.insertAdjacentHTML('beforeend','<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>');
 h.addEventListener('click',()=>{if(st.col.has(name))st.col.delete(name);else st.col.add(name);saveCol();renderList()});
 box.append(h);
