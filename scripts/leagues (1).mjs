@@ -6,9 +6,17 @@ const L = (league, region, flag = null) => ({ league, region, flag });
 
 // Seleções, torneios internacionais e campeonatos, em ordem de prioridade (o primeiro que casar vale).
 const RULES = [
-  [/champions league|liga dos campeoes|uefa champions/, "Champions League", "Europa", "eu"],
-  [/europa league|liga europa/, "Europa League", "Europa", "eu"],
-  [/conference league|liga conferencia/, "Conference League", "Europa", "eu"],
+  [/copa do mundo sub.?17|mundial sub.?17|fifa u.?17|world cup u.?17/, "Copa do Mundo Sub-17", "Internacional", null],
+  [/2\S{0,2} divisao uruguaia|segunda divisao uruguaia|segunda division/, "2ª Divisão Uruguaia", "América do Sul", "uy"],
+  [/copa da liga japonesa|levain|j\.? ?league cup/, "Copa da Liga Japonesa", "Ásia", "jp"],
+  [/copa da liga peruana/, "Copa da Liga Peruana", "América do Sul", "pe"],
+  [/3a divisao italiana|terceira divisao italiana|3 divisao italiana/, "Série C Italiana", "Europa", "it"],
+  [/(2|2a|segunda)\S{0,2} divisao holandesa|eerste divisie|keuken kampioen/, "2ª Divisão Holandesa", "Europa", "nl"],
+  [/afc champions league (2|two|dois)\b|afc cup/, "AFC Champions League 2", "Ásia", null],
+  [/afc champions league|liga dos campeoes da asia/, "AFC Champions League Elite", "Ásia", null],
+  [/champions league|liga dos campeoes|uefa champions/, "Champions League", "Europa", "logo-champions-league"],
+  [/europa league|liga europa/, "Europa League", "Europa", "logo-europa-league"],
+  [/conference league|liga conferencia/, "Conference League", "Europa", "logo-conference-league"],
   [/supercopa da uefa|uefa super cup/, "Supercopa da UEFA", "Europa", "eu"],
   [/youth league/, "UEFA Youth League", "Europa", "eu"],
   [/mundial sub|copa do mundo sub|fifa u-?\d\d|world cup u-?\d\d/, "Mundial Sub-20", "Internacional"],
@@ -25,6 +33,7 @@ const RULES = [
   [/premier league/, "Campeonato Inglês", "Europa", "gb-eng"],
   [/\bfa cup\b|copa da inglaterra/, "FA Cup", "Europa", "gb-eng"],
   [/carabao|efl cup|copa da liga inglesa/, "Copa da Liga Inglesa", "Europa", "gb-eng"],
+  [/concacaf.*championship|championship.*concacaf/, "Concacaf Championship", "América do Norte", "logo-concacaf"],
   [/\bchampionship\b/, "EFL Championship", "Europa", "gb-eng"],
   [/copa del rey|copa do rei/, "Copa do Rei", "Europa", "es"],
   [/segunda divisao espanhola|\bla ?liga 2\b|hypermotion|segunda division/, "Segunda Divisão Espanhola", "Europa", "es"],
@@ -115,6 +124,7 @@ const SPECIFIC = [
 // Divisão do estadual: "Série A2", "Série A3", "Série B", "Segunda Divisão", "Módulo II".
 function stateDivision(n) {
   if (/serie\s*b1\b|\bb1\b/.test(n)) return " Série B1 (3ª divisão)";
+  if (/serie\s*b2\b|\bb2\b/.test(n)) return " Série B2 (4ª divisão)";
   const m = n.match(/serie\s*(a2|a3|b|c)\b|\b(a2|a3)\b/);
   if (m) return ` Série ${(m[1] || m[2]).toUpperCase()}`;
   if (/segunda divisao|2a divisao|modulo ii|modulo 2/.test(n)) return " Segunda Divisão";
@@ -240,7 +250,7 @@ function baseLeague(raw, n) {
   return L("Outros campeonatos", "Outros");
 }
 
-const FEMININE_NAME = /^(Copa|Taça|Supercopa|Champions League|Liga|Libertadores|Sul-Americana|Recopa|Eurocopa)/;
+const FEMININE_NAME = /^(Concacaf Championship|Copa|Taça|Supercopa|Champions League|Liga|Libertadores|Sul-Americana|Recopa|Eurocopa)/;
 
 // Nomes de exibição (iguais aos da arte do EQC). Só valem para o futebol masculino.
 const ALIAS = { "Campeonato Inglês": "Premier League", "Campeonato Australiano": "Liga Australiana", "Campeonato Tcheco": "Liga Checa" };
