@@ -29,7 +29,6 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 01/12/2026;19:00;Concacaf Caribbean Cup;Sando;Violette;;;Disney+;Caribbean Cup
 01/12/2026;21:00;Concacaf Caribbean Cup;Portmore United;Mount Pleasant;;;Disney+;Caribbean Cup
 # Quarta 02/12/2026 (artes EQC)
-02/12/2026;07:00;AFC Champions League Elite;Jeonbuk;Gamba Osaka;;;Disney+;
 02/12/2026;14:00;Copa da Alemanha;Bayer Leverkusen;RB Leipzig;;ESPN 2;Disney+;
 02/12/2026;14:00;Copa da Alemanha;Kaiserslautern;Freiburg;;;Disney+;
 02/12/2026;16:45;Copa da Alemanha;Eintracht Frankfurt;Borussia Dortmund;;ESPN 3;Disney+;
@@ -65,3 +64,20 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 02/12/2026;21:30;Brasileirão Série A;RB Bragantino;Fluminense;;Premiere;;38ª rodada
 02/12/2026;22:00;Concacaf Central American Cup;Cartaginés;Alajuelense;;;Disney+;
 02/12/2026;23:00;Campeonato Mexicano;Toluca;Cruz Azul;;SportyNet;SportyNet;
+
+# Quinta 03/12/2026 (artes EQC)
+03/12/2026;10:00;Copa do Mundo Sub-17;Itália;Bélgica;;;CazéTV;
+03/12/2026;12:00;Copa do Mundo Sub-17;Brasil;Marrocos;;SporTV 2;CazéTV;
+03/12/2026;11:40;Saudi Pro League;Al-Shabab;Al-Ettifaq;;GOAT;;
+03/12/2026;14:30;Saudi Pro League;Al-Hilal;Al-Diriyah;;Band Sports/X Sports/GOAT;;
+03/12/2026;15:00;Copa do Rei;Atlético Paso;Sevilla;;ESPN 4;Disney+;
+03/12/2026;15:00;Copa do Rei;Real Ávila;Getafe;;;Disney+;
+03/12/2026;17:00;Copa do Rei;Real Zaragoza;Burgos;;;Disney+;
+03/12/2026;17:00;Copa do Rei;Coria;Málaga;;;Disney+;
+03/12/2026;17:00;Copa do Rei;Amorebieta;Osasuna;;;Disney+;
+03/12/2026;17:00;Copa do Rei;Real Jaén;Valencia;;ESPN 4;Disney+;
+03/12/2026;17:00;Premier League;Tottenham;Fulham;;ESPN;Disney+;13ª rodada
+03/12/2026;17:00;Copa da Itália;Juventus;Sassuolo;;SportyNet;SportyNet;
+03/12/2026;19:30;Amistoso;Amigos do Gabigol;Amigos do Narciso;;SporTV;;Beneficente: Natal Sem Fome
+03/12/2026;20:30;Liga Uruguaia;Liverpool;Peñarol;;;Disney+;Final
+03/12/2026;23:55;Campeonato Mexicano;Monterrey;Chivas;;SportyNet;SportyNet;Semifinal
