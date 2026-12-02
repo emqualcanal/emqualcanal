@@ -19,6 +19,8 @@ const MATCHUP = /\s(x|×|vs\.?)\s|\d\s?[x×]\s?\d/;
 const ALWAYS_EXCLUDE = [
   // futsal e futebol de salão
   "futsal", "futebol de salao", "lnf", "liga nacional de futsal",
+  // futebol de areia / praia
+  "areia", "futebol de praia", "futebol praia", "futbol playa", "futbol de playa", "beach soccer", "beach football", "beachsoccer", "beach", "praia", "playa",
   // futebol americano e basquete
   "nfl", "futebol americano", "ncaa", "super bowl", "nba", "wnba", "nbb", "basquete",
   // vôlei e outras modalidades
