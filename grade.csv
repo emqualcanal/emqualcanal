@@ -1,14 +1,14 @@
 # Grade de TV. Uma linha por jogo. Separe por ponto e vírgula. Linhas com # no começo são ignoradas.
 # data (dd/mm/aaaa);hora (Brasília);campeonato;mandante;visitante;TV aberta;TV fechada;streaming;rodada (opcional)
 # Vários canais na mesma coluna: separe com / . Exemplo: SporTV/Premiere
-# As lives do YouTube entram sozinhas no site (link "Assistir"). Na grade, coloque só o canal de TV/streaming; se o canal também passa no YouTube, o link aparece junto no mesmo cartão.
+# As lives do YouTube entram sozinhas no site (link Assistir). Na grade, coloque só o canal de TV/streaming; se o canal também passa no YouTube, o link aparece junto no mesmo cartão.
 data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Brasileirão Série A 2026: transmissões conforme a tabela detalhada da CBF (atualização de 29/10/2026). Confira se houve mudança.
 # Copa do Rei (Disney+/ESPN): horário de Brasília
 # convertido do horário oficial de início (CET menos 4 h).
 # Liga das Nações da UEFA (Disney+/ESPN): horário de Brasília
 # convertido do horário oficial de início (CET menos 4 h).
-# Champions League Feminina: horários e canais conforme informado (17:00 do PSG x Bayern deduzido do texto "simultaneamente"/"enquanto").
+# Champions League Feminina: horários e canais conforme informado (17:00 do PSG x Bayern deduzido do texto simultaneamente/enquanto).
 # Quinta-feira, 12/11 (artes EQC)
 # Sexta-feira, 13/11 (artes EQC)
 # Terça 01/12/2026 (arte EQC)
