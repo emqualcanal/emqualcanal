@@ -12,72 +12,32 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Quinta-feira, 12/11 (artes EQC)
 # Sexta-feira, 13/11 (artes EQC)
 # Terça 01/12/2026 (arte EQC)
-01/12/2026;12:30;Copa do Mundo Sub-17;França;Uganda;;;CazéTV;
-01/12/2026;14:00;Copa da Alemanha;Stuttgart;Dynamo Dresden;;ESPN 4;Disney+;
-01/12/2026;14:00;Copa da Alemanha;Holstein Kiel;Köln;;;Disney+;
-01/12/2026;16:45;Copa da Alemanha;Bayern;Hertha Berlin;;ESPN;Disney+;
-01/12/2026;16:45;Copa da Alemanha;Borussia M'Gladbach;Darmstadt 98;;;Disney+;
-01/12/2026;15:00;Copa do Rei;Reus FC;Racing Santander;;;Disney+;
-01/12/2026;15:00;Copa do Rei;Antequera;Levante;;;Disney+;
-01/12/2026;17:00;Copa do Rei;CE Europa;Rayo Vallecano;;;Disney+;
-01/12/2026;17:00;Copa do Rei;Numancia;Athletic Bilbao;;;Disney+;
-01/12/2026;17:00;Copa do Rei;Cartagena;Elche;;;Disney+;
-01/12/2026;17:00;Copa do Rei;Gimnástica Torrelavega;Alavés;;;Disney+;
-01/12/2026;17:00;Copa do Rei;Extremadura;Real Bétis;;ESPN 2;Disney+;
-01/12/2026;17:00;Copa da Itália;Inter de Milão;Genoa;;SportyNet;SportyNet;
-01/12/2026;17:00;Premier League;Coventry City;Ipswich Town;;ESPN 4;Disney+;13ª rodada
-01/12/2026;19:00;Concacaf Caribbean Cup;Sando;Violette;;;Disney+;Caribbean Cup
-01/12/2026;21:00;Concacaf Caribbean Cup;Portmore United;Mount Pleasant;;;Disney+;Caribbean Cup
 # Quarta 02/12/2026 (artes EQC)
-02/12/2026;14:00;Copa da Alemanha;Bayer Leverkusen;RB Leipzig;;ESPN 2;Disney+;
-02/12/2026;14:00;Copa da Alemanha;Kaiserslautern;Freiburg;;;Disney+;
-02/12/2026;16:45;Copa da Alemanha;Eintracht Frankfurt;Borussia Dortmund;;ESPN 3;Disney+;
-02/12/2026;16:45;Copa da Alemanha;Bochum;Augsburg;;;Disney+;
-02/12/2026;15:00;Copa do Rei;Portugalete;Deportivo La Coruña;;;Disney+;
-02/12/2026;15:00;Copa do Rei;Arosa SC;Celta de Vigo;;;Disney+;
-02/12/2026;17:00;Copa do Rei;Sestão River;Villarreal;;;Disney+;
-02/12/2026;15:00;LaLiga;Real Sociedad;Real Madrid;;;CazéTV;23ª rodada
-02/12/2026;17:30;LaLiga;Barcelona;Atlético de Madrid;;;CazéTV;23ª rodada
-02/12/2026;15:00;Concacaf Championship Feminina;El Salvador;Costa Rica;;;Disney+;
-02/12/2026;18:30;Concacaf Championship Feminina;Panamá;Haiti;;;Disney+;
-02/12/2026;16:30;Premier League;Liverpool;Sunderland;;ESPN 4;Disney+;13ª rodada
-02/12/2026;16:30;Premier League;Chelsea;Crystal Palace;;;Disney+;13ª rodada
-02/12/2026;16:30;Premier League;Manchester City;Leeds;;;CazéTV/Disney+;13ª rodada
-02/12/2026;16:30;Premier League;Hull City;Nottingham Forest;;;Disney+;13ª rodada
-02/12/2026;17:15;Premier League;Brentford;Arsenal;;ESPN;Disney+;13ª rodada
-02/12/2026;17:15;Premier League;Newcastle;Manchester United;;ESPN 2;Disney+;13ª rodada
-02/12/2026;17:15;Premier League;Bournemouth;Brighton;;;ESPN Brasil/Disney+;13ª rodada
-02/12/2026;17:15;Premier League;Aston Villa;Everton;;;Disney+;13ª rodada
-02/12/2026;17:00;Copa da Itália;Como 1907;Cremonese;;SportyNet;SportyNet;
-02/12/2026;20:00;Copa Argentina;Boca Juniors;Platense;;X Sports;X Sports;Final
-02/12/2026;21:00;MLS;New England Revolution;Philadelphia Union;;;Apple TV;
-02/12/2026;22:30;MLS;St. Louis City;LA FC;;;Apple TV;
-02/12/2026;21:30;Brasileirão Série A;Santos;Botafogo;Globo (RJ e Santos);Premiere;ge tv;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Grêmio;Mirassol;Globo (RS);Premiere;;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Bahia;Atlético-MG;Globo (BA e MG);Premiere;;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Remo;Corinthians;Globo (SP);Premiere;;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Cruzeiro;Internacional;;SporTV/Premiere;;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Athletico-PR;São Paulo;RecordTV;Premiere;CazéTV;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Vasco da Gama;Vitória;;;Prime Video;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Flamengo;Chapecoense;;Premiere;;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;Palmeiras;Coritiba;;Premiere;;38ª rodada
-02/12/2026;21:30;Brasileirão Série A;RB Bragantino;Fluminense;;Premiere;;38ª rodada
-02/12/2026;22:00;Concacaf Central American Cup;Cartaginés;Alajuelense;;;Disney+;
-02/12/2026;23:00;Campeonato Mexicano;Toluca;Cruz Azul;;SportyNet;SportyNet;
 
 # Quinta 03/12/2026 (artes EQC)
-03/12/2026;10:00;Copa do Mundo Sub-17;Itália;Bélgica;;;CazéTV;
-03/12/2026;12:00;Copa do Mundo Sub-17;Brasil;Marrocos;;SporTV 2;CazéTV;
-03/12/2026;11:40;Saudi Pro League;Al-Shabab;Al-Ettifaq;;GOAT;;
-03/12/2026;14:30;Saudi Pro League;Al-Hilal;Al-Diriyah;;Band Sports/X Sports/GOAT;;
-03/12/2026;15:00;Copa do Rei;Atlético Paso;Sevilla;;ESPN 4;Disney+;
-03/12/2026;15:00;Copa do Rei;Real Ávila;Getafe;;;Disney+;
-03/12/2026;17:00;Copa do Rei;Real Zaragoza;Burgos;;;Disney+;
-03/12/2026;17:00;Copa do Rei;Coria;Málaga;;;Disney+;
-03/12/2026;17:00;Copa do Rei;Amorebieta;Osasuna;;;Disney+;
-03/12/2026;17:00;Copa do Rei;Real Jaén;Valencia;;ESPN 4;Disney+;
-03/12/2026;17:00;Premier League;Tottenham;Fulham;;ESPN;Disney+;13ª rodada
-03/12/2026;17:00;Copa da Itália;Juventus;Sassuolo;;SportyNet;SportyNet;
 03/12/2026;19:30;Amistoso;Amigos do Gabigol;Amigos do Narciso;;SporTV;;Beneficente: Natal Sem Fome
 03/12/2026;20:30;Liga Uruguaia;Liverpool;Peñarol;;;Disney+;Final
 03/12/2026;23:55;Campeonato Mexicano;Monterrey;Chivas;;SportyNet;SportyNet;Semifinal
+
+# Sexta 04/12/2026 (artes EQC)
+04/12/2026;09:55;Saudi Pro League;Al-Khaleej;Al-Ittihad;;Band Sports;GOAT (YouTube);
+04/12/2026;12:15;Saudi Pro League;Al Ahli;Al Faisaly;;SporTV 2;;
+04/12/2026;14:30;Saudi Pro League;Al-Nassr;Al-Qadsiah;;SporTV 2/X Sports;GOAT (YouTube);
+04/12/2026;13:00;Campeonato Tcheco;Pardubice;Slavia Praha;;;Canal GOL Brasil (YouTube);
+04/12/2026;14:00;Süperlig Turca;Galatasaray;Rizespor;;ESPN 4;Disney+;
+04/12/2026;14:30;2. Bundesliga;A. Bielefeld;D. Dresden;;;Jovem Pan Esportes;
+04/12/2026;14:30;2. Bundesliga;Energie Cottbus;VFL Osnabrück;;;OneFootball;
+04/12/2026;15:00;Amistoso;Time Sheik;Time Falcão;;;Disney+;Neymar Jr. Entre Amigos
+04/12/2026;16:00;2ª Divisão Holandesa;Vitesse;VVV Venlo;;;Link Alviverde;
+04/12/2026;16:30;Série B Italiana;Pisa;Sampdoria;;SportyNet;SportyNet;
+04/12/2026;16:30;FA Cup;Wimborne Town;Bradford;;;Disney+;
+04/12/2026;16:30;Bundesliga;Bayern;Paderborn 07;;SporTV;RomárioTV (YouTube)/Jovem Pan Esportes;12ª rodada
+04/12/2026;16:45;Campeonato Italiano;Bologna;Roma;;ESPN;Disney+;14ª rodada
+04/12/2026;16:45;Campeonato Francês;Toulouse;PSG;;X Sports;CazéTV;13ª rodada
+04/12/2026;17:00;EFL Championship;Sheffield United;West Ham;;ESPN 2;Disney+;
+04/12/2026;17:00;LaLiga;Alavés;Espanyol;;;CazéTV;23ª rodada
+04/12/2026;17:00;Amistoso Internacional Feminino;Espanha;Venezuela;;;Disney+;
+04/12/2026;18:15;Amistoso Internacional Feminino;Alemanha;Peru;;;Disney+;
+04/12/2026;17:15;Liga Portugal;Sporting;Maritimo;;;Disney+;
+04/12/2026;20:30;Copa do Brasil Sub-20;Palmeiras;Atlético-MG;;SporTV;;Final
+04/12/2026;22:30;Campeonato Peruano;Universitario;Sport Huancayo;;;Canal GOL Brasil (YouTube);Semifinal
