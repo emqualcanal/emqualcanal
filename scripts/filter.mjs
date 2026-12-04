@@ -21,11 +21,13 @@ const ALWAYS_EXCLUDE = [
   "futsal", "futebol de salao", "lnf", "liga nacional de futsal",
   // futebol de areia / praia
   "areia", "futebol de praia", "futebol praia", "futbol playa", "futbol de playa", "beach soccer", "beach football", "beachsoccer", "beach", "praia", "playa",
+  // competições barradas
+  "taca parana", "suburbana", "campeonato suburbano",
   // futebol americano e basquete
   "nfl", "futebol americano", "ncaa", "super bowl", "nba", "wnba", "nbb", "basquete",
   // vôlei e outras modalidades
   "volei", "voleibol", "futevolei", "levantou cortou", "levantou, cortou", "superliga feminina", "superliga masculina",
-  "handebol", "tenis", "copa davis", "davis cup", "billie jean king", "atp", "wta", "roland garros", "wimbledon", "us open", "australian open", "rugby", "beisebol", "mlb", "nhl", "hoquei", "ufc", "mma", "boxe",
+  "handebol", "tenis", "tenista", "federer", "joao fonseca", "encontro de geracoes", "nadal", "djokovic", "alcaraz", "sinner", "copa davis", "davis cup", "billie jean king", "atp", "wta", "roland garros", "wimbledon", "us open", "australian open", "rugby", "beisebol", "mlb", "nhl", "hoquei", "ufc", "mma", "boxe",
   // esportes eletrônicos
   "cblol", "league of legends", "valorant", "free fire", "counter-strike", "cs2", "esports", "e-sports",
   // programas, bastidores e conteúdo que não é a partida
