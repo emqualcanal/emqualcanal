@@ -209,7 +209,8 @@ return out}
 
 /* ---------- grade de TV ---------- */
 const fold=s=>String(s||'').replace(/ø/gi,'o').replace(/æ/gi,'ae').replace(/ß/g,'ss').replace(/ł/gi,'l').replace(/đ/gi,'d');
-const tk=s=>norm(fold(s)).replace(/^(?:fc|vfl|vfb|sc|ac|as|cd|sd|fk)[\s.]+/,'').replace(/[^a-z0-9]/g,'').replace(/redbull/g,'rb').replace(/mineiro/g,'mg').replace(/paranaense/g,'pr').replace(/goianiense/g,'go').replace(/^psg$/,'parissaintgermain');
+const TKA=[[/\bman\.? ?(united|utd|city)\b/g,'manchester $1'],[/\bnott'?m\.?(?=\s|$)/g,'nottingham'],[/^e\.? ?frankfurt/,'eintracht frankfurt'],[/^a\.? ?bielefeld/,'arminia bielefeld'],[/^d\.? ?dresden/,'dynamo dresden'],[/m'?gladbach|monchengladbach/,'gladbach'],[/^dep\.? /,'deportivo '],[/^ne revolution/,'new england revolution'],[/\bqpr\b/,'queens park rangers'],[/inter (?:de )?mil(?:ao|an)/,'inter']];
+const tk=s=>TKA.reduce((a,[re,to])=>a.replace(re,to),norm(fold(s))).replace(/^(?:fc|vfl|vfb|sc|ac|as|cd|sd|fk)[\s.]+/,'').replace(/[^a-z0-9]/g,'').replace(/redbull/g,'rb').replace(/mineiro/g,'mg').replace(/paranaense/g,'pr').replace(/goianiense/g,'go').replace(/^psg$/,'parissaintgermain');
 const catOf=l=>{l=norm(l||'');return (/femini/.test(l)?'F':'M')+((l.match(/sub[- ]?(\d+)/)||[])[1]||'')};
 const catOk=(a,b)=>catOf(a)===catOf(b);
 const lev=(a,b)=>{const m=a.length,n=b.length,d=Array.from({length:m+1},(_,i)=>[i]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]};
@@ -221,7 +222,7 @@ const t=Date.parse(g.start),tv={open:g.open||[],cable:g.cable||[],stream:g.strea
 let hit=false;
 out.forEach(v=>{if(hit||v.tvOnly)return;
 const vt=Date.parse(v.scheduled||v.started);if(!(Math.abs(vt-t)<=3*36e5))return;
-const near=Math.abs(vt-t)<=45*6e4,cat=catOk(v.league,g.league),ok=(cat||near)&&(v.home&&v.away?(sameTeam(v.home,g.home)&&sameTeam(v.away,g.away)):(sameTeam(v.title,g.home)&&sameTeam(v.title,g.away)));
+const near=Math.abs(vt-t)<=45*6e4,cat=catOk(v.league,g.league),ok=(cat||near)&&(v.home&&v.away?((sameTeam(v.home,g.home)&&sameTeam(v.away,g.away))||(sameTeam(v.home,g.away)&&sameTeam(v.away,g.home))):(sameTeam(v.title,g.home)&&sameTeam(v.title,g.away)));
 if(ok){if(!cat&&g.league){v.league=g.league;v.region=g.region;v.flag=g.flag}if(!v.round&&g.round)v.round=g.round;if(cat&&g.league&&v.league&&g.league!==v.league&&g.league.startsWith(v.league)){v.league=g.league;v.region=g.region;v.flag=g.flag}if((!v.league||v.league==='Outros campeonatos')&&g.league&&g.league!=='Outros campeonatos'){v.league=g.league;v.region=g.region;v.flag=g.flag}{const o=v.scheduled||v.started;if(o&&Math.abs(Date.parse(o)-t)>20*6e4){v.opens=o;v.kick=g.start;if(v.state!=='live')v.scheduled=g.start}}v.tv=v.tv?{open:[...new Set([...v.tv.open,...tv.open])],cable:[...new Set([...v.tv.cable,...tv.cable])],stream:[...new Set([...v.tv.stream,...tv.stream])]}:tv;hit=true}});
 if(!hit)out.push({id:'tv-'+i,tvOnly:true,state:'scheduled',scheduled:g.start,home:g.home,away:g.away,round:g.round||null,title:g.home+' x '+g.away,league:g.league,region:g.region,flag:g.flag,channel:'Somente TV/streaming',tv})});
 return out}
@@ -330,7 +331,9 @@ r.append(detPanel(v,names));r.classList.add('clk');
 r.addEventListener('click',e=>{if(e.target.closest('a,button'))return;r.classList.toggle('open')});
 return r}
 const CHL={};
-function gameText(v,names){const L=[];L.push('⚽ '+(v.home&&v.away?v.home+' x '+v.away:v.title));const lg=[key(v),v.round].filter(Boolean).join(' · ');if(lg)L.push(lg);const t=v.scheduled||v.kick;if(t)L.push('🕓 '+ds(t)+', '+tm(t));if(names.length)L.push('📺 '+names.map(n=>base(n)).join(' · '));L.push('Veja onde assistir: '+location.origin+location.pathname);return L.join('\n')}
+const chBase=s=>{const m=String(s).match(/^(.*?)\s*\(\s*youtube\s*\)\s*$/i);return m?m[1].trim():String(s).trim()};
+const chKey=x=>pk(chBase(x)).replace(/^canal(?=.)/,'').replace(/brasil$/,'');
+function gameText(v,names){const L=[];L.push('⚽ '+(v.home&&v.away?v.home+' x '+v.away:v.title));const lg=[key(v),v.round].filter(Boolean).join(' · ');if(lg)L.push(lg);const t=v.scheduled||v.kick;if(t)L.push('🕓 '+ds(t)+', '+tm(t));if(names.length)L.push('📺 '+names.map(n=>chBase(n)).join(' · '));L.push('Veja onde assistir: '+location.origin+location.pathname);return L.join('\n')}
 function detPanel(v,names){
 const d=el('div','det'),t0=v.kick||v.scheduled||gstart(v),tv=v.tv||{open:[],cable:[],stream:[]};
 const line=(k,val)=>{if(!val||(Array.isArray(val)&&!val.length))return;const r=el('div','dr');r.append(el('span','dk',k));const b=el('span','dv');if(Array.isArray(val))val.forEach((n,i)=>{if(i)b.append(', ');b.append(isPaid(n)?el('span','pg',n):document.createTextNode(n))});else b.append(val);r.append(b);d.append(r)};
@@ -340,13 +343,13 @@ line('TV aberta',tv.open);line('TV fechada',tv.cable);
 const sp=(tv.stream||[]).filter(isPaid),sf=(tv.stream||[]).filter(n=>!isPaid(n));
 line('Streaming pago',sp);
 const yt=(v.links&&v.links.length?v.links.map(l=>l.channel):(v.tvOnly?[]:[v.channel])).filter(Boolean);
-const fr=[];[...sf,...yt].forEach(n=>{if(!fr.some(x=>kk(base(x))===kk(base(n))))fr.push(n)});
+const fr=[];[...sf,...yt].forEach(n=>{if(!fr.some(x=>chKey(x)===chKey(n)))fr.push(n)});
 line('Grátis (YouTube e outros)',fr);
 const bt=el('div','dbt');
 const sh=el('button',null,'↗ Compartilhar');sh.type='button';
 sh.addEventListener('click',async e=>{e.stopPropagation();const text=gameText(v,names);try{if(navigator.share){await navigator.share({text})}else{await navigator.clipboard.writeText(text);sh.textContent='✓ Copiado';setTimeout(()=>sh.textContent='↗ Compartilhar',1800)}}catch(_){}});
 const cal=el('button',null,'📅 Calendário');cal.type='button';
-cal.addEventListener('click',e=>{e.stopPropagation();const s=new Date(t0||Date.now()),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EQC//PT','BEGIN:VEVENT','UID:'+(v.id||Math.random())+'@emqualcanal','DTSTAMP:'+f(new Date()),'DTSTART:'+f(s),'DTEND:'+f(new Date(s.getTime()+2*36e5)),'SUMMARY:'+(v.home&&v.away?v.home+' x '+v.away:v.title),'DESCRIPTION:'+names.map(n=>base(n)).join(' / '),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='jogo.ics';document.body.append(a);a.click();a.remove()});
+cal.addEventListener('click',e=>{e.stopPropagation();const s=new Date(t0||Date.now()),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EQC//PT','BEGIN:VEVENT','UID:'+(v.id||Math.random())+'@emqualcanal','DTSTAMP:'+f(new Date()),'DTSTART:'+f(s),'DTEND:'+f(new Date(s.getTime()+2*36e5)),'SUMMARY:'+(v.home&&v.away?v.home+' x '+v.away:v.title),'DESCRIPTION:'+names.map(n=>chBase(n)).join(' / '),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='jogo.ics';document.body.append(a);a.click();a.remove()});
 bt.append(sh,cal);d.append(bt);return d}
 function roundsText(list){
 if(!list.every(v=>v.round))return{text:'',single:false};
