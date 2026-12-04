@@ -31,7 +31,7 @@ const RULES = [
   [/mundial de clubes|club world cup/, "Mundial de Clubes", "Internacional"],
   [/\bwsl\b|women.?s super league/, "Campeonato Inglês", "Europa", "gb-eng"],
   [/premier league/, "Campeonato Inglês", "Europa", "gb-eng"],
-  [/\bfa cup\b|copa da inglaterra/, "FA Cup", "Europa", "gb-eng"],
+  [/\bfa cup\b|copa da inglaterra/, "Copa da Inglaterra", "Europa", "gb-eng"],
   [/carabao|efl cup|copa da liga inglesa/, "Copa da Liga Inglesa", "Europa", "gb-eng"],
   [/concacaf.*championship|championship.*concacaf/, "Concacaf Championship", "América do Norte", "logo-concacaf"],
   [/\bchampionship\b/, "EFL Championship", "Europa", "gb-eng"],
@@ -49,7 +49,8 @@ const RULES = [
   [/liga portugal 2|segunda liga/, "Liga Portugal 2", "Europa", "pt"],
   [/liga portugal|primeira liga|campeonato portugues|liga betclic|liga bwin/, "Campeonato Português", "Europa", "pt"],
   [/eredivisie/, "Campeonato Holandês", "Europa", "nl"],
-  [/super ?lig|campeonato turco/, "Süperlig Turca", "Europa", "tr"],
+  [/superliga suica|swiss super league|super league suica/, "Superliga Suíça", "Europa", "ch"],
+  [/super ?lig(?!a? ?sui)|campeonato turco/, "Süperlig Turca", "Europa", "tr"],
   [/\bmls\b|major league soccer/, "MLS", "América do Norte", "us"],
   [/liga mx|campeonato mexicano|america-mex|\bunam\b|\bpumas\b|\bchivas\b|cruz azul|rayados|pachuca|santos laguna|\bxolos\b|\btoluca\b|\bnecaxa\b|club leon|\bqueretaro\b|mazatlan fc/, "Campeonato Mexicano", "América do Norte", "mx"],
   [/concacaf/, "Concacaf", "América do Norte", "logo-concacaf"],
@@ -253,7 +254,7 @@ function baseLeague(raw, n) {
 const FEMININE_NAME = /^(Concacaf Championship|Copa|Taça|Supercopa|Champions League|Liga|Libertadores|Sul-Americana|Recopa|Eurocopa)/;
 
 // Nomes de exibição (iguais aos da arte do EQC). Só valem para o futebol masculino.
-const ALIAS = { "Campeonato Inglês": "Premier League", "Campeonato Australiano": "Liga Australiana", "Campeonato Tcheco": "Liga Checa" };
+const ALIAS = { "Campeonato Inglês": "Premier League", "Campeonato Australiano": "Liga Australiana" };
 
 export function leagueOf(title) {
   const n = norm(title);
@@ -345,8 +346,31 @@ export function teamFix(league, name) {
   const k = name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
   return map[k] || name;
 }
+
+// Plano B: quando o título não diz o campeonato, descobre pelos times (as duas equipes têm que ser da mesma liga).
+const TEAM_LEAGUES = [
+  ["Campeonato Francês", "Europa", "fr", "paris saint germain|psg|marseille|olympique de marseille|lyon|olympique lyonnais|monaco|monaco|lille|nice|lens|rc lens|rennes|brest|nantes|toulouse|strasbourg|lorient|le havre|auxerre|angers|paris fc|le mans|metz"],
+  ["Campeonato Inglês", "Europa", "gb-eng", "arsenal|chelsea|liverpool|manchester city|man city|manchester united|man united|tottenham|newcastle|aston villa|west ham|brighton|fulham|crystal palace|everton|brentford|nottingham forest|nottm forest|bournemouth|wolverhampton|wolves|leeds|sunderland|burnley"],
+  ["Campeonato Espanhol", "Europa", "es", "real madrid|barcelona|atletico de madrid|atletico madrid|sevilla|real sociedad|villarreal|athletic club|athletic bilbao|valencia|betis|real betis|celta de vigo|celta|getafe|osasuna|girona|mallorca|rayo vallecano|alaves|espanyol|levante|elche|oviedo|real oviedo"],
+  ["Campeonato Italiano", "Europa", "it", "juventus|inter de milao|inter|milan|ac milan|napoli|roma|lazio|atalanta|fiorentina|bologna|torino|udinese|genoa|cagliari|lecce|parma|como|como 1907|verona|hellas verona|sassuolo|cremonese|pisa|monza|frosinone"],
+  ["Campeonato Alemão", "Europa", "de", "bayern|bayern de munique|fc bayern|borussia dortmund|dortmund|bayer leverkusen|leverkusen|rb leipzig|leipzig|eintracht frankfurt|e frankfurt|frankfurt|freiburg|stuttgart|hoffenheim|wolfsburg|werder bremen|bremen|union berlin|augsburg|mainz|mainz 05|borussia m gladbach|gladbach|monchengladbach|koln|heidenheim|st pauli|hamburgo|hamburger sv"],
+];
+const _tn = (x) => norm(String(x || "")).replace(/[^a-z0-9]+/g, " ").trim();
+function leagueByTeams(a, b) {
+  const x = _tn(a), y = _tn(b);
+  if (!x || !y) return null;
+  for (const [league, region, flag, list] of TEAM_LEAGUES) {
+    const set = new Set(list.split("|"));
+    if (set.has(x) && set.has(y)) return L(league, region, flag);
+  }
+  return null;
+}
 export function classify(title) {
   const r = { ...leagueOf(title), round: roundOf(title), ...teamsOf(title) };
+  if (r.league === "Outros campeonatos" && r.home && r.away) {
+    const t = leagueByTeams(r.home, r.away);
+    if (t) { r.league = ALIAS[t.league] || t.league; r.region = t.region; r.flag = t.flag; }
+  }
   for (const f of ["home", "away", "home2", "away2"]) if (r[f]) r[f] = teamFix(r.league, r[f]);
   return r;
 }
