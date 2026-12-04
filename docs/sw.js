@@ -1,5 +1,5 @@
 // Service worker do Em Qual Canal?: dados sempre da rede (com cópia offline), resto com cache.
-const V = 'eqc-v1';
+const V = 'eqc-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
