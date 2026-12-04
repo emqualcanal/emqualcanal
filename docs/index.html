@@ -357,7 +357,7 @@ const cal=el('button',null,'📅 Calendário');cal.type='button';
 cal.addEventListener('click',e=>{e.stopPropagation();const s=new Date(t0||Date.now()),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EQC//PT','BEGIN:VEVENT','UID:'+(v.id||Math.random())+'@emqualcanal','DTSTAMP:'+f(new Date()),'DTSTART:'+f(s),'DTEND:'+f(new Date(s.getTime()+2*36e5)),'SUMMARY:'+(v.home&&v.away?v.home+' x '+v.away:v.title),'DESCRIPTION:'+names.map(n=>chBase(n)).join(' / '),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='jogo.ics';document.body.append(a);a.click();a.remove()});
 bt.append(sh,cal);d.append(bt);return d}
 function roundsText(list){
-if(!list.every(v=>v.round))return{text:'',single:false};
+if(!list.length||!list.every(v=>v.round))return{text:'',single:false};
 const rs=[...new Set(list.map(v=>v.round))];
 if(rs.length>3)return{text:'',single:false};
 const num=rs.map(r=>(r.match(/^(\d+)ª rodada$/)||[])[1]);
