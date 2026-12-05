@@ -71,7 +71,7 @@ export function filterReason(title, cfg, description = "", channel = "", allowIm
   if (hits.length) return `contém “${hits[0].trim()}”`;
   // categorias de base sub-17/15/13: só passa a Copa do Mundo
   const tb = `${t} ${norm(String(description || "").slice(0, 400))}`;
-  if (/(?:^|[^a-z0-9])(?:sub|u|under)[\s-]?(?:17|15|13)(?:[^a-z0-9]|$)/.test(tb) && !/copa do mundo|mundial|world cup|fifa/.test(tb)) return "categoria de base sub-17/15/13";
+  if (/(?:^|[^a-z0-9])(?:sub|u|under)[\s-]?(?:23|17|15|13)(?:[^a-z0-9]|$)/.test(tb) && !/copa do mundo|mundial|world cup|fifa/.test(tb)) return "categoria de base sub-23/17/15/13";
   const matchup = MATCHUP.test(t);
   if (cfg.requireMatchup && !matchup) return "título sem “Time x Time”";
   if (cfg.requireKeyword && !matchup &&
