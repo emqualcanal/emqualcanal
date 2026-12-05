@@ -122,7 +122,18 @@ h2:first-child{margin-top:0}
 .it a{color:var(--accent);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;padding:6px 0;white-space:nowrap}
 .it a:hover{text-decoration-thickness:2.5px}
 @media (max-width:620px){.it{grid-template-columns:58px minmax(0,1fr) minmax(0,34%);gap:10px 8px;padding:12px}.th{width:112px;height:63px}.tm{font-size:16px}.tvl{font-size:14px}.team{gap:8px;font-size:15px}.team img,.team .ph{width:20px;height:20px}.lks a{font-size:13.5px}}
-footer{color:var(--muted);font-size:14px;margin-top:40px}
+footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:2px solid var(--logo);padding-top:24px}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+.ft-brand{display:flex;flex-direction:column;gap:8px}
+.ft-brand p{margin:0}
+.ft-name{color:var(--fg);font-weight:800;font-size:18px}
+.ft-logo{width:40px}
+.ft-col h3{margin:0 0 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.ft-col ul{margin:0;padding:0;list-style:none;line-height:2}
+.ft-col a{color:var(--fg);text-decoration:none}
+.ft-col a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.ft-bottom{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;border-top:1px solid var(--line);margin-top:24px;padding-top:14px;font-size:12px}
+@media (max-width:620px){.ft-grid{grid-template-columns:1fr}}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background:#0b0e12 radial-gradient(120% 60% at 85% 0%,#2a2f38 0%,#0b0e12 55%) fixed}}
 :root[data-theme="dark"] body{background:#0b0e12 radial-gradient(120% 60% at 85% 0%,#2a2f38 0%,#0b0e12 55%) fixed}
 .it.clk{cursor:pointer;position:relative;margin-right:4px;margin-bottom:12px;transition:transform .08s;-webkit-tap-highlight-color:transparent}.it.clk::before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:-1;transform:translate(4px,4px);background:linear-gradient(135deg,transparent 30%,var(--sh) 100%);transition:opacity .08s;pointer-events:none}.it.clk:active{transform:translate(3px,3px)}.it.clk:active::before{opacity:0}:root{--sh:#8a978d}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sh:#4a5361}}:root[data-theme="dark"]{--sh:#4a5361}.chl{height:28px;width:auto;max-width:96px;object-fit:contain;vertical-align:middle;margin-left:6px;background:#0b0e12;border-radius:7px;padding:4px 7px;box-sizing:border-box}.tvl .chl:first-child{margin-left:0}.det{display:none;grid-area:auto;grid-column:1/-1;border-top:1px solid var(--line);margin-top:6px;padding-top:10px;text-align:left;cursor:default}.it.open .det{display:block}.dr{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-bottom:1px solid var(--line)}.dk{color:var(--muted)}.dv{font-weight:700;text-align:right}.dv .pg{color:var(--live)}.dbt{display:flex;gap:8px;margin-top:10px}.dbt button{flex:1;font:inherit;font-size:13px;font-weight:700;padding:9px 6px;border-radius:10px;background:var(--chip);color:var(--fg);border:1px solid var(--line);cursor:pointer}
@@ -158,6 +169,34 @@ footer{color:var(--muted);font-size:14px;margin-top:40px}
 <aside id="panel" aria-label="Filtros"></aside>
 <div id="list"></div>
 </div>
+<footer>
+<div class="ft-grid">
+<div class="ft-brand">
+<svg class="logo ft-logo" viewBox="70 25 340 395" role="img" aria-label="Em Qual Canal?"><g fill="none" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" class="o"><path d="M186 42 L240 100 L296 42"/><rect x="96" y="106" width="288" height="238" rx="72"/><path d="M180 338 L174 392 L236 343"/></g><path class="q" d="M203 190 C203 148 288 148 288 194 C288 232 244 232 244 268" fill="none" stroke-width="28" stroke-linecap="round"/><circle class="d" cx="243" cy="298" r="17"/></svg>
+<p class="ft-name">Em Qual Canal?</p>
+<p>Todos os jogos. Todas as transmissões. Todos os canais. Em um só lugar!</p>
+<p>Horários de Brasília (UTC-3)<br>Agenda nova todo dia às 20h</p>
+</div>
+<nav class="ft-col" aria-label="Siga a gente">
+<h3>Siga a gente</h3>
+<ul>
+<li><a href="https://instagram.com/emqualcanal" target="_blank" rel="noopener">Instagram — @emqualcanal</a></li>
+<li><a href="https://whatsapp.com/channel/0029Vb8BF4GChq6RZmj1ac20" target="_blank" rel="noopener">WhatsApp — Canal gratuito</a></li>
+<li>TikTok — @emqualcanal</li>
+<li>X — @emqualcanal</li>
+</ul>
+</nav>
+<nav class="ft-col" aria-label="Sobre">
+<h3>Sobre</h3>
+<ul>
+<li>Como funciona</li>
+<li>Contato</li>
+<li>Política de privacidade</li>
+</ul>
+</nav>
+</div>
+<div class="ft-bottom"><span>© 2026 Em Qual Canal? — Todos os direitos reservados.</span><span>Horários e canais sujeitos a alteração pelas emissoras.</span></div>
+</footer>
 </main>
 <script>
 const TZ='America/Sao_Paulo',$=id=>document.getElementById(id);
