@@ -17,46 +17,20 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Quinta 03/12/2026 (artes EQC)
 
 # Sexta 04/12/2026 (artes EQC)
-04/12/2026;16:00;2ª Divisão Holandesa;Vitesse;VVV Venlo;;;Link Alviverde;
-04/12/2026;16:30;Série B Italiana;Pisa;Sampdoria;;SportyNet;SportyNet;
-04/12/2026;16:30;Copa da Inglaterra;Wimborne Town;Bradford;;;Disney+;
-04/12/2026;16:30;Bundesliga;Bayern;Paderborn 07;;SporTV;RomárioTV (YouTube)/Jovem Pan Esportes;12ª rodada
-04/12/2026;16:45;Campeonato Italiano;Bologna;Roma;;ESPN;Disney+;14ª rodada
-04/12/2026;16:45;Campeonato Francês;Toulouse;PSG;;X Sports;CazéTV;13ª rodada
-04/12/2026;17:00;EFL Championship;Sheffield United;West Ham;;ESPN 2;Disney+;
-04/12/2026;17:00;LaLiga;Alavés;Espanyol;;;CazéTV;23ª rodada
-04/12/2026;17:00;Amistoso Internacional Feminino;Espanha;Venezuela;;;Disney+;
-04/12/2026;18:15;Amistoso Internacional Feminino;Alemanha;Peru;;;Disney+;
-04/12/2026;17:15;Liga Portugal;Sporting;Maritimo;;;Disney+;
-04/12/2026;20:30;Copa do Brasil Sub-20;Palmeiras;Atlético-MG;;SporTV;;Final
-04/12/2026;22:30;Campeonato Peruano;Universitario;Sport Huancayo;;;Canal GOL Brasil (YouTube);Semifinal
 
 # Sábado 05/12/2026 (artes EQC)
-05/12/2026;03:00;Amistoso Feminino;Japão;Brasil;Globo;SporTV;ge tv;
-05/12/2026;09:00;2. Bundesliga;Kaiserslautern;Fürth;;;OneFootball;
-05/12/2026;09:15;Saudi Pro League;Al-Fayha;Al-Fateh;;;GOAT (YouTube);
-05/12/2026;09:15;Campeonato Russo;Rodina;CSKA Moscow;;X Sports;;
-05/12/2026;11:30;Campeonato Russo;Zenit;Baltika;;Band Sports;Canal GOL Brasil (YouTube);
-05/12/2026;09:30;Premier League;Chelsea;Liverpool;;ESPN;Disney+;14ª rodada
 05/12/2026;12:00;Premier League;Bournemouth;Hull City;;ESPN;Disney+;14ª rodada
 05/12/2026;12:00;Premier League;Aston Villa;Crystal Palace;;;ESPN Brasil/Disney+;14ª rodada
 05/12/2026;12:00;Premier League;Man. United;Coventry City;;;CazéTV/Disney+;14ª rodada
 05/12/2026;12:00;Premier League;Leeds;Ipswich Town;;;Disney+;14ª rodada
 05/12/2026;14:30;Premier League;Nott'm Forest;Brighton;;ESPN;Disney+;14ª rodada
 05/12/2026;17:00;Premier League;Brentford;Man. City;;;Disney+;14ª rodada
-05/12/2026;09:30;EFL Championship;Bolton Wanderers;Blackburn Rovers;;;Disney+;
 05/12/2026;12:00;EFL Championship;Stoke City;Queens Park Rangers;;;Disney+;
-05/12/2026;10:00;LaLiga;Racing Santander;Deportivo La Coruña;;SportyNet;SportyNet;15ª rodada
 05/12/2026;12:15;LaLiga;Rayo Vallecano;Levante;;;CazéTV;15ª rodada
 05/12/2026;14:30;LaLiga;Villarreal;Real Sociedad;;SportyNet;SportyNet;15ª rodada
 05/12/2026;17:00;LaLiga;Barcelona;Celta de Vigo;;;CazéTV;15ª rodada
-05/12/2026;11:00;Campeonato Italiano;Monza;Como 1907;;ESPN 2;Disney+;14ª rodada
 05/12/2026;14:00;Campeonato Italiano;Frosinone;Inter de Milão;;;CazéTV/Disney+;14ª rodada
 05/12/2026;16:45;Campeonato Italiano;Napoli;Lecce;;ESPN;Disney+;14ª rodada
-05/12/2026;11:30;Bundesliga;Bayer Leverkusen;Borussia M'Gladbach;;SportyNet;SportyNet;12ª rodada
-05/12/2026;11:30;Bundesliga;Union Berlin;RB Leipzig;;;GOAT (YouTube);12ª rodada
-05/12/2026;11:30;Bundesliga;Freiburg;Hoffenheim;;;OneFootball;12ª rodada
-05/12/2026;11:30;Bundesliga;Augsburg;Köln;;;OneFootball;12ª rodada
 05/12/2026;14:30;Bundesliga;E. Frankfurt;Werder Bremen;;SporTV;CazéTV;12ª rodada
 05/12/2026;12:00;Campeonato Norueguês;Aalesunds;Bodo/Glimt;;;Canal GOL Brasil (YouTube);
 05/12/2026;12:30;Liga Portugal;Nacional;Benfica;;ESPN 4;Disney+;
@@ -80,3 +54,40 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 05/12/2026;19:00;Campeonato Venezuelano;Dep. Táchira;Caracas;;;Liga FUTVE (YouTube);Final
 05/12/2026;21:30;MLS;NE Revolution;Columbus Crew;;;Apple TV;
 05/12/2026;23:55;Campeonato Mexicano;Cruz Azul;Toluca;;SportyNet;SportyNet;Semifinal
+# Domingo 06/12/2026 (artes EQC)
+06/12/2026;10:00;LaLiga;Osasuna;Elche;;;CazéTV;15ª rodada
+06/12/2026;12:15;LaLiga;Athletic Bilbao;Real Madrid;;;CazéTV;15ª rodada
+06/12/2026;14:30;LaLiga;Getafe;Valencia;;;CazéTV;15ª rodada
+06/12/2026;17:00;LaLiga;Atlético de Madrid;Real Betis;;;CazéTV;15ª rodada
+06/12/2026;10:30;Campeonato Holandês;Ajax;Utrecht;;;Disney+;
+06/12/2026;10:30;Campeonato Holandês;Go Ahead Eagles;Twente;;;Disney+;
+06/12/2026;11:00;Premier League;Newcastle;Sunderland;;ESPN;Disney+;14ª rodada
+06/12/2026;11:00;Premier League;Everton;Fulham;;ESPN 2;Disney+;14ª rodada
+06/12/2026;13:30;Premier League;Tottenham;Arsenal;;ESPN;Disney+;14ª rodada
+06/12/2026;11:00;Campeonato Francês;Troyes;Lyon;;;CazéTV;13ª rodada
+06/12/2026;13:15;Campeonato Francês;Rennes;Brest;;;CazéTV;13ª rodada
+06/12/2026;16:45;Campeonato Francês;Olympique de Marseille;Nice;;;CazéTV;13ª rodada
+06/12/2026;11:00;Campeonato Russo;Spartak Moscow;Dynamo Moscow;;Band Sports;;
+06/12/2026;11:30;Bundesliga;Schalke 04;Borussia Dortmund;;X Sports/SportyNet;CazéTV/SportyNet;12ª rodada
+06/12/2026;13:30;Bundesliga;Elversberg;Stuttgart;;SportyNet;GOAT (YouTube)/SportyNet;12ª rodada
+06/12/2026;13:00;Superliga Sérvia;Vojvodina;Novi Pazar;;;Canal GOL Brasil (YouTube);
+06/12/2026;14:00;MLS;Charlotte;FC Cincinnati;;;Apple TV;
+06/12/2026;17:30;MLS;FC Dallas;St. Louis City;;TNT Sports;Apple TV;
+06/12/2026;20:30;MLS;Vancouver Whitecaps;SJ Earthquakes;;;Apple TV;
+06/12/2026;16:00;Copa do Brasil;Grêmio;Palmeiras;Globo;SporTV/Premiere;ge tv/Prime Video;Final
+06/12/2026;17:00;Copa Paraíba;Treze;Serra Branca;;;Metrópoles Esportes (YouTube);
+06/12/2026;19:00;Campeonato Uruguaio;Peñarol;Liverpool-URU;;;Disney+;Final
+06/12/2026;19:00;Campeonato Argentino;River Plate;Independiente;;;Disney+;Semifinal
+06/12/2026;22:00;Campeonato Argentino;Rosario Central;Boca Juniors;;;Disney+;Semifinal
+06/12/2026;21:00;Concacaf Central American Cup;Alajuelense;Cartaginés;;;Disney+;
+06/12/2026;08:30;Campeonato Italiano;Genoa;Torino;;ESPN;Disney+;14ª rodada
+06/12/2026;11:00;Campeonato Italiano;Lazio;Atalanta;;ESPN 4;Disney+;14ª rodada
+06/12/2026;14:00;Campeonato Italiano;Juventus;Udinese;;SportyNet;SportyNet/Disney+;14ª rodada
+06/12/2026;16:45;Campeonato Italiano;Milan;Parma;;ESPN;Disney+;14ª rodada
+06/12/2026;09:00;EFL Championship;Burnley;Preston North End;;;Disney+;
+06/12/2026;09:30;2. Bundesliga;Darmstadt 98;Eintracht Braunschweig;;;JP Esportes (YouTube);
+06/12/2026;09:30;2. Bundesliga;Wolfsburg;Magdeburg;;;RomárioTV (YouTube);
+06/12/2026;09:30;2. Bundesliga;St. Pauli;Heidenheim;;;OneFootball;
+06/12/2026;10:00;Campeonato Dinamarquês;Midtjylland;Silkeborg;;;Canal GOL Brasil (YouTube);
+06/12/2026;10:00;Süperlig Turca;Besiktas;Samsunspor;;;Disney+;
+06/12/2026;13:00;Süperlig Turca;Trabzonspor;Çorum;;ESPN 4;Disney+;
