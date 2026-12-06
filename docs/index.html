@@ -119,6 +119,7 @@ h2:first-child{margin-top:0}
 .sub2{color:var(--muted);font-size:13px}
 .sep2{height:1px;background:var(--line);margin:2px 0}
 .right{grid-area:right;display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right;max-width:340px}
+.tm.tb{font-size:13px;line-height:1.15;text-align:center}
 .tvl{font-weight:700;font-size:15px;line-height:1.35}
 .tvl .pg{color:var(--live)}
 .it a{color:var(--accent);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;padding:6px 0;white-space:nowrap}
@@ -209,7 +210,7 @@ const tm=t=>new Date(t).toLocaleTimeString('pt-BR',{timeZone:TZ,hour:'2-digit',m
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const GDUR=150*6e4;
 const gstart=v=>v.tv?Date.parse(v.tvOnly?v.scheduled:(v.kick||v.scheduled)):NaN;
-const prog=v=>{if(v.state==='live')return false;const s=gstart(v),n=Date.now();return s<=n&&n<s+GDUR};
+const prog=v=>{if(v.state==='live'||v.tbd)return false;const s=gstart(v),n=Date.now();return s<=n&&n<s+GDUR};
 const isLive=v=>v.state==='live'||prog(v);
 const key=v=>v.league||'Outros campeonatos';
 const when=v=>isLive(v)?-1:Date.parse(v.scheduled);
@@ -263,10 +264,10 @@ const out=items.map(v=>({...v,tv:null})),used=new Set();
 const t=Date.parse(g.start),tv={open:g.open||[],cable:g.cable||[],stream:g.stream||[]};
 let hit=false;
 out.forEach(v=>{if(hit||v.tvOnly)return;
-const vt=Date.parse(v.scheduled||v.started);if(!(Math.abs(vt-t)<=3*36e5))return;
-const near=Math.abs(vt-t)<=45*6e4,cat=catOk(v.league,g.league),ok=(cat||near)&&(v.home&&v.away?((sameTeam(v.home,g.home)&&sameTeam(v.away,g.away))||(sameTeam(v.home,g.away)&&sameTeam(v.away,g.home))):(sameTeam(v.title,g.home)&&sameTeam(v.title,g.away)));
-if(ok){if(!cat&&g.league){v.league=g.league;v.region=g.region;v.flag=g.flag}if(!v.round&&g.round)v.round=g.round;if(cat&&g.league&&v.league&&g.league!==v.league&&g.league.startsWith(v.league)){v.league=g.league;v.region=g.region;v.flag=g.flag}if((!v.league||v.league==='Outros campeonatos')&&g.league&&g.league!=='Outros campeonatos'){v.league=g.league;v.region=g.region;v.flag=g.flag}{const o=v.scheduled||v.started;if(o&&Math.abs(Date.parse(o)-t)>20*6e4){v.opens=o;v.kick=g.start;if(v.state!=='live')v.scheduled=g.start}}v.tv=v.tv?{open:[...new Set([...v.tv.open,...tv.open])],cable:[...new Set([...v.tv.cable,...tv.cable])],stream:[...new Set([...v.tv.stream,...tv.stream])]}:tv;hit=true}});
-if(!hit)out.push({id:'tv-'+i,tvOnly:true,state:'scheduled',scheduled:g.start,home:g.home,away:g.away,round:g.round||null,title:g.home+' x '+g.away,league:g.league,region:g.region,flag:g.flag,channel:'Somente TV/streaming',tv})});
+const vt=Date.parse(v.scheduled||v.started);if(g.tbd?dk(vt)!==dk(t):!(Math.abs(vt-t)<=3*36e5))return;
+const near=g.tbd||Math.abs(vt-t)<=45*6e4,cat=catOk(v.league,g.league),ok=(cat||near)&&(v.home&&v.away?((sameTeam(v.home,g.home)&&sameTeam(v.away,g.away))||(sameTeam(v.home,g.away)&&sameTeam(v.away,g.home))):(sameTeam(v.title,g.home)&&sameTeam(v.title,g.away)));
+if(ok){const adopt=n=>{if(!/-[A-Z]{2}$/.test(n||''))return;if(v.home&&sameTeam(v.home,n))v.home=n;else if(v.away&&sameTeam(v.away,n))v.away=n};adopt(g.home);adopt(g.away);if(!cat&&g.league){v.league=g.league;v.region=g.region;v.flag=g.flag}if(!v.round&&g.round)v.round=g.round;if(cat&&g.league&&v.league&&g.league!==v.league&&g.league.startsWith(v.league)){v.league=g.league;v.region=g.region;v.flag=g.flag}if((!v.league||v.league==='Outros campeonatos')&&g.league&&g.league!=='Outros campeonatos'){v.league=g.league;v.region=g.region;v.flag=g.flag}{const o=v.scheduled||v.started;if(o&&!g.tbd&&Math.abs(Date.parse(o)-t)>20*6e4){v.opens=o;v.kick=g.start;if(v.state!=='live')v.scheduled=g.start}}v.tv=v.tv?{open:[...new Set([...v.tv.open,...tv.open])],cable:[...new Set([...v.tv.cable,...tv.cable])],stream:[...new Set([...v.tv.stream,...tv.stream])]}:tv;hit=true}});
+if(!hit)out.push({id:'tv-'+i,tvOnly:true,tbd:!!g.tbd,state:'scheduled',scheduled:g.start,home:g.home,away:g.away,round:g.round||null,title:g.home+' x '+g.away,league:g.league,region:g.region,flag:g.flag,channel:'Somente TV/streaming',tv})});
 return out}
 
 /* ---------- dados filtrados ---------- */
@@ -287,7 +288,7 @@ const dayOk=v=>st.day==='all'||itemDay(v)===st.day;
 function addDays(k,n){const[y,m,d]=k.split('-').map(Number);return new Date(Date.UTC(y,m-1,d+n)).toISOString().slice(0,10)}
 function dayParts(k){const dt=new Date(k+'T12:00:00Z'),f=o=>dt.toLocaleDateString('pt-BR',{timeZone:'UTC',...o});
 return{num:f({day:'numeric'}),mon:f({month:'short'}).replace('.','').toUpperCase(),wd:f({weekday:'short'}).replace('.','').toUpperCase(),full:f({weekday:'long',day:'numeric',month:'long'})}}
-function dayRange(){const t=todayKey(),last=visible().map(itemDay).reduce((a,b)=>a>b?a:b,t);let n=7;while(n<28&&addDays(t,n-1)<last)n++;return Array.from({length:n},(_,i)=>addDays(t,i))}
+function dayRange(){const t=todayKey(),lim=addDays(t,27),ks=visible().map(itemDay),last=ks.filter(k=>k<=lim).reduce((a,b)=>a>b?a:b,t);let n=7;while(n<28&&addDays(t,n-1)<last)n++;const r=Array.from({length:n},(_,i)=>addDays(t,i)),end=r[r.length-1];return r.concat([...new Set(ks.filter(k=>k>end))].sort())}
 let dayInit=false;
 function renderDays(){
 const strip=$('strip'),keep=strip.scrollLeft,t=todayKey();
@@ -346,7 +347,7 @@ function row(v,showLeague){
 const r=el('div','it'+(v.thumbnail?'':' nt')+(showLeague?' hd':'')),w=el('div','when');
 if(showLeague){const lh=el('div','lgh'),fl=flag(v.flag);if(fl)lh.append(fl);lh.append(el('span',null,key(v)));if(v.round)lh.append(el('span','rp',v.round));r.append(lh)}
 if(isLive(v)){w.classList.add('ctr');w.append(el('span','pill','AO VIVO'));if(v.kick&&v.state==='live')w.append(el('span','dd','jogo às '+tm(v.kick)));else if(v.state!=='live')w.append(el('span','dd','partida iniciada às '+tm(gstart(v))))}
-else{w.append(el('span','tm',tm(v.scheduled)));if(v.opens)w.append(el('span','dd','transmissão abre '+tm(v.opens)));if(st.sort==='camp'&&!v.opens)w.append(el('span','dd',ds(v.scheduled)))}
+else if(v.tbd){w.append(el('span','tm tb','A definir'));w.append(el('span','dd',ds(v.scheduled)))}else{w.append(el('span','tm',tm(v.scheduled)));if(v.opens)w.append(el('span','dd','transmissão abre '+tm(v.opens)));if(st.sort==='camp'&&!v.opens)w.append(el('span','dd',ds(v.scheduled)))}
 const t=el('div','teams');t.title=v.title;
 if(v.home&&v.away){t.append(teamLine(v.home),teamLine(v.away));if(v.home2&&v.away2)t.append(el('div','sep2'),teamLine(v.home2),teamLine(v.away2))}
 else{const d=el('div','team ttl');d.append(el('span',null,v.title));t.append(d)}
@@ -376,15 +377,16 @@ return r}
 const CHL={};
 const chBase=s=>{const m=String(s).match(/^(.*?)\s*\(\s*youtube\s*\)\s*$/i);return m?m[1].trim():String(s).trim()};
 const chKey=x=>pk(chBase(x)).replace(/^canal(?=.)/,'').replace(/brasil$/,'');
-function gameText(v,names){const L=[];L.push('⚽ '+(v.home&&v.away?v.home+' x '+v.away:v.title));const lg=[key(v),v.round].filter(Boolean).join(' · ');if(lg)L.push(lg);const t=v.scheduled||v.kick;if(t)L.push('🕓 '+ds(t)+', '+tm(t));if(names.length)L.push('📺 '+names.map(n=>chBase(n)).join(' · '));L.push('Veja onde assistir: '+location.origin+location.pathname);return L.join('\n')}
+function gameText(v,names){const L=[];L.push('⚽ '+(v.home&&v.away?v.home+' x '+v.away:v.title));const lg=[key(v),v.round].filter(Boolean).join(' · ');if(lg)L.push(lg);const t=v.scheduled||v.kick;if(t)L.push('🕓 '+ds(t)+(v.tbd?' · horário a definir':', '+tm(t)));if(names.length)L.push('📺 '+names.map(n=>chBase(n)).join(' · '));L.push('Veja onde assistir: '+location.origin+location.pathname);return L.join('\n')}
 function detPanel(v,names){
 const d=el('div','det'),t0=v.kick||v.scheduled||gstart(v),tv=v.tv||{open:[],cable:[],stream:[]};
 const line=(k,val)=>{if(!val||(Array.isArray(val)&&!val.length))return;const r=el('div','dr');r.append(el('span','dk',k));const b=el('span','dv');if(Array.isArray(val))val.forEach((n,i)=>{if(i)b.append(', ');b.append(isPaid(n)?el('span','pg',n):document.createTextNode(n))});else b.append(val);r.append(b);d.append(r)};
 line('Campeonato',[key(v),v.round].filter(Boolean).join(' · '));
-if(t0)line('Data e hora',ds(t0)+' · '+tm(t0));
-line('TV aberta',tv.open);line('TV fechada',tv.cable);
-const sp=(tv.stream||[]).filter(isPaid),sf=(tv.stream||[]).filter(n=>!isPaid(n));
-line('Streaming pago',sp);
+if(t0)line('Data e hora',ds(t0)+' · '+(v.tbd?'horário a definir':tm(t0)));
+const tbd=[...tv.open,...tv.cable,...(tv.stream||[])].some(n=>/^a definir$/i.test(String(n).trim()));
+if(tbd)line('Transmissão',['A definir']);else{line('TV aberta',tv.open);line('TV fechada',tv.cable)}
+const sp=(tv.stream||[]).filter(isPaid),sf=(tv.stream||[]).filter(n=>!isPaid(n)&&!/^a definir$/i.test(String(n).trim()));
+if(!tbd)line('Streaming pago',sp);
 const yt=(v.links&&v.links.length?v.links.map(l=>l.channel):(v.tvOnly?[]:[v.channel])).filter(Boolean);
 const fr=[];[...sf,...yt].forEach(n=>{if(!fr.some(x=>chKey(x)===chKey(n)))fr.push(n)});
 line('Grátis (YouTube e outros)',fr);
@@ -392,7 +394,7 @@ const bt=el('div','dbt');
 const sh=el('button',null,'↗ Compartilhar');sh.type='button';
 sh.addEventListener('click',async e=>{e.stopPropagation();const text=gameText(v,names);try{if(navigator.share){await navigator.share({text})}else{await navigator.clipboard.writeText(text);sh.textContent='✓ Copiado';setTimeout(()=>sh.textContent='↗ Compartilhar',1800)}}catch(_){}});
 const cal=el('button',null,'📅 Calendário');cal.type='button';
-cal.addEventListener('click',e=>{e.stopPropagation();const s=new Date(t0||Date.now()),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EQC//PT','BEGIN:VEVENT','UID:'+(v.id||Math.random())+'@emqualcanal','DTSTAMP:'+f(new Date()),'DTSTART:'+f(s),'DTEND:'+f(new Date(s.getTime()+2*36e5)),'SUMMARY:'+(v.home&&v.away?v.home+' x '+v.away:v.title),'DESCRIPTION:'+names.map(n=>chBase(n)).join(' / '),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='jogo.ics';document.body.append(a);a.click();a.remove()});
+cal.addEventListener('click',e=>{e.stopPropagation();const s=new Date(t0||Date.now()),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EQC//PT','BEGIN:VEVENT','UID:'+(v.id||Math.random())+'@emqualcanal','DTSTAMP:'+f(new Date()),...(v.tbd?['DTSTART;VALUE=DATE:'+dk(s).replace(/-/g,''),'DTEND;VALUE=DATE:'+dk(new Date(s.getTime()+864e5)).replace(/-/g,'')]:['DTSTART:'+f(s),'DTEND:'+f(new Date(s.getTime()+2*36e5))]),'SUMMARY:'+(v.home&&v.away?v.home+' x '+v.away:v.title),'DESCRIPTION:'+names.map(n=>chBase(n)).join(' / '),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='jogo.ics';document.body.append(a);a.click();a.remove()});
 bt.append(sh,cal);d.append(bt);return d}
 function roundsText(list){
 if(!list.length||!list.every(v=>v.round))return{text:'',single:false};
