@@ -41,14 +41,15 @@ export function parseGrade(text) {
   rows.forEach((r, i) => {
     if (/^data$/i.test(r[0])) return; // cabeçalho
     const [data, hora, camp, home, away, aberta, fechada, stream, rodada] = r;
-    const iso = toIso(data || "", hora || "");
+    const tbd = /^\s*(a\s*definir|indefinid|tbd)/i.test(hora || ""); // horário ainda não divulgado: usa 23:00 como marcador e sinaliza
+    const iso = toIso(data || "", tbd ? "23:00" : hora || "");
     if (!iso || !home || !away) { erros.push(`linha ${i + 1}: data/hora/times inválidos (${r.join(";")})`); return; }
     const pm = String(camp || "").match(/^(.*?)\s*\(([^)]+)\)\s*$/);
     const c = classify(pm ? pm[1] : camp || "");
     if (pm && c.league) c.league = `${c.league} (${pm[2]})`;
     items.push({
       start: iso, league: c.league || camp || "Outros campeonatos", region: c.region, flag: c.flag,
-      home: teamFix(c.league, home), away: teamFix(c.league, away), round: rodada || null, open: split(aberta), cable: split(fechada), stream: split(stream),
+      home: teamFix(c.league, home), away: teamFix(c.league, away), round: rodada || null, ...(tbd ? { tbd: true } : {}), open: split(aberta), cable: split(fechada), stream: split(stream),
     });
   });
   // Jogo repetido na grade: mesmos times, no mesmo dia e no mesmo campeonato/categoria (ordem dos times não importa).
