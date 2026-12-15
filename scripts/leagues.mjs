@@ -210,6 +210,7 @@ function baseLeague(raw, n) {
   if (/copa do brasil/.test(n)) return L("Copa do Brasil", "Brasil", "br");
   if (/copa do nordeste/.test(n)) return L("Copa do Nordeste", "Brasil", "br");
   if (/copa verde/.test(n)) return L("Copa Verde", "Brasil", "br");
+  if (/maria bonita/.test(n)) return L("Copa Maria Bonita", "Feminino", "br");
   if (/supercopa do brasil|supercopa rei/.test(n)) return L("Supercopa do Brasil", "Brasil", "br");
 
   if (!ital && (/brasileir|campeonato brasileiro/.test(n) || accentSerie)) {
@@ -262,7 +263,7 @@ export function leagueOf(title) {
   const n = norm(title);
   let r = baseLeague(title, n);
   if (/feminin|femenin|women|\bnwsl\b|\bwsl\b/.test(n)) {
-    if (r.league !== "NWSL") {
+    if (r.league !== "NWSL" && r.league !== "Copa Maria Bonita") {
       if (r.region === "Outros") r.league = "Futebol feminino";
       else if (r.league.startsWith("Brasileirão")) r.league = "Brasileirão Feminino";
       else r.league += FEMININE_NAME.test(r.league) ? " Feminina" : " Feminino";
