@@ -17,21 +17,23 @@
     "@cariocao",
     "@tvfpfpe",
     "@federacaopr",
-    "@xsports.brasil"
+    "@xsports.brasil",
+    "@uolesporte"
   ],
   "deepSearch": false,
   "deepSearchChannels": [
     "@cazetv",
     "@getv",
     "@sportynetbrasil",
-    "@canalgolbrasil"
+    "@canalgolbrasil",
+    "@canalgoatbr"
   ],
   "deepPriorityEveryMin": 360,
   "deepBudgetPerDay": 0,
   "uploadsPages": 1,
   "uploadsPagesPriority": 1,
   "livePages": 1,
-  "livePagesPriority": 2,
+  "livePagesPriority": 3,
   "liveMaxPages": 3,
   "liveMaxPagesPriority": 8,
   "liveHorizonDays": 10,
