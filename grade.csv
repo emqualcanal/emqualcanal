@@ -3,103 +3,530 @@
 # Vários canais na mesma coluna: separe com / . Exemplo: SporTV/Premiere
 # As lives do YouTube entram sozinhas no site (link Assistir). Na grade, coloque só o canal de TV/streaming; se o canal também passa no YouTube, o link aparece junto no mesmo cartão.
 data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
-# Brasileirão Série A 2026: transmissões conforme a tabela detalhada da CBF (atualização de 29/10/2026). Confira se houve mudança.
-# Copa do Rei (Disney+/ESPN): horário de Brasília
-# convertido do horário oficial de início (CET menos 4 h).
-# Liga das Nações da UEFA (Disney+/ESPN): horário de Brasília
-# convertido do horário oficial de início (CET menos 4 h).
-# Champions League Feminina: horários e canais conforme informado (17:00 do PSG x Bayern deduzido do texto simultaneamente/enquanto).
-# Quinta-feira, 12/11 (artes EQC)
-# Sexta-feira, 13/11 (artes EQC)
-# Terça 01/12/2026 (arte EQC)
-# Quarta 02/12/2026 (artes EQC)
-
-# Quinta 03/12/2026 (artes EQC)
-
-# Sexta 04/12/2026 (artes EQC)
-
-# Sábado 05/12/2026 (artes EQC)
-# Domingo 06/12/2026 (artes EQC)
-06/12/2026;10:00;LaLiga;Osasuna;Elche;;;CazéTV;15ª rodada
-06/12/2026;12:15;LaLiga;Athletic Bilbao;Real Madrid;;;CazéTV;15ª rodada
-06/12/2026;14:30;LaLiga;Getafe;Valencia;;;CazéTV;15ª rodada
-06/12/2026;17:00;LaLiga;Atlético de Madrid;Real Betis;;;CazéTV;15ª rodada
-06/12/2026;10:30;Campeonato Holandês;Ajax;Utrecht;;;Disney+;
-06/12/2026;10:30;Campeonato Holandês;Go Ahead Eagles;Twente;;;Disney+;
-06/12/2026;11:00;Premier League;Newcastle;Sunderland;;ESPN;Disney+;14ª rodada
-06/12/2026;11:00;Premier League;Everton;Fulham;;ESPN 2;Disney+;14ª rodada
-06/12/2026;13:30;Premier League;Tottenham;Arsenal;;ESPN;Disney+;14ª rodada
-06/12/2026;11:00;Campeonato Francês;Troyes;Lyon;;;CazéTV;13ª rodada
-06/12/2026;13:15;Campeonato Francês;Rennes;Brest;;;CazéTV;13ª rodada
-06/12/2026;16:45;Campeonato Francês;Olympique de Marseille;Nice;;;CazéTV;13ª rodada
-06/12/2026;11:00;Campeonato Russo;Spartak Moscow;Dynamo Moscow;;Band Sports;;
-06/12/2026;11:30;Bundesliga;Schalke 04;Borussia Dortmund;;X Sports/SportyNet;CazéTV/SportyNet;12ª rodada
-06/12/2026;13:30;Bundesliga;Elversberg;Stuttgart;;SportyNet;GOAT (YouTube)/SportyNet;12ª rodada
-06/12/2026;13:00;Superliga Sérvia;Vojvodina;Novi Pazar;;;Canal GOL Brasil (YouTube);
-06/12/2026;14:00;MLS;Charlotte;FC Cincinnati;;;Apple TV;
-06/12/2026;17:30;MLS;FC Dallas;St. Louis City;;TNT Sports;Apple TV;
-06/12/2026;20:30;MLS;Vancouver Whitecaps;SJ Earthquakes;;;Apple TV;
-06/12/2026;16:00;Copa do Brasil;Grêmio;Palmeiras;Globo;SporTV/Premiere;ge tv/Prime Video;Final
-06/12/2026;17:00;Copa Paraíba;Treze;Serra Branca;;;Metrópoles Esportes (YouTube);
-06/12/2026;19:00;Campeonato Uruguaio;Peñarol;Liverpool-URU;;;Disney+;Final
-06/12/2026;19:00;Campeonato Argentino;River Plate;Independiente;;;Disney+;Semifinal
-06/12/2026;22:00;Campeonato Argentino;Rosario Central;Boca Juniors;;;Disney+;Semifinal
-06/12/2026;21:00;Concacaf Central American Cup;Alajuelense;Cartaginés;;;Disney+;
-06/12/2026;08:30;Campeonato Italiano;Genoa;Torino;;ESPN;Disney+;14ª rodada
-06/12/2026;11:00;Campeonato Italiano;Lazio;Atalanta;;ESPN 4;Disney+;14ª rodada
-06/12/2026;14:00;Campeonato Italiano;Juventus;Udinese;;SportyNet;SportyNet/Disney+;14ª rodada
-06/12/2026;16:45;Campeonato Italiano;Milan;Parma;;ESPN;Disney+;14ª rodada
-06/12/2026;09:00;EFL Championship;Burnley;Preston North End;;;Disney+;
-06/12/2026;09:30;2. Bundesliga;Darmstadt 98;Eintracht Braunschweig;;;JP Esportes (YouTube);
-06/12/2026;09:30;2. Bundesliga;Wolfsburg;Magdeburg;;;RomárioTV (YouTube);
-06/12/2026;09:30;2. Bundesliga;St. Pauli;Heidenheim;;;OneFootball;
-06/12/2026;10:00;Campeonato Dinamarquês;Midtjylland;Silkeborg;;;Canal GOL Brasil (YouTube);
-06/12/2026;10:00;Süperlig Turca;Besiktas;Samsunspor;;;Disney+;
-06/12/2026;13:00;Süperlig Turca;Trabzonspor;Çorum;;ESPN 4;Disney+;
-# Segunda 07/12/2026 (arte EQC)
-07/12/2026;11:00;Copa do Mundo Sub-17;Itália;Brasil;;SporTV 2;CazéTV;Quartas de final
-07/12/2026;13:00;Copa do Mundo Sub-17;Espanha;Argentina;;;CazéTV;Quartas de final
-07/12/2026;13:00;AFC Champions League Elite;Al-Qadsiah;Al-Shamal;;;Disney+;
-07/12/2026;15:15;AFC Champions League Elite;Al-Hilal;Al-Ain;;ESPN 4;Disney+;
-07/12/2026;14:30;Campeonato Italiano;Venezia;Sassuolo;;;ESPN Brasil/Disney+;14ª rodada
-07/12/2026;16:45;Campeonato Italiano;Fiorentina;Cagliari;;SportyNet;SportyNet/Disney+;14ª rodada
-07/12/2026;16:30;Copa da Inglaterra;Guiseley;Notts County;;;Disney+;
-07/12/2026;17:00;LaLiga;Sevilla;Málaga;;;CazéTV;14ª rodada
-07/12/2026;17:00;Campeonato Escocês;Hibernian;Rangers;;;Canal GOL Brasil (YouTube);
-07/12/2026;17:15;Liga Portugal;Alverca;Moreirense;;;Disney+;
-# Terça 08/12/2026 (Champions League, divulgação TNT Sports)
-08/12/2026;13:30;Champions League;Villarreal;Sabah;;TNT;HBO Max;
-08/12/2026;14:30;Champions League;Viking;Feyenoord;;Space;HBO Max;
-08/12/2026;15:45;Champions League;Aston Villa;PSG;;;TNT Sports (YouTube)/HBO Max;
-08/12/2026;16:45;Champions League;Barcelona;Manchester City;;TNT;HBO Max;
-08/12/2026;16:45;Champions League;Manchester United;RB Leipzig;;Space;HBO Max;
-08/12/2026;16:45;Champions League;Bayern;Slavia Praga;;;HBO Max;
-08/12/2026;16:45;Champions League;Roma;Sporting;;;HBO Max;
-08/12/2026;16:45;Champions League;Napoli;Club Brugge;;;HBO Max;
-08/12/2026;16:45;Champions League;AEK Atenas;Galatasaray;;;HBO Max;
-# Quarta 09/12/2026 (Champions League, divulgação TNT Sports)
-09/12/2026;13:30;Champions League;Real Betis;Como;;TNT;HBO Max;
-09/12/2026;14:30;Champions League;Slovan Bratislava;Shakhtar Donetsk;;Space;HBO Max;
-09/12/2026;15:45;Champions League;Liverpool;Porto;;TNT;TNT Sports (YouTube)/HBO Max;
-09/12/2026;16:45;Champions League;Arsenal;Real Madrid;;;HBO Max;
-09/12/2026;16:45;Champions League;PSV;Atlético de Madrid;;Space;HBO Max;
-09/12/2026;16:45;Champions League;Borussia Dortmund;Inter de Milão;;;HBO Max;
-09/12/2026;16:45;Champions League;LASK;Fenerbahçe;;;HBO Max;
-09/12/2026;16:45;Champions League;Lens;Bodø/Glimt;;;HBO Max;
-09/12/2026;16:45;Champions League;Stuttgart;Lille;;;HBO Max;
-# Campeonato Catarinense 2027 - 1ª rodada (tabela divulgada pela FCF; canais a definir)
+# Atualização de 27/12/2026: jogos de 27/12/2026 a 10/01/2027 revisados; jogos já realizados removidos. Horário de Brasília.
+# Copinha 2027 e Copa do Brasil 2027: Paulistão (YouTube) com partes ainda incompletas. Catarinense e Carioca 2027: canais (e horários do Carioca) a definir.
+# Domingo 27/12/2026
+27/12/2026;08:30;Série B Italiana;Modena;Palermo;;SportyNet;SportyNet;
+27/12/2026;09:00;Campeonato Escocês;Hearts;Hibernian;;;Canal GOL Brasil (YouTube);
+27/12/2026;09:30;Campeonato Belga;Anderlecht;St. Truiden;;;DAZN;
+27/12/2026;11:00;Premier League;Coventry City;Chelsea;;ESPN;Disney+;17ª rodada
+27/12/2026;12:30;Liga Portugal;Santa Clara;Estrela da Amadora;;;ESPN Brasil/Disney+;
+27/12/2026;13:00;AFC Champions League Elite;Al Nassr;Al Wasl;;ESPN 4;Disney+;
+27/12/2026;13:30;Premier League;Manchester United;Nottingham Forest;;ESPN;Disney+;17ª rodada
+27/12/2026;14:30;Campeonato Belga;Gent;Royal Antwerp;;;DAZN;
+27/12/2026;16:00;Premier League;Crystal Palace;Arsenal;;;CazéTV/Disney+;17ª rodada
+# Segunda 28/12/2026
+28/12/2026;15:00;Liga Portugal;Marítimo;Braga;;;Disney+;
+28/12/2026;15:45;Liga Portugal;Gil Vicente;Arouca;;;Disney+;
+28/12/2026;17:45;Liga Portugal;Porto;Nacional;;;Disney+;
+# Terça 29/12/2026
+29/12/2026;15:00;EFL Championship;Wrexham;Blackburn Rovers;;;Disney+;
+29/12/2026;15:45;Liga Portugal;Casa Pia;Famalicão;;;Disney+;
+29/12/2026;16:30;Premier League;Hull City;Leeds United;;;Disney+;18ª rodada
+29/12/2026;16:30;Premier League;Tottenham;Brighton;;;Disney+;18ª rodada
+29/12/2026;16:45;EFL Championship;Bristol City;Stoke City;;;Disney+;
+29/12/2026;16:45;EFL Championship;Burnley;Lincoln City;;;Disney+;
+29/12/2026;16:45;EFL Championship;Derby County;Sheffield United;;;Disney+;
+29/12/2026;16:45;EFL Championship;Middlesbrough;Bolton Wanderers;;;Disney+;
+29/12/2026;16:45;EFL Championship;Millwall;Portsmouth;;;Disney+;
+29/12/2026;16:45;EFL Championship;Norwich City;Charlton;;;Disney+;
+29/12/2026;16:45;EFL Championship;Swansea City;Queens Park Rangers;;;Disney+;
+29/12/2026;16:45;EFL Championship;Watford;Wolverhampton;;;Disney+;
+29/12/2026;16:45;EFL Championship;West Bromwich Albion;Preston North End;;;Disney+;
+29/12/2026;17:00;EFL Championship;Birmingham City;Cardiff City;;;Disney+;
+29/12/2026;17:15;EFL Championship;Southampton;West Ham United;;;Disney+;
+29/12/2026;17:15;Premier League;Everton;Manchester City;;;Disney+;18ª rodada
+29/12/2026;17:45;Liga Portugal;Benfica;Sporting;;;Disney+;
+# Quarta 30/12/2026
+30/12/2026;16:30;Premier League;Coventry City;Brentford;;;Disney+;18ª rodada
+30/12/2026;16:30;Premier League;Crystal Palace;Bournemouth;;;Disney+;18ª rodada
+30/12/2026;16:30;Premier League;Fulham;Arsenal;;;Disney+;18ª rodada
+30/12/2026;16:30;Premier League;Manchester United;Sunderland;;;Disney+;18ª rodada
+30/12/2026;16:30;Premier League;Newcastle;Nottingham Forest;;;Disney+;18ª rodada
+30/12/2026;17:15;Liga Portugal;Estoril;Alverca;;;Disney+;
+30/12/2026;17:15;Premier League;Aston Villa;Liverpool;;;Disney+;18ª rodada
+30/12/2026;17:15;Premier League;Ipswich Town;Chelsea;;;Disney+;18ª rodada
+# Quinta 31/12/2026
+31/12/2026;10:10;Campeonato Saudita;Al Ettifaq;Al Fayha;;;A definir;17ª rodada
+31/12/2026;12:10;Campeonato Saudita;Al Kholood;Al Hazem;;;A definir;17ª rodada
+31/12/2026;14:00;Campeonato Saudita;Al Ittihad;Al Taawon;;;A definir;17ª rodada
+# Sexta 01/01/2027
+01/01/2027;09:30;EFL Championship;Millwall;Wolverhampton;;;Disney+;
+01/01/2027;09:50;Campeonato Saudita;Abha;Al Fateh;;;A definir;17ª rodada
+01/01/2027;11:00;Campeonato Saudita;Neom;Al Ahli;;;A definir;17ª rodada
+01/01/2027;12:00;EFL Championship;Birmingham City;Portsmouth;;;Disney+;
+01/01/2027;12:00;EFL Championship;Bristol City;West Ham United;;;Disney+;
+01/01/2027;12:00;EFL Championship;Derby County;Blackburn Rovers;;;Disney+;
+01/01/2027;12:00;EFL Championship;Middlesbrough;Preston North End;;;Disney+;
+01/01/2027;12:00;EFL Championship;Norwich City;Lincoln City;;;Disney+;
+01/01/2027;12:00;EFL Championship;Southampton;Cardiff City;;;Disney+;
+01/01/2027;12:00;EFL Championship;Swansea City;Charlton;;;Disney+;
+01/01/2027;12:00;EFL Championship;Watford;Queens Park Rangers;;;Disney+;
+01/01/2027;12:00;EFL Championship;West Bromwich Albion;Stoke City;;;Disney+;
+01/01/2027;12:00;EFL Championship;Wrexham;Bolton Wanderers;;;Disney+;
+01/01/2027;13:30;Campeonato Saudita;Al Nassr;Al Hilal;;;A definir;17ª rodada
+01/01/2027;14:30;EFL Championship;Burnley;Sheffield United;;;Disney+;
+01/01/2027;17:00;Premier League;Leeds United;Everton;;;Disney+;19ª rodada
+# Sábado 02/01/2027
+02/01/2027;08:30;Campeonato Italiano;Cagliari;Genoa;;;Disney+;17ª rodada
+02/01/2027;09:30;Premier League;Brighton;Manchester United;;;Disney+;19ª rodada
+02/01/2027;10:00;LaLiga;Rayo Vallecano;Atlético de Madrid;;;CazéTV;18ª rodada
+02/01/2027;10:30;Campeonato Saudita;Al Faisaly;Al Riyadh;;;A definir;17ª rodada
+02/01/2027;11:00;Campeonato Italiano;Fiorentina;Lazio;;;Disney+;17ª rodada
+02/01/2027;11:00;Campeonato Italiano;Torino;Venezia;;;Disney+;17ª rodada
+02/01/2027;11:55;Campeonato Saudita;Al Diriyah;Al Shabab;;;A definir;17ª rodada
+02/01/2027;12:00;Premier League;Arsenal;Ipswich Town;;;Disney+;19ª rodada
+02/01/2027;12:00;Premier League;Brentford;Crystal Palace;;;Disney+;19ª rodada
+02/01/2027;12:00;Premier League;Liverpool;Coventry City;;;Disney+;19ª rodada
+02/01/2027;12:00;Premier League;Nottingham Forest;Fulham;;;Disney+;19ª rodada
+02/01/2027;12:00;Premier League;Sunderland;Hull City;;;Disney+;19ª rodada
+02/01/2027;12:15;LaLiga;Levante;Valencia;;;CazéTV;18ª rodada
+02/01/2027;12:45;Copinha;América-SP;Athletic-MG;;;Paulistão (YouTube);1ª fase
+02/01/2027;13:00;Campeonato Francês;Brest;Olympique de Marseille;;;A definir;15ª rodada
+02/01/2027;13:30;Campeonato Saudita;Al Qadsiah;Al Khaleej;;;A definir;17ª rodada
+02/01/2027;14:00;Campeonato Italiano;Roma;Frosinone;;;Disney+;17ª rodada
+02/01/2027;14:30;LaLiga;Real Sociedad;Osasuna;;;CazéTV;18ª rodada
+02/01/2027;14:30;Premier League;Bournemouth;Aston Villa;;;Disney+;19ª rodada
+02/01/2027;15:00;Copinha;Grêmio;Araucária-PR;;;Paulistão (YouTube);1ª fase
+02/01/2027;16:30;Campeonato Pernambucano;Sport;Decisão;;;A definir;1ª rodada
+02/01/2027;16:45;Campeonato Italiano;Monza;Milan;;;Disney+;17ª rodada
+02/01/2027;17:00;Campeonato Francês;Lorient;Auxerre;;;A definir;15ª rodada
+02/01/2027;17:00;Campeonato Francês;Monaco;Nice;;;CazéTV;15ª rodada
+02/01/2027;17:00;Campeonato Francês;Paris FC;Le Havre;;;A definir;15ª rodada
+02/01/2027;17:00;Campeonato Francês;Toulouse;Angers;;;A definir;15ª rodada
+02/01/2027;17:00;Campeonato Francês;Troyes;Rennes;;;A definir;15ª rodada
+02/01/2027;17:00;LaLiga;Espanyol;Barcelona;;;CazéTV;18ª rodada
+02/01/2027;17:30;Liga Portugal;Sporting;Santa Clara;;;Disney+;
+02/01/2027;19:00;Campeonato Pernambucano;Íbis;Maguary;;;A definir;1ª rodada
+02/01/2027;19:00;Copinha;Atlético-MG;Ponte Preta;;;CazéTV;1ª fase
+02/01/2027;21:15;Copinha;Francana-SP;União-TO;;;Paulistão (YouTube);1ª fase
+# Domingo 03/01/2027
+03/01/2027;08:30;Campeonato Italiano;Inter de Milão;Sassuolo;;;Disney+;17ª rodada
+03/01/2027;08:45;Copinha;Real Soccer-SP;Tirol-CE;;;Paulistão (YouTube);1ª fase
+03/01/2027;08:45;Copinha;União Mogi-SP;Barra-SC;;;Paulistão (YouTube);1ª fase
+03/01/2027;10:00;LaLiga;Villarreal;Sevilla;;;CazéTV;18ª rodada
+03/01/2027;11:00;Campeonato Francês;Le Mans;Lyon;;;A definir;15ª rodada
+03/01/2027;11:00;Campeonato Italiano;Como;Lecce;;;Disney+;17ª rodada
+03/01/2027;11:00;Campeonato Italiano;Udinese;Atalanta;;;Disney+;17ª rodada
+03/01/2027;11:00;Campeonato Paranaense;São Joseense;Cascavel-PR;;;FPF TV (YouTube);1ª rodada
+03/01/2027;11:00;Copinha;Corinthians;Cerrado-GO;Record;;;1ª fase
+03/01/2027;11:00;Copinha;Vasco;Camaçariense-BA;Record;;;1ª fase
+03/01/2027;11:00;Premier League;Chelsea;Newcastle;;;Disney+;19ª rodada
+03/01/2027;12:15;LaLiga;Real Madrid;Getafe;;;CazéTV;18ª rodada
+03/01/2027;12:30;Liga Portugal;Moreirense;Académico de Viseu;;;Disney+;
+03/01/2027;12:45;Copinha;Comercial Tietê-SP;Macapá;;;Paulistão (YouTube);1ª fase
+03/01/2027;12:45;Copinha;José Bonifácio-SP;Olímpico-SE;;;Paulistão (YouTube);1ª fase
+03/01/2027;12:45;Copinha;Juventus-SP;Canaã-DF;;;Paulistão (YouTube);1ª fase
+03/01/2027;12:45;Copinha;Meia Noite-SP;CSE-AL;;;Paulistão (YouTube);1ª fase
+03/01/2027;12:45;Copinha;Paulinense-SP;São José-RS;;;Paulistão (YouTube);1ª fase
+03/01/2027;13:15;Campeonato Francês;Lille;Strasbourg;;;A definir;15ª rodada
+03/01/2027;13:30;Premier League;Manchester City;Tottenham;;;Disney+;19ª rodada
+03/01/2027;14:00;Campeonato Italiano;Parma;Napoli;;;Disney+;17ª rodada
+03/01/2027;14:30;LaLiga;Málaga;Elche;;;CazéTV;18ª rodada
+03/01/2027;14:30;LaLiga;Racing de Santander;Athletic Bilbao;;;CazéTV;18ª rodada
+03/01/2027;15:00;Copinha;América-RJ;Guarani-SP;;;Paulistão (YouTube);1ª fase
+03/01/2027;15:00;Copinha;Avaí;Noroeste;;;Paulistão (YouTube);1ª fase
+03/01/2027;15:00;Copinha;Chapecoense;Bangu;;;Paulistão (YouTube);1ª fase
+03/01/2027;15:00;Copinha;Criciúma;EC São Bernardo;;;Paulistão (YouTube);1ª fase
+03/01/2027;15:00;Copinha;Cuiabá;Coimbra-MG;;;Paulistão (YouTube);1ª fase
+03/01/2027;15:00;Copinha;Náutico;Ituano;;;Paulistão (YouTube);1ª fase
+03/01/2027;15:00;Copinha;Referência-SP;Monte Roraima;;;Paulistão (YouTube);1ª fase
+03/01/2027;16:00;Campeonato Paranaense;Paraná;Paranavaí;;;FPF TV (YouTube);1ª rodada
+03/01/2027;16:00;Campeonato Pernambucano;Petrolina;Santa Cruz-PE;;;A definir;1ª rodada
+03/01/2027;16:00;Copinha;Vitória;CSA;;;Paulistão (YouTube);1ª fase
+03/01/2027;16:00;Copinha;Votuporanguense;Paulistano-MT;;;Paulistão (YouTube);1ª fase
+03/01/2027;16:45;Campeonato Francês;Lens;PSG;;;CazéTV;15ª rodada
+03/01/2027;16:45;Campeonato Italiano;Bologna;Juventus;;;Disney+;17ª rodada
+03/01/2027;16:45;Copinha;Coritiba;Botafogo-SP;;;Paulistão (YouTube);1ª fase
+03/01/2027;17:00;Campeonato Cearense;ICASA;Maranguape;;;A definir;1ª rodada
+03/01/2027;17:00;Campeonato Mineiro;North;URT;;;A definir;1ª rodada
+03/01/2027;17:00;LaLiga;Celta de Vigo;Deportivo La Coruña;;;CazéTV;18ª rodada
+03/01/2027;17:15;Copinha;América-RN;Sertãozinho;;;Paulistão (YouTube);1ª fase
+03/01/2027;17:15;Copinha;Grêmio Prudente;Rio Branco-ES;;;Paulistão (YouTube);1ª fase
+03/01/2027;17:30;Liga Portugal;Vitória de Guimarães;Rio Ave;;;Disney+;
+03/01/2027;17:45;Copinha;Olímpia-SP;Juventude Samas-MA;;;Paulistão (YouTube);1ª fase
+03/01/2027;18:15;Campeonato Pernambucano;Náutico;Central;;;A definir;1ª rodada
+03/01/2027;18:15;Copinha;Fortaleza;Mirassol;;;Paulistão (YouTube);1ª fase
+03/01/2027;18:15;Copinha;VOCEM-SP;Fluminense-PI;;;Paulistão (YouTube);1ª fase
+03/01/2027;18:45;Copinha;Comercial-SP;QFC-RN;;;Paulistão (YouTube);1ª fase
+03/01/2027;19:00;Copinha;I9-SP;União ABC-MS;;;Paulistão (YouTube);1ª fase
+03/01/2027;19:00;Copinha;Santos;Itabaiana-SE;;;CazéTV;1ª fase
+03/01/2027;20:00;Copinha;Goiás;Red Bull Bragantino;;;Paulistão (YouTube);1ª fase
+03/01/2027;20:30;Campeonato Pernambucano;Retrô-PE;Vitória-PE;;;A definir;1ª rodada
+03/01/2027;21:00;Copinha;Botafogo;Capivariano;;;CazéTV;1ª fase
+03/01/2027;21:15;Copinha;União São João;Porto Vitória-ES;;;Paulistão (YouTube);1ª fase
+03/01/2027;A definir;Campeonato Goiano;Anapolina;Agro;;;A definir;1ª rodada
+# Segunda 04/01/2027
+04/01/2027;08:45;Copinha;Nacional-SP;Patriotas-PR;;;Paulistão (YouTube);1ª fase
+04/01/2027;11:00;Copinha;Sport;São Bernardo FC;;;Paulistão (YouTube);1ª fase
+04/01/2027;12:45;Copinha;Atlético Guaratinguetá-SP;Rio Grande-RN;;;Paulistão (YouTube);1ª fase
+04/01/2027;12:45;Copinha;Cosmopolitano-SP;Madureira;;;Paulistão (YouTube);1ª fase
+04/01/2027;12:45;Copinha;Flamengo-SP;Campo Grande-MS;;;Paulistão (YouTube);1ª fase
+04/01/2027;12:45;Copinha;Ibrachina-SP;Paysandu;;;Paulistão (YouTube);1ª fase
+04/01/2027;12:45;Copinha;Itaquaquecetuba-SP;Sobradinho-DF;;;Paulistão (YouTube);1ª fase
+04/01/2027;15:00;Copinha;América-MG;Ferroviária;;;Paulistão (YouTube);1ª fase
+04/01/2027;15:00;Copinha;Atlético-GO;Brasiliense-DF;;;Paulistão (YouTube);1ª fase
+04/01/2027;15:00;Copinha;Ceará;XV de Piracicaba;;;Paulistão (YouTube);1ª fase
+04/01/2027;15:00;Copinha;Remo;Água Santa;;;Paulistão (YouTube);1ª fase
+04/01/2027;15:00;Copinha;Vila Nova;São José-SP;;;Paulistão (YouTube);1ª fase
+04/01/2027;16:45;Copinha;Centro Olímpico-SP;Sampaio Corrêa-RJ;;;Paulistão (YouTube);1ª fase
+04/01/2027;16:45;Copinha;Grêmio São-Carlense-SP;Capitão Poço-PA;;;Paulistão (YouTube);1ª fase
+04/01/2027;16:45;Copinha;Juventude;Fluminense de Feira;;;Paulistão (YouTube);1ª fase
+04/01/2027;16:45;Copinha;Terceiro Milênio-SP;Tailândia-PA;;;Paulistão (YouTube);1ª fase
+04/01/2027;17:00;LaLiga;Real Betis;Alavés;;;CazéTV;18ª rodada
+04/01/2027;17:15;Copinha;Internacional;Independência-AC;;;Paulistão (YouTube);1ª fase
+04/01/2027;17:15;Liga Portugal;Estoril;Marítimo;;;Disney+;
+04/01/2027;18:45;Copinha;Osasco Sporting-SP;Batalhão-TO;;;Paulistão (YouTube);1ª fase
+04/01/2027;18:45;Copinha;XV de Jaú-SP;Ji-Paraná-RO;;;Paulistão (YouTube);1ª fase
+04/01/2027;19:00;Copinha;CRB;Portuguesa Santista;;;Paulistão (YouTube);1ª fase
+04/01/2027;19:00;Copinha;Retrô-PE;Portuguesa-SP;;;Paulistão (YouTube);1ª fase
+04/01/2027;19:00;Copinha;São Paulo;Quixadá-CE;;;CazéTV/Paulistão (YouTube);1ª fase
+04/01/2027;19:00;Copinha;Sfera-SP;São Paulo-AP;;;Paulistão (YouTube);1ª fase
+04/01/2027;19:30;Copinha;Taubaté-SP;Grêmio Sampaio-RR;;;Paulistão (YouTube);1ª fase
+04/01/2027;20:00;Campeonato Paranaense;Coritiba;Cianorte;;;FPF TV (YouTube);1ª rodada
+04/01/2027;21:00;Copinha;Bahia;Novorizontino;;;Paulistão (YouTube);1ª fase
+04/01/2027;21:00;Copinha;Fluminense;Fast Clube-AM;;;CazéTV;1ª fase
+# Terça 05/01/2027
+05/01/2027;08:45;Copinha;América-SP;Araucária-PR;;;Paulistão (YouTube);1ª fase
+05/01/2027;11:00;Copinha;Athletic-MG;Grêmio;;;Paulistão (YouTube);1ª fase
+05/01/2027;14:30;Campeonato Italiano;Genoa;Monza;;;Disney+;18ª rodada
+05/01/2027;14:30;Campeonato Italiano;Venezia;Roma;;;Disney+;18ª rodada
+05/01/2027;15:00;Copinha;Cruzeiro;Treze-PB;Record;;;1ª fase
+05/01/2027;16:30;Premier League;Arsenal;Brentford;;;Disney+;20ª rodada
+05/01/2027;16:30;Premier League;Brighton;Bournemouth;;;Disney+;20ª rodada
+05/01/2027;16:30;Premier League;Everton;Aston Villa;;;Disney+;20ª rodada
+05/01/2027;16:30;Premier League;Nottingham Forest;Hull City;;;Disney+;20ª rodada
+05/01/2027;16:45;Campeonato Italiano;Milan;Fiorentina;;;Disney+;18ª rodada
+05/01/2027;17:00;Copa do Rei;Rayo Majadahonda;Atlético de Madrid;;;Disney+;Oitavas de final
+05/01/2027;17:15;Copinha;Santo André;Amadense-SE;;;Paulistão (YouTube);1ª fase
+05/01/2027;17:15;Premier League;Sunderland;Liverpool;;;Disney+;20ª rodada
+05/01/2027;18:45;Copinha;Santa Cruz-PE;Cascavel-PR;;;Paulistão (YouTube);1ª fase
+05/01/2027;18:45;Copinha;União-TO;Atlético-MG;;;Paulistão (YouTube);1ª fase
+05/01/2027;19:30;Campeonato Cearense;Ferroviário;Floresta;;;A definir;1ª rodada
+05/01/2027;19:30;Copa do Brasil;Capitão Poço-PA;Atlético-PI;;;CBF TV;1ª fase
+05/01/2027;19:30;Copa do Brasil;Madureira;Serra;;SporTV/Premiere;;1ª fase
+05/01/2027;19:30;Copa do Brasil;Marcílio Dias;Primavera;;;Disney+;1ª fase
+05/01/2027;19:30;Copa do Brasil;União-TO;Sport Sinop;;;CBF TV;1ª fase
+05/01/2027;20:00;Campeonato Paranaense;Athletico;Azuriz;;;FPF TV (YouTube);1ª rodada
+05/01/2027;21:00;Campeonato Cearense;Horizonte;Ceará;;;A definir;1ª rodada
+05/01/2027;21:00;Copinha;Francana-SP;Ponte Preta;;;Paulistão (YouTube);1ª fase
+05/01/2027;21:00;Copinha;Palmeiras;Pinheiro-MA;;;CazéTV;1ª fase
+05/01/2027;21:30;Copa do Brasil;Capivariano;Bataguassu;;ESPN;Disney+;1ª fase
+# Quarta 06/01/2027
+06/01/2027;08:30;Campeonato Italiano;Juventus;Torino;;;Disney+;18ª rodada
+06/01/2027;08:45;Copinha;Canaã-DF;Criciúma;;;Paulistão (YouTube);1ª fase
+06/01/2027;08:45;Copinha;José Bonifácio-SP;Guarani-SP;;;Paulistão (YouTube);1ª fase
+06/01/2027;11:00;Campeonato Italiano;Frosinone;Bologna;;;Disney+;18ª rodada
+06/01/2027;11:00;Campeonato Italiano;Lecce;Parma;;;Disney+;18ª rodada
+06/01/2027;11:00;Copinha;Juventus-SP;EC São Bernardo;;;Paulistão (YouTube);1ª fase
+06/01/2027;11:00;Copinha;Olímpico-SE;América-RJ;;;Paulistão (YouTube);1ª fase
+06/01/2027;12:30;Copa do Rei;Antequera;Real Sociedad;;;Disney+;Oitavas de final
+06/01/2027;12:45;Copinha;Comercial Tietê-SP;Ituano;;;Paulistão (YouTube);1ª fase
+06/01/2027;12:45;Copinha;Meia Noite-SP;Coimbra-MG;;;Paulistão (YouTube);1ª fase
+06/01/2027;12:45;Copinha;Paulinense-SP;Noroeste;;;Paulistão (YouTube);1ª fase
+06/01/2027;12:45;Copinha;União Mogi-SP;Camaçariense-BA;;;Paulistão (YouTube);1ª fase
+06/01/2027;14:00;Campeonato Italiano;Atalanta;Como;;;Disney+;18ª rodada
+06/01/2027;14:45;Copa do Rei;Athletic Bilbao;Deportivo La Coruña;;;Disney+;Oitavas de final
+06/01/2027;15:00;Copinha;Barra-SC;Vasco;;;CazéTV;1ª fase
+06/01/2027;15:00;Copinha;CSE-AL;Cuiabá;;;Paulistão (YouTube);1ª fase
+06/01/2027;15:00;Copinha;Macapá;Náutico;;;Paulistão (YouTube);1ª fase
+06/01/2027;15:00;Copinha;São José-RS;Avaí;;;Paulistão (YouTube);1ª fase
+06/01/2027;15:15;Copinha;União São João;Itabaiana-SE;;;Paulistão (YouTube);1ª fase
+06/01/2027;16:00;Copinha;VOCEM-SP;CSA;;;Paulistão (YouTube);1ª fase
+06/01/2027;16:30;Premier League;Crystal Palace;Chelsea;;;Disney+;20ª rodada
+06/01/2027;16:30;Premier League;Fulham;Tottenham;;;Disney+;20ª rodada
+06/01/2027;16:30;Premier League;Ipswich Town;Coventry City;;;Disney+;20ª rodada
+06/01/2027;16:45;Campeonato Italiano;Lazio;Inter de Milão;;;Disney+;18ª rodada
+06/01/2027;16:45;Copinha;Comercial-SP;Capivariano;;;Paulistão (YouTube);1ª fase
+06/01/2027;16:45;Copinha;Juventude Samas-MA;Goiás;;;Paulistão (YouTube);1ª fase
+06/01/2027;16:45;Copinha;Referência-SP;Sertãozinho;;;Paulistão (YouTube);1ª fase
+06/01/2027;17:00;Copa do Rei;CE Europa;Real Madrid;;;Disney+;Oitavas de final
+06/01/2027;17:15;Premier League;Leeds United;Manchester City;;;Disney+;20ª rodada
+06/01/2027;17:30;Copinha;Porto Vitória-ES;Santos;Record;;;1ª fase
+06/01/2027;18:30;Campeonato Pernambucano;Maguary;Petrolina;;;A definir;2ª rodada
+06/01/2027;18:45;Copinha;Fluminense-PI;Vitória;;;Paulistão (YouTube);1ª fase
+06/01/2027;18:45;Copinha;Grêmio Prudente;Bangu;;;Paulistão (YouTube);1ª fase
+06/01/2027;18:45;Copinha;I9-SP;Botafogo-SP;;;Paulistão (YouTube);1ª fase
+06/01/2027;18:45;Copinha;Real Soccer-SP;Cerrado-GO;;;Paulistão (YouTube);1ª fase
+06/01/2027;18:45;Copinha;Votuporanguense;Mirassol;;;Paulistão (YouTube);1ª fase
+06/01/2027;19:00;Campeonato Mineiro;América-MG;Pouso Alegre;;SporTV/Premiere;;1ª rodada
+06/01/2027;19:00;Campeonato Mineiro;Atlético-MG;Minas do Sul;;SporTV/Premiere;;1ª rodada
+06/01/2027;19:00;Campeonato Paranaense;Foz do Iguaçu;Londrina;;;FPF TV (YouTube);1ª rodada
+06/01/2027;19:00;Copinha;Monte Roraima;América-RN;;;Paulistão (YouTube);1ª fase
+06/01/2027;19:00;Copinha;Olímpia-SP;Red Bull Bragantino;;;Paulistão (YouTube);1ª fase
+06/01/2027;19:00;Copinha;QFC-RN;Botafogo;;;CazéTV;1ª fase
+06/01/2027;19:30;Campeonato Cearense;Maracanã;Iguatu;;;A definir;1ª rodada
+06/01/2027;19:30;Copa do Brasil;Agro;Baré;;;CBF TV;1ª fase
+06/01/2027;19:30;Copa do Brasil;Castanhal;São José-AP;;;CBF TV;1ª fase
+06/01/2027;19:30;Copa do Brasil;CSE-AL;Potiguar de Mossoró;;;Disney+;1ª fase
+06/01/2027;19:30;Copa do Brasil;ICASA;Decisão;;ESPN;Disney+;1ª fase
+06/01/2027;19:30;Copa do Brasil;Jequié;North;;ESPN;Disney+;1ª fase
+06/01/2027;19:30;Copa do Brasil;Naviraiense;São Joseense;;;CBF TV;1ª fase
+06/01/2027;19:30;Copa do Brasil;Paraná;Novo Hamburgo;;SporTV/Premiere;ge tv;1ª fase
+06/01/2027;19:30;Copa do Brasil;Rondoniense;Rio Branco-AC;;ESPN;Disney+;1ª fase
+06/01/2027;19:30;Copa do Brasil;Vitória-ES;Porto-BA;;;CBF TV;1ª fase
+06/01/2027;20:30;Campeonato Cearense;Fortaleza;Itapipoca;;;A definir;1ª rodada
+06/01/2027;20:30;Campeonato Paranaense;Operário;Maringá;;;FPF TV (YouTube);1ª rodada
+06/01/2027;20:30;Campeonato Pernambucano;Central;Santa Cruz-PE;;;A definir;2ª rodada
+06/01/2027;21:00;Copinha;Paulistano-MT;Fortaleza;;;Paulistão (YouTube);1ª fase
+06/01/2027;21:00;Copinha;Rio Branco-ES;Chapecoense;;;Paulistão (YouTube);1ª fase
+06/01/2027;21:00;Copinha;Tirol-CE;Corinthians;;;CazéTV;1ª fase
+06/01/2027;21:00;Copinha;União ABC-MS;Coritiba;;;Paulistão (YouTube);1ª fase
+06/01/2027;21:30;Campeonato Mineiro;Villa Nova-MG;Cruzeiro;;SporTV/Premiere;;1ª rodada
+06/01/2027;21:30;Copa do Brasil;Bangu;União São João;;ESPN;Disney+;1ª fase
+06/01/2027;A definir;Campeonato Goiano;Aparecidense;Goianésia;;;A definir;1ª rodada
+06/01/2027;A definir;Campeonato Goiano;Goiás;Anápolis;;;A definir;1ª rodada
+# Quinta 07/01/2027
+07/01/2027;10:35;Campeonato Saudita;Al Fayha;Neom;;;A definir;18ª rodada
+07/01/2027;12:10;Campeonato Saudita;Al Kholood;Al Ittihad;;;A definir;18ª rodada
+07/01/2027;12:45;Copinha;Campo Grande-MS;Ceará;;;Paulistão (YouTube);1ª fase
+07/01/2027;12:45;Copinha;Cosmopolitano-SP;Água Santa;;;Paulistão (YouTube);1ª fase
+07/01/2027;12:45;Copinha;Nacional-SP;São Bernardo FC;;;Paulistão (YouTube);1ª fase
+07/01/2027;12:45;Copinha;Paysandu;Atlético-GO;;;Paulistão (YouTube);1ª fase
+07/01/2027;12:45;Copinha;Rio Grande-RN;Vila Nova;;;Paulistão (YouTube);1ª fase
+07/01/2027;12:45;Copinha;Sobradinho-DF;América-MG;;;Paulistão (YouTube);1ª fase
+07/01/2027;13:30;Campeonato Saudita;Al Fateh;Al Nassr;;;A definir;18ª rodada
+07/01/2027;14:30;Campeonato Italiano;Sassuolo;Udinese;;;Disney+;18ª rodada
+07/01/2027;15:00;Copa do Rei;Castellón;Real Betis;;;Disney+;Oitavas de final
+07/01/2027;15:00;Copinha;Atlético Guaratinguetá-SP;São José-SP;;;Paulistão (YouTube);1ª fase
+07/01/2027;15:00;Copinha;Flamengo-SP;XV de Piracicaba;;;Paulistão (YouTube);1ª fase
+07/01/2027;15:00;Copinha;Ibrachina-SP;Brasiliense-DF;;;Paulistão (YouTube);1ª fase
+07/01/2027;15:00;Copinha;Itaquaquecetuba-SP;Ferroviária;;;Paulistão (YouTube);1ª fase
+07/01/2027;15:00;Copinha;Madureira;Remo;;;Paulistão (YouTube);1ª fase
+07/01/2027;15:00;Copinha;Patriotas-PR;Sport;;;Paulistão (YouTube);1ª fase
+07/01/2027;16:00;Copa do Rei;Tenerife;Sevilla;;;Disney+;Oitavas de final
+07/01/2027;16:45;Campeonato Italiano;Napoli;Cagliari;;;Disney+;18ª rodada
+07/01/2027;16:45;Copinha;Ji-Paraná-RO;Bahia;;;Paulistão (YouTube);1ª fase
+07/01/2027;16:45;Copinha;São Paulo-AP;Juventude;;;Paulistão (YouTube);1ª fase
+07/01/2027;16:45;Copinha;Terceiro Milênio-SP;Portuguesa-SP;;;Paulistão (YouTube);1ª fase
+07/01/2027;17:00;Copa do Rei;Sporting de Gijón;Barcelona;;;Disney+;Oitavas de final
+07/01/2027;17:00;Copa do Rei;Valencia;Alavés;;;Disney+;Oitavas de final
+07/01/2027;17:00;Copinha;Capitão Poço-PA;São Paulo;Record;;;1ª fase
+07/01/2027;17:00;Premier League;Manchester United;Newcastle;;;Disney+;20ª rodada
+07/01/2027;18:45;Copinha;Sampaio Corrêa-RJ;CRB;;;Paulistão (YouTube);1ª fase
+07/01/2027;18:45;Copinha;Taubaté-SP;Independência-AC;;;Paulistão (YouTube);1ª fase
+07/01/2027;19:00;Campeonato Pernambucano;Vitória-PE;Sport;;;A definir;2ª rodada
+07/01/2027;19:00;Copinha;Batalhão-TO;Fluminense;;;CazéTV;1ª fase
+07/01/2027;19:00;Copinha;Sfera-SP;Fluminense de Feira;;;Paulistão (YouTube);1ª fase
+07/01/2027;19:00;Copinha;Tailândia-PA;Retrô-PE;;;Paulistão (YouTube);1ª fase
+07/01/2027;19:00;Copinha;XV de Jaú-SP;Novorizontino;;;Paulistão (YouTube);1ª fase
+07/01/2027;19:15;Copinha;Grêmio São-Carlense-SP;Quixadá-CE;;;Paulistão (YouTube);1ª fase
+07/01/2027;19:30;Copa do Brasil;Cametá;Oratório;;;CBF TV;1ª fase
+07/01/2027;19:30;Copa do Brasil;Sobradinho-DF;Anapolina;;ESPN;Disney+;1ª fase
+07/01/2027;19:30;Copa do Brasil;URT;Boavista-RJ;;SporTV/Premiere;;1ª fase
+07/01/2027;21:00;Campeonato Pernambucano;Náutico;Retrô-PE;;;A definir;2ª rodada
+07/01/2027;21:00;Copinha;Centro Olímpico-SP;Portuguesa Santista;;;Paulistão (YouTube);1ª fase
+07/01/2027;21:00;Copinha;Grêmio Sampaio-RR;Internacional;;;CazéTV;1ª fase
+07/01/2027;21:15;Copinha;Osasco Sporting-SP;Fast Clube-AM;;;Paulistão (YouTube);1ª fase
+07/01/2027;21:30;Copa do Brasil;Ji-Paraná-RO;Galvez;;;CBF TV;1ª fase
+07/01/2027;21:30;Copa do Brasil;Luverdense;Gurupi;;ESPN;Disney+;1ª fase
+07/01/2027;A definir;Campeonato Goiano;Atlético-GO;Crac;;;A definir;1ª rodada
+07/01/2027;A definir;Campeonato Goiano;Goiatuba;Rio Verde;;;A definir;1ª rodada
+07/01/2027;A definir;Campeonato Goiano;Jataiense;Vila Nova;;;A definir;1ª rodada
+# Sexta 08/01/2027
+08/01/2027;08:45;Copinha;Araucária-PR;Athletic-MG;;;Paulistão (YouTube);1ª fase
+08/01/2027;10:35;Campeonato Saudita;Al Faisaly;Al Hilal;;;A definir;18ª rodada
+08/01/2027;11:00;Copinha;América-SP;Grêmio;;;CazéTV;1ª fase
+08/01/2027;11:45;Campeonato Saudita;Al Khaleej;Al Taawon;;;A definir;18ª rodada
+08/01/2027;14:00;Campeonato Saudita;Al Ahli;Al Diriyah;;;A definir;18ª rodada
+08/01/2027;16:30;Bundesliga;Borussia Dortmund;Mainz;;;A definir;15ª rodada
+08/01/2027;16:30;Copa da Inglaterra;Leicester City;Wigan Athletic;;;Disney+;3ª fase
+08/01/2027;16:30;Copa da Inglaterra;Southampton;Millwall;;;Disney+;3ª fase
+08/01/2027;16:30;Copa da Inglaterra;Wolverhampton;Everton;;;Disney+;3ª fase
+08/01/2027;16:45;Copa da Inglaterra;Bradford City;Arsenal;;;Disney+;3ª fase
+08/01/2027;16:45;Copinha;Santo André;Treze-PB;;;Paulistão (YouTube);1ª fase
+08/01/2027;17:00;LaLiga;Elche;Getafe;;;CazéTV;19ª rodada
+08/01/2027;18:00;Copinha;Ponte Preta;União-TO;;;Paulistão (YouTube);1ª fase
+08/01/2027;18:45;Copinha;Pinheiro-MA;Santa Cruz-PE;;;Paulistão (YouTube);1ª fase
+08/01/2027;19:00;Copinha;Amadense-SE;Cruzeiro;;;CazéTV;1ª fase
+08/01/2027;20:15;Copinha;Francana-SP;Atlético-MG;;;Paulistão (YouTube);1ª fase
+08/01/2027;21:00;Copinha;Palmeiras;Cascavel-PR;Record;;;1ª fase
+# Sábado 09/01/2027
+09/01/2027;09:15;Copa da Inglaterra;Bolton Wanderers;Burnley;;;Disney+;3ª fase
+09/01/2027;09:15;Copa da Inglaterra;Newport County;Swansea City;;;Disney+;3ª fase
+09/01/2027;09:15;Copa da Inglaterra;Shrewsbury Town;Birmingham City;;;Disney+;3ª fase
+09/01/2027;09:15;Copa da Inglaterra;Sunderland;Middlesbrough;;;Disney+;3ª fase
+09/01/2027;09:30;Campeonato Saudita;Al Hazem;Abha;;;A definir;18ª rodada
+09/01/2027;10:00;Copinha;Comercial-SP;Botafogo;Record;;;1ª fase
+09/01/2027;10:00;Copinha;Real Soccer-SP;Corinthians;Record;;;1ª fase
+09/01/2027;10:30;Copinha;União Mogi-SP;Vasco;;;CazéTV;1ª fase
+09/01/2027;11:00;Campeonato Italiano;Monza;Frosinone;;;Disney+;19ª rodada
+09/01/2027;11:30;Bundesliga;Eintracht Frankfurt;Schalke 04;;;A definir;15ª rodada
+09/01/2027;11:30;Bundesliga;Hoffenheim;Elversberg;;;A definir;15ª rodada
+09/01/2027;11:30;Bundesliga;Köln;Freiburg;;;A definir;15ª rodada
+09/01/2027;11:30;Bundesliga;Paderborn;RB Leipzig;;;A definir;15ª rodada
+09/01/2027;11:30;Bundesliga;Stuttgart;Augsburg;;;A definir;15ª rodada
+09/01/2027;12:00;Campeonato Saudita;Al Riyadh;Al Ettifaq;;;A definir;18ª rodada
+09/01/2027;12:00;Copa da Inglaterra;Barnet;York City;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Blackpool;Queens Park Rangers;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Charlton;Rotherham United;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Crewe Alexandra;Notts County;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Fulham;Brighton;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Ipswich Town;Bournemouth;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Leyton Orient;Chesterfield;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Luton Town;Portsmouth;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Milton Keynes Dons;Cardiff City;;;Disney+;3ª fase
+09/01/2027;12:00;Copa da Inglaterra;Sheffield United;Lincoln City;;;Disney+;3ª fase
+09/01/2027;12:15;LaLiga;Deportivo La Coruña;Rayo Vallecano;;;CazéTV;19ª rodada
+09/01/2027;12:45;Copinha;Camaçariense-BA;Barra-SC;;;Paulistão (YouTube);1ª fase
+09/01/2027;12:45;Copinha;Capivariano;QFC-RN;;;Paulistão (YouTube);1ª fase
+09/01/2027;12:45;Copinha;Cerrado-GO;Tirol-CE;;;Paulistão (YouTube);1ª fase
+09/01/2027;12:45;Copinha;Coimbra-MG;CSE-AL;;;Paulistão (YouTube);1ª fase
+09/01/2027;12:45;Copinha;EC São Bernardo;Canaã-DF;;;Paulistão (YouTube);1ª fase
+09/01/2027;12:45;Copinha;Guarani-SP;Olímpico-SE;;;Paulistão (YouTube);1ª fase
+09/01/2027;12:45;Copinha;Ituano;Macapá;;;Paulistão (YouTube);1ª fase
+09/01/2027;12:45;Copinha;Noroeste;São José-RS;;;Paulistão (YouTube);1ª fase
+09/01/2027;13:30;Campeonato Saudita;Al Qadsiah;Al Shabab;;;A definir;18ª rodada
+09/01/2027;14:00;Campeonato Italiano;Roma;Milan;;;Disney+;19ª rodada
+09/01/2027;14:15;Copa da Inglaterra;Nottingham Forest;Liverpool;;;Disney+;3ª fase
+09/01/2027;14:15;Copa da Inglaterra;Wrexham;Watford;;;Disney+;3ª fase
+09/01/2027;14:30;Bundesliga;Borussia Mönchengladbach;Bayern de Munique;;;A definir;15ª rodada
+09/01/2027;14:45;Copa da Inglaterra;Aston Villa;Bristol City;;;Disney+;3ª fase
+09/01/2027;14:45;Copa da Inglaterra;Leeds United;Crystal Palace;;;Disney+;3ª fase
+09/01/2027;15:00;Copinha;Bangu;Rio Branco-ES;;;Paulistão (YouTube);1ª fase
+09/01/2027;15:00;Copinha;Comercial Tietê-SP;Náutico;;;Paulistão (YouTube);1ª fase
+09/01/2027;15:00;Copinha;José Bonifácio-SP;América-RJ;;;Paulistão (YouTube);1ª fase
+09/01/2027;15:00;Copinha;Juventus-SP;Criciúma;;;Paulistão (YouTube);1ª fase
+09/01/2027;15:00;Copinha;Meia Noite-SP;Cuiabá;;;Paulistão (YouTube);1ª fase
+09/01/2027;15:00;Copinha;Paulinense-SP;Avaí;;;Paulistão (YouTube);1ª fase
+09/01/2027;15:00;Copinha;Sertãozinho;Monte Roraima;;;Paulistão (YouTube);1ª fase
+09/01/2027;15:30;Campeonato Paraense;Izabelense;Urumajó;;;Varanda Esporte & Entretenimento (YouTube);1ª rodada
+09/01/2027;16:00;Campeonato Baiano;Vitória;Feira FC;;;A definir;1ª rodada
 09/01/2027;16:00;Campeonato Catarinense;Santa Catarina;Brusque;;;A definir;1ª rodada
+09/01/2027;16:00;Campeonato Maranhense;IAPE;Sampaio Corrêa-MA;;;A definir;1ª rodada
+09/01/2027;16:00;Campeonato Paranaense;Athletico;Paranavaí;;;FPF TV (YouTube);2ª rodada
+09/01/2027;16:00;Campeonato Paranaense;Cascavel-PR;Cianorte;;;FPF TV (YouTube);2ª rodada
+09/01/2027;16:00;Campeonato Paranaense;Londrina;Coritiba;;;FPF TV (YouTube);2ª rodada
+09/01/2027;16:00;Campeonato Paranaense;Maringá;Azuriz;;;FPF TV (YouTube);2ª rodada
+09/01/2027;16:00;Campeonato Paranaense;Paraná;Foz do Iguaçu;;;FPF TV (YouTube);2ª rodada
+09/01/2027;16:00;Campeonato Paranaense;São Joseense;Operário;;;FPF TV (YouTube);2ª rodada
+09/01/2027;16:00;Campeonato Paulista;Corinthians;Novorizontino;;TNT;HBO Max;1ª rodada
+09/01/2027;16:00;Campeonato Potiguar;América-RN;Alecrim;;;A definir;1ª rodada
+09/01/2027;16:00;Campeonato Potiguar;QFC-RN;Palmeira;;;A definir;1ª rodada
+09/01/2027;16:00;Copinha;CSA;Fluminense-PI;;;Paulistão (YouTube);1ª fase
+09/01/2027;16:00;Copinha;Mirassol;Paulistano-MT;;;Paulistão (YouTube);1ª fase
+09/01/2027;16:30;Campeonato Cearense;Floresta;Fortaleza;;;A definir;2ª rodada
+09/01/2027;16:30;Campeonato Mineiro;Uberlândia;Atlético-MG;;SporTV/Premiere;;2ª rodada
+09/01/2027;16:30;Campeonato Pernambucano;Santa Cruz-PE;Maguary;;;A definir;3ª rodada
+09/01/2027;16:45;Campeonato Italiano;Bologna;Genoa;;;Disney+;19ª rodada
+09/01/2027;16:45;Copinha;Botafogo-SP;União ABC-MS;;;Paulistão (YouTube);1ª fase
+09/01/2027;16:45;Copinha;Itabaiana-SE;Porto Vitória-ES;;;Paulistão (YouTube);1ª fase
 09/01/2027;17:00;Campeonato Catarinense;Camboriú;Hercílio Luz;;;A definir;1ª rodada
+09/01/2027;17:00;Campeonato Paulista;Ferroviária;Portuguesa-SP;;;HBO Max;1ª rodada
+09/01/2027;17:00;Campeonato Sul-Mato-Grossense;Operário-MS;Naviraiense;;;A definir;1ª rodada
+09/01/2027;17:00;Copa da Inglaterra;Exeter City;Manchester City;;;Disney+;3ª fase
+09/01/2027;17:15;Copinha;Grêmio Prudente;Chapecoense;;;Paulistão (YouTube);1ª fase
+09/01/2027;17:15;Copinha;Referência-SP;América-RN;;;Paulistão (YouTube);1ª fase
+09/01/2027;18:00;Campeonato Cearense;Maranguape;Horizonte;;;A definir;2ª rodada
+09/01/2027;18:00;Campeonato Paraense;Remo;São Raimundo;;;Varanda Esporte & Entretenimento (YouTube);1ª rodada
+09/01/2027;18:15;Copinha;VOCEM-SP;Vitória;;;Paulistão (YouTube);1ª fase
+09/01/2027;18:15;Copinha;Votuporanguense;Fortaleza;;;Paulistão (YouTube);1ª fase
+09/01/2027;18:30;Campeonato Baiano;Fluminense de Feira;Juazeirense;;;A definir;1ª rodada
+09/01/2027;18:45;Campeonato Paulista;Red Bull Bragantino;Noroeste;;TNT;HBO Max;1ª rodada
+09/01/2027;18:45;Copinha;Red Bull Bragantino;Juventude Samas-MA;;;Paulistão (YouTube);1ª fase
+09/01/2027;19:00;Campeonato Pernambucano;Decisão;Central;;;A definir;3ª rodada
+09/01/2027;19:00;Copinha;I9-SP;Coritiba;;;Paulistão (YouTube);1ª fase
+09/01/2027;19:00;Copinha;União São João;Santos;;;CazéTV;1ª fase
+09/01/2027;19:30;Campeonato Cearense;Itapipoca;Ferroviário;;;A definir;2ª rodada
+09/01/2027;19:30;Campeonato Maranhense;Imperatriz;Lago Verde;;;A definir;1ª rodada
+09/01/2027;20:30;Campeonato Paulista;Capivariano;Palmeiras;Record;;CazéTV/HBO Max;1ª rodada
+09/01/2027;21:00;Campeonato Baiano;Jequié;Galícia;;;A definir;1ª rodada
+09/01/2027;21:00;Copinha;Olímpia-SP;Goiás;;;Paulistão (YouTube);1ª fase
+09/01/2027;A definir;Campeonato Goiano;Agro;Aparecidense;;;A definir;2ª rodada
+09/01/2027;A definir;Campeonato Goiano;Anápolis;Jataiense;;;A definir;2ª rodada
+09/01/2027;A definir;LaLiga;Atlético de Madrid;Racing de Santander;;;CazéTV;19ª rodada
+09/01/2027;A definir;LaLiga;Real Madrid;Levante;;;CazéTV;19ª rodada
+# Domingo 10/01/2027
+10/01/2027;08:30;Campeonato Italiano;Como;Lazio;;;Disney+;19ª rodada
+10/01/2027;08:45;Copinha;Água Santa;Madureira;;;Paulistão (YouTube);1ª fase
+10/01/2027;08:45;Copinha;Brasiliense-DF;Paysandu;;;Paulistão (YouTube);1ª fase
+10/01/2027;08:45;Copinha;Fast Clube-AM;Batalhão-TO;;;Paulistão (YouTube);1ª fase
+10/01/2027;08:45;Copinha;Ferroviária;Sobradinho-DF;;;Paulistão (YouTube);1ª fase
+10/01/2027;08:45;Copinha;Portuguesa-SP;Tailândia-PA;;;Paulistão (YouTube);1ª fase
+10/01/2027;08:45;Copinha;Quixadá-CE;Capitão Poço-PA;;;Paulistão (YouTube);1ª fase
+10/01/2027;08:45;Copinha;São José-SP;Rio Grande-RN;;;Paulistão (YouTube);1ª fase
+10/01/2027;09:00;Copa da Inglaterra;Coventry City;Barrow;;;Disney+;3ª fase
+10/01/2027;10:00;Campeonato Paraense;Santa Rosa;Águia de Marabá;;;Varanda Esporte & Entretenimento (YouTube);1ª rodada
+10/01/2027;10:00;LaLiga;Alavés;Real Sociedad;;;CazéTV;19ª rodada
+10/01/2027;10:30;Copa da Inglaterra;Mansfield Town;Tottenham;;;Disney+;3ª fase
+10/01/2027;11:00;Campeonato Italiano;Fiorentina;Lecce;;;Disney+;19ª rodada
+10/01/2027;11:00;Campeonato Italiano;Parma;Venezia;;;Disney+;19ª rodada
+10/01/2027;11:00;Copinha;Atlético Guaratinguetá-SP;Vila Nova;;;Paulistão (YouTube);1ª fase
+10/01/2027;11:00;Copinha;Cosmopolitano-SP;Remo;;;Paulistão (YouTube);1ª fase
+10/01/2027;11:00;Copinha;Grêmio São-Carlense-SP;São Paulo;Record;;;1ª fase
+10/01/2027;11:00;Copinha;Ibrachina-SP;Atlético-GO;;;Paulistão (YouTube);1ª fase
+10/01/2027;11:00;Copinha;Itaquaquecetuba-SP;América-MG;;;Paulistão (YouTube);1ª fase
+10/01/2027;11:00;Copinha;Osasco Sporting-SP;Fluminense;Record;;;1ª fase
+10/01/2027;11:00;Copinha;Terceiro Milênio-SP;Retrô-PE;;;Paulistão (YouTube);1ª fase
+10/01/2027;11:30;Bundesliga;Werder Bremen;Union Berlin;;;A definir;15ª rodada
+10/01/2027;11:30;Copa da Inglaterra;Brentford;Hull City;;;Disney+;3ª fase
+10/01/2027;11:30;Copa da Inglaterra;Grimsby Town;Reading;;;Disney+;3ª fase
+10/01/2027;11:30;Copa da Inglaterra;Norwich City;Derby County;;;Disney+;3ª fase
+10/01/2027;11:30;Copa da Inglaterra;Preston North End;West Ham United;;;Disney+;3ª fase
+10/01/2027;11:30;Copa da Inglaterra;West Bromwich Albion;Stoke City;;;Disney+;3ª fase
+10/01/2027;12:15;LaLiga;Espanyol;Real Betis;;;CazéTV;19ª rodada
+10/01/2027;12:15;LaLiga;Valencia;Málaga;;;CazéTV;19ª rodada
+10/01/2027;12:30;Liga Portugal;Alverca;Marítimo;;;Disney+;
+10/01/2027;12:30;Liga Portugal;Nacional;Gil Vicente;;;Disney+;
+10/01/2027;12:45;Copinha;São Bernardo FC;Patriotas-PR;;;Paulistão (YouTube);1ª fase
+10/01/2027;12:45;Copinha;XV de Piracicaba;Campo Grande-MS;;;Paulistão (YouTube);1ª fase
+10/01/2027;13:30;Bundesliga;Hamburger SV;Bayer Leverkusen;;;A definir;15ª rodada
+10/01/2027;13:30;Copa da Inglaterra;Chelsea;Manchester United;;;Disney+;3ª fase
+10/01/2027;14:00;Campeonato Italiano;Torino;Atalanta;;;Disney+;19ª rodada
+10/01/2027;14:30;LaLiga;Athletic Bilbao;Villarreal;;;CazéTV;19ª rodada
+10/01/2027;15:00;Campeonato Paulista;Juventus-SP;São Bernardo FC;;;HBO Max;1ª rodada
+10/01/2027;15:00;Campeonato Potiguar;Potiguar de Mossoró;Santa Cruz-RN;;;A definir;1ª rodada
+10/01/2027;15:00;Copinha;Flamengo-SP;Ceará;;;Paulistão (YouTube);1ª fase
+10/01/2027;15:00;Copinha;Fluminense de Feira;São Paulo-AP;;;Paulistão (YouTube);1ª fase
+10/01/2027;15:00;Copinha;Nacional-SP;Sport;;;Paulistão (YouTube);1ª fase
+10/01/2027;15:00;Copinha;Novorizontino;Ji-Paraná-RO;;;Paulistão (YouTube);1ª fase
+10/01/2027;15:00;Copinha;Portuguesa Santista;Sampaio Corrêa-RJ;;;Paulistão (YouTube);1ª fase
+10/01/2027;15:00;Liga Portugal;Académico de Viseu;Casa Pia;;;Disney+;
+10/01/2027;15:00;Liga Portugal;Arouca;Benfica;;;Disney+;
+10/01/2027;15:00;Liga Portugal;Rio Ave;Moreirense;;;Disney+;
+10/01/2027;16:00;Campeonato Baiano;Bahia;SSA;;;A definir;1ª rodada
 10/01/2027;16:00;Campeonato Catarinense;Barra;Avaí;;;A definir;1ª rodada
+10/01/2027;16:00;Campeonato Cearense;Iguatu;ICASA;;;A definir;2ª rodada
+10/01/2027;16:00;Campeonato Maranhense;MAC;Luminense;;;A definir;1ª rodada
+10/01/2027;16:00;Campeonato Maranhense;Moto Club;Olímpia;;;A definir;1ª rodada
+10/01/2027;16:00;Campeonato Paraense;Amazônia;Tuna Luso;;;Varanda Esporte & Entretenimento (YouTube);1ª rodada
+10/01/2027;16:00;Campeonato Paulista;Santos;Guarani-SP;;TNT;HBO Max;1ª rodada
+10/01/2027;16:00;Campeonato Pernambucano;Íbis;Vitória-PE;;;A definir;3ª rodada
+10/01/2027;16:00;Campeonato Potiguar;ABC;Laguna;;;A definir;1ª rodada
+10/01/2027;16:45;Campeonato Italiano;Inter de Milão;Juventus;;;Disney+;19ª rodada
+10/01/2027;16:45;Copinha;Independência-AC;Grêmio Sampaio-RR;;;Paulistão (YouTube);1ª fase
+10/01/2027;17:00;Campeonato Paraense;Cametá;Castanhal;;;Varanda Esporte & Entretenimento (YouTube);1ª rodada
+10/01/2027;17:00;Campeonato Paraense;Paysandu;Capitão Poço-PA;;;Varanda Esporte & Entretenimento (YouTube);1ª rodada
+10/01/2027;17:00;Campeonato Paulista;Primavera;Botafogo-SP;;;HBO Max;1ª rodada
+10/01/2027;17:00;LaLiga;Osasuna;Barcelona;;;CazéTV;19ª rodada
+10/01/2027;17:15;Copinha;Centro Olímpico-SP;CRB;;;Paulistão (YouTube);1ª fase
+10/01/2027;17:15;Copinha;Sfera-SP;Juventude;;;Paulistão (YouTube);1ª fase
+10/01/2027;17:15;Copinha;XV de Jaú-SP;Bahia;;;Paulistão (YouTube);1ª fase
+10/01/2027;17:30;Liga Portugal;Braga;Porto;;;Disney+;
 10/01/2027;18:00;Campeonato Catarinense;Criciúma;Concórdia;;;A definir;1ª rodada
+10/01/2027;18:00;Campeonato Cearense;Ceará;Maracanã;;;A definir;2ª rodada
+10/01/2027;18:00;Campeonato Mineiro;Cruzeiro;Betim;;SporTV/Premiere;;2ª rodada
+10/01/2027;18:00;Campeonato Pernambucano;Sport;Náutico;;;A definir;3ª rodada
+10/01/2027;18:30;Campeonato Baiano;Porto-BA;Jacuipense;;;A definir;1ª rodada
 10/01/2027;19:00;Campeonato Catarinense;Chapecoense;Marcílio Dias;;;A definir;1ª rodada
-# Campeonato Carioca 2027 - rodadas 1 e 2 (horário e canais a definir)
+10/01/2027;19:00;Copinha;Taubaté-SP;Internacional;;;CazéTV;1ª fase
+10/01/2027;20:00;Campeonato Pernambucano;Retrô-PE;Petrolina;;;A definir;3ª rodada
+10/01/2027;20:30;Campeonato Paulista;São Paulo;Mirassol;Record;;CazéTV/HBO Max;1ª rodada
+10/01/2027;A definir;Campeonato Goiano;Crac;Goiatuba;;;A definir;2ª rodada
+10/01/2027;A definir;Campeonato Goiano;Goianésia;Anapolina;;;A definir;2ª rodada
+10/01/2027;A definir;Campeonato Goiano;Rio Verde;Atlético-GO;;;A definir;2ª rodada
+10/01/2027;A definir;Campeonato Goiano;Vila Nova;Goiás;;;A definir;2ª rodada
+# Segunda 11/01/2027
+11/01/2027;19:00;Copinha;Palmeiras;Santa Cruz-PE;;;CazéTV;1ª fase
+11/01/2027;21:00;Copinha;Santo André;Cruzeiro;;;CazéTV;1ª fase
+# Quarta 13/01/2027
 13/01/2027;A definir;Campeonato Carioca;Flamengo;Boavista-RJ;;;A definir;1ª rodada
 13/01/2027;A definir;Campeonato Carioca;Vasco;Madureira;;;A definir;1ª rodada
 13/01/2027;A definir;Campeonato Carioca;Bangu;Portuguesa-RJ;;;A definir;1ª rodada
 13/01/2027;A definir;Campeonato Carioca;Botafogo;Sampaio Corrêa-RJ;;;A definir;1ª rodada
 13/01/2027;A definir;Campeonato Carioca;Fluminense;Volta Redonda;;;A definir;1ª rodada
 13/01/2027;A definir;Campeonato Carioca;Nova Iguaçu;Americano;;;A definir;1ª rodada
+# Domingo 17/01/2027
 17/01/2027;A definir;Campeonato Carioca;Portuguesa-RJ;Flamengo;;;A definir;2ª rodada
 17/01/2027;A definir;Campeonato Carioca;Boavista-RJ;Vasco;;;A definir;2ª rodada
 17/01/2027;A definir;Campeonato Carioca;Botafogo;Bangu;;;A definir;2ª rodada

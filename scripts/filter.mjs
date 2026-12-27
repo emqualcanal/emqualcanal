@@ -12,7 +12,7 @@ function findMatches(text, words) {
 }
 
 // "Time A x Time B", "Time A vs Time B", "Time A 2x1 Time B"
-const MATCHUP = /\s(x|×|vs\.?)\s|\d\s?[x×]\s?\d/;
+const MATCHUP = /\s(x|×|vs\.?|versus|\u{1F19A})\s|\d\s?[x×]\s?\d/u;
 
 // Palavras sempre ignoradas, além das do config.json.
 // Outras modalidades e conteúdos que não são a transmissão ao vivo de uma partida de futebol.
@@ -59,11 +59,16 @@ const DESC_SPORTS = [
 // Canais cujas lives são quase sempre programas de estúdio: só entram se o título disser "com imagens".
 const IMAGES_ONLY = ["espn brasil"];
 
+// Nesses canais, estas competições são transmitidas de verdade (com imagens), mesmo que o título não diga "com imagens".
+// Pode ser ampliada no config.json em "imagesOnlyAllow". O título ainda precisa ter "Time x Time".
+const IMAGES_ONLY_ALLOW = ["liga portugal", "campeonato portugues", "primeira liga de portugal", "liga betclic"];
+
 export function filterReason(title, cfg, description = "", channel = "", allowImagesOnly = false) {
   const t = norm(title);
   const withImages = /\bcom imagens?\b/.test(t) && !/\bsem imagens?\b/.test(t);
   if (!withImages && !allowImagesOnly && [...IMAGES_ONLY, ...(cfg.imagesOnlyChannels || [])].some((c) => norm(channel).includes(norm(c)))) {
-    return "canal de programas: só entra com “com imagens” no título";
+    const liberada = findMatches(t, [...IMAGES_ONLY_ALLOW, ...(cfg.imagesOnlyAllow || [])]).length > 0 && MATCHUP.test(t);
+    if (!liberada) return "canal de programas: só entra com “com imagens” no título";
   }
   const hits = findMatches(t, [...ALWAYS_EXCLUDE, ...(cfg.excludeKeywords || [])])
     .filter((w) => !(withImages && SOFT.has(norm(w.trim()))))

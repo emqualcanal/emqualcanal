@@ -46,7 +46,7 @@ const RULES = [
   [/ligue 1|campeonato frances/, "Campeonato Francês", "Europa", "fr"],
   [/taca de portugal|copa de portugal/, "Taça de Portugal", "Europa", "pt"],
   [/taca da liga/, "Taça da Liga", "Europa", "pt"],
-  [/liga portugal 2|segunda liga/, "Liga Portugal 2", "Europa", "pt"],
+  [/liga portugal 2(?!\d)|segunda liga/, "Liga Portugal 2", "Europa", "pt"],
   [/liga portugal|primeira liga|campeonato portugues|liga betclic|liga bwin/, "Campeonato Português", "Europa", "pt"],
   [/eredivisie/, "Campeonato Holandês", "Europa", "nl"],
   [/superliga suica|swiss super league|super league suica/, "Superliga Suíça", "Europa", "ch"],
@@ -318,7 +318,7 @@ export function teamsOf(title) {
   const parts = clean.split(/\s*\|\s*|\s*[-–—]\s+|:\s+|\s+I\s+/);
   const found = [];
   for (const p of parts) {
-    const m = p.match(/^\s*(.+?)\s+(?:x|×|vs\.?)\s+(.+?)\s*$/i) || p.match(/^\s*(.+?)\s+\d+\s*[x×]\s*\d+\s+(.+?)\s*$/i);
+    const m = p.match(/^\s*(.+?)\s+(?:x|×|vs\.?|versus|\u{1F19A})\s+(.+?)\s*$/iu) || p.match(/^\s*(.+?)\s+\d+\s*[x×]\s*\d+\s+(.+?)\s*$/i);
     if (m) found.push([m[1], m[2]]);
   }
   if (found.length < 1 || found.length > 2) return { home: null, away: null };
