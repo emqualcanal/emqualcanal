@@ -89,3 +89,24 @@ export function filterReason(title, cfg, description = "", channel = "", allowIm
   }
   return null;
 }
+
+// Competições com datas conhecidas: uma live agendada FORA das janelas é replay de edição antiga
+// (ex.: Canal GOL Brasil reprisando jogos da Libertadores Sub-20 meses depois do fim do torneio).
+// As janelas ficam em config.json, em "competitionWindows". Datas em horário de Brasília, "AAAA-MM-DD".
+// "marginDays" (padrão 1) alarga cada janela dos dois lados para cobrir fuso horário e mudanças de agenda.
+const BRT_MS = 3 * 3600000;
+const ymdBrt = (iso) => new Date(Date.parse(iso) - BRT_MS).toISOString().slice(0, 10);
+export function windowReason(title, whenIso, cfg) {
+  if (!whenIso || !Number.isFinite(Date.parse(whenIso))) return null;
+  const t = norm(title);
+  const day = ymdBrt(whenIso);
+  for (const c of cfg.competitionWindows || []) {
+    const hit = (c.match || []).some((re) => new RegExp(re).test(t));
+    if (!hit) continue;
+    const margin = (c.marginDays ?? 1) * 86400000;
+    const dentro = (c.windows || []).some(([ini, fim]) =>
+      Date.parse(day) >= Date.parse(ini) - margin && Date.parse(day) <= Date.parse(fim) + margin);
+    if (!dentro) return `fora do período de ${c.name} (replay de edição antiga)`;
+  }
+  return null;
+}

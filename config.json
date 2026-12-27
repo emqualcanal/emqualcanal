@@ -151,5 +151,25 @@
     "Apple TV",
     "Netflix",
     "Globoplay"
+  ],
+  "competitionWindows": [
+    {
+      "name": "Libertadores Sub-20",
+      "match": [
+        "libertadores.{0,25}(sub|u|under)[ -]?20",
+        "(sub|u|under)[ -]?20.{0,25}libertadores"
+      ],
+      "windows": [
+        [
+          "2026-03-07",
+          "2026-03-22"
+        ],
+        [
+          "2027-03-06",
+          "2027-03-21"
+        ]
+      ],
+      "marginDays": 1
+    }
   ]
 }

@@ -1,7 +1,7 @@
 // Gera docs/data/lives.json com as transmissões de futebol ao vivo e agendadas.
 // Mesma lógica da extensão do Chrome, rodando no GitHub Actions.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { filterReason } from "./filter.mjs";
+import { filterReason, windowReason } from "./filter.mjs";
 import { classify } from "./leagues.mjs";
 import { loadGrade } from "./grade.mjs";
 import { buildEscudos } from "./escudos.mjs";
@@ -299,6 +299,7 @@ for (const raw of videos) {
   }
   reason ||= filterReason(v.title, cfg, raw.snippet.description || "", v.channel, gradeAllows(v));
   reason ||= semDireitosSerieA(v);
+  reason ||= windowReason(v.title, v.scheduled || v.started, cfg);
   if (reason) rejected.push({ ...v, reason });
   else items.push({ ...v, ...classify(v.title) });
 }
