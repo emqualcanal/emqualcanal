@@ -10,10 +10,10 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 28/12/2026;15:00;Liga Portugal;Marítimo;Braga;;ESPN;Disney+;
 28/12/2026;17:45;Liga Portugal;Porto;Nacional;;ESPN;Disney+;
 # Terça 29/12/2026
-29/12/2026;15:00;EFL Championship;Wrexham;Blackburn Rovers;;;Disney+;
+29/12/2026;15:00;EFL Championship;Wrexham;Blackburn Rovers;;ESPN;Disney+;
 29/12/2026;15:45;Liga Portugal;Casa Pia;Famalicão;;;Disney+;
 29/12/2026;16:30;Premier League;Hull City;Leeds United;;;Disney+;18ª rodada
-29/12/2026;16:30;Premier League;Tottenham;Brighton;;;Disney+;18ª rodada
+29/12/2026;16:30;Premier League;Tottenham;Brighton;;ESPN 4;Disney+;18ª rodada
 29/12/2026;16:45;EFL Championship;Bristol City;Stoke City;;;Disney+;
 29/12/2026;16:45;EFL Championship;Burnley;Lincoln City;;;Disney+;
 29/12/2026;16:45;EFL Championship;Derby County;Sheffield United;;;Disney+;
@@ -25,16 +25,18 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 29/12/2026;16:45;EFL Championship;West Bromwich Albion;Preston North End;;;Disney+;
 29/12/2026;17:00;EFL Championship;Birmingham City;Cardiff City;;;Disney+;
 29/12/2026;17:15;EFL Championship;Southampton;West Ham United;;;Disney+;
-29/12/2026;17:15;Premier League;Everton;Manchester City;;;Disney+;18ª rodada
-29/12/2026;17:45;Liga Portugal;Benfica;Sporting;;;Disney+;
+29/12/2026;17:15;Premier League;Everton;Manchester City;;ESPN;Disney+;18ª rodada
+29/12/2026;17:45;Liga Portugal;Benfica;Sporting;;ESPN 3;Disney+;
 # Quarta 30/12/2026
 30/12/2026;16:30;Premier League;Coventry City;Brentford;;;Disney+;18ª rodada
-30/12/2026;16:30;Premier League;Crystal Palace;Bournemouth;;;Disney+;18ª rodada
-30/12/2026;16:30;Premier League;Fulham;Arsenal;;;Disney+;18ª rodada
-30/12/2026;16:30;Premier League;Manchester United;Sunderland;;;Disney+;18ª rodada
+30/12/2026;16:30;Premier League;Crystal Palace;Bournemouth;;;ESPN Brasil/Disney+;18ª rodada
+30/12/2026;16:30;Premier League;Fulham;Arsenal;;ESPN;Disney+;18ª rodada
+30/12/2026;16:30;Premier League;Manchester United;Sunderland;;ESPN 2;Disney+;18ª rodada
 30/12/2026;16:30;Premier League;Newcastle;Nottingham Forest;;;Disney+;18ª rodada
+30/12/2026;16:45;Campeonato Escocês;Dundee United;Celtic;;;Canal GOL Brasil (YouTube);
+30/12/2026;16:45;Campeonato Escocês;Rangers;Dundee FC;;;Canal GOL Brasil (YouTube);
 30/12/2026;17:15;Liga Portugal;Estoril;Alverca;;;Disney+;
-30/12/2026;17:15;Premier League;Aston Villa;Liverpool;;;Disney+;18ª rodada
+30/12/2026;17:15;Premier League;Aston Villa;Liverpool;;ESPN 4;Disney+;18ª rodada
 30/12/2026;17:15;Premier League;Ipswich Town;Chelsea;;;Disney+;18ª rodada
 # Quinta 31/12/2026
 31/12/2026;10:10;Campeonato Saudita;Al Ettifaq;Al Fayha;;;A definir;17ª rodada
