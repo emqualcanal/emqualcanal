@@ -18,7 +18,8 @@
     "@tvfpfpe",
     "@federacaopr",
     "@xsports.brasil",
-    "@uolesporte"
+    "@uolesporte",
+    "@paulistao"
   ],
   "deepSearch": false,
   "deepSearchChannels": [
@@ -26,7 +27,8 @@
     "@getv",
     "@sportynetbrasil",
     "@canalgolbrasil",
-    "@canalgoatbr"
+    "@canalgoatbr",
+    "@paulistao"
   ],
   "deepPriorityEveryMin": 360,
   "deepBudgetPerDay": 0,
