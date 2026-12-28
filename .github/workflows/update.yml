@@ -1,6 +1,15 @@
 name: Atualizar lives
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "grade.csv"
+      - "escudos-manual.json"
+      - "config.json"
+      - "scripts/**"
+      - "docs/**"
+      - ".github/workflows/update.yml"
   schedule:
     - cron: "*/15 * * * *"   # a cada 15 minutos (o GitHub pode atrasar alguns minutos)
   workflow_dispatch:
