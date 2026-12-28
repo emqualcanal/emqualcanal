@@ -6,19 +6,11 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Atualização de 27/12/2026: jogos de 27/12/2026 a 10/01/2027 revisados; jogos já realizados removidos. Horário de Brasília.
 # Copinha 2027 e Copa do Brasil 2027: Paulistão (YouTube) com partes ainda incompletas. Catarinense e Carioca 2027: canais (e horários do Carioca) a definir.
 # Domingo 27/12/2026
-27/12/2026;08:30;Série B Italiana;Modena;Palermo;;SportyNet;SportyNet;
-27/12/2026;09:00;Campeonato Escocês;Hearts;Hibernian;;;Canal GOL Brasil (YouTube);
-27/12/2026;09:30;Campeonato Belga;Anderlecht;St. Truiden;;;DAZN;
-27/12/2026;11:00;Premier League;Coventry City;Chelsea;;ESPN;Disney+;17ª rodada
-27/12/2026;12:30;Liga Portugal;Santa Clara;Estrela da Amadora;;;ESPN Brasil/Disney+;
-27/12/2026;13:00;AFC Champions League Elite;Al Nassr;Al Wasl;;ESPN 4;Disney+;
-27/12/2026;13:30;Premier League;Manchester United;Nottingham Forest;;ESPN;Disney+;17ª rodada
-27/12/2026;14:30;Campeonato Belga;Gent;Royal Antwerp;;;DAZN;
-27/12/2026;16:00;Premier League;Crystal Palace;Arsenal;;;CazéTV/Disney+;17ª rodada
 # Segunda 28/12/2026
-28/12/2026;15:00;Liga Portugal;Marítimo;Braga;;;Disney+;
+28/12/2026;15:00;Liga Portugal;Marítimo;Braga;;ESPN;Disney+;
+28/12/2026;15:00;Campeonato Egípcio;Al Ahly;Al Ittihad Alexandria;;;Link Alviverde (YouTube);
 28/12/2026;15:45;Liga Portugal;Gil Vicente;Arouca;;;Disney+;
-28/12/2026;17:45;Liga Portugal;Porto;Nacional;;;Disney+;
+28/12/2026;17:45;Liga Portugal;Porto;Nacional;;ESPN;Disney+;
 # Terça 29/12/2026
 29/12/2026;15:00;EFL Championship;Wrexham;Blackburn Rovers;;;Disney+;
 29/12/2026;15:45;Liga Portugal;Casa Pia;Famalicão;;;Disney+;
