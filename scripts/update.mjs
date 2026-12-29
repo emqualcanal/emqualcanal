@@ -239,7 +239,7 @@ const videos = [];
 for (let i = 0; i < toFetch.length; i += 50) {
   try {
     const j = await yt("videos", {
-      part: "snippet,liveStreamingDetails", id: toFetch.slice(i, i + 50).join(",")
+      part: "snippet,liveStreamingDetails,contentDetails", id: toFetch.slice(i, i + 50).join(",")
     });
     videos.push(...(j.items || []));
   } catch (e) {
@@ -292,10 +292,18 @@ for (const raw of videos) {
     started: lsd.actualStartTime || null,
     thumbnail: (th.medium || th.default || {}).url || null
   };
+  const dur = /^P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(raw.contentDetails?.duration || "");
+  const durationSec = dur ? (+dur[1] || 0) * 86400 + (+dur[2] || 0) * 3600 + (+dur[3] || 0) * 60 + (+dur[4] || 0) : 0;
   let reason = null;
   if (state === "upcoming") {
     if (!v.scheduled) reason = "sem horário agendado";
     else if (now - Date.parse(v.scheduled) > staleMs) reason = "agendada, mas não iniciou";
+  }
+  // Estreia (premiere) de vídeo já gravado: uma transmissão ao vivo que ainda não começou tem duração zero.
+  // Em canais que reprisam jogos antigos (Canal GOL Brasil), vídeo agendado com duração de partida é replay.
+  if (!reason && state === "upcoming" && durationSec >= (cfg.premiereMinSeconds ?? 1200) &&
+      (cfg.premiereReplayChannels || []).some((c) => nk(v.channel).includes(nk(c)))) {
+    reason = "estreia de vídeo gravado (replay), não é transmissão ao vivo";
   }
   reason ||= filterReason(v.title, cfg, raw.snippet.description || "", v.channel, gradeAllows(v));
   reason ||= semDireitosSerieA(v);
@@ -363,6 +371,7 @@ await writeFile(`${OUT}/debug.json`, JSON.stringify({
 
 console.log(`OK: ${items.filter((v) => v.state === "live").length} ao vivo, ` +
   `${items.filter((v) => v.state !== "live").length} agendadas, ${rejected.length} descartadas. ` +
+  `Estreias gravadas descartadas: ${rejected.filter((r) => /^estreia de vídeo gravado/.test(r.reason)).length}. ` +
   `Cota usada: ${quota} unidades. Buscas reforçadas: ${searched.length}. Erros: ${errors.length}.`);
 console.log("Transmissões por método (uploads / lista de lives / RSS / busca): " +
   `${descobertas.uploads} / ${descobertas.uulv} / ${descobertas.rss} / ${descobertas.busca}; ` +

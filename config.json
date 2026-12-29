@@ -173,5 +173,9 @@
       ],
       "marginDays": 1
     }
-  ]
+  ],
+  "premiereReplayChannels": [
+    "Canal GOL Brasil"
+  ],
+  "premiereMinSeconds": 1200
 }
