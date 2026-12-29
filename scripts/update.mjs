@@ -272,6 +272,20 @@ const gradeAllows = (v) => {
   const c = classify(v.title), t = Date.parse(v.scheduled || v.started || 0);
   return espnYt.some((g) => Math.abs(Date.parse(g.start) - t) <= 3 * 36e5 && sameT(c.home, g.home) && sameT(c.away, g.away));
 };
+// Canais que passam muitos jogos antigos como se fossem lives (Canal GOL Brasil): a transmissão de verdade traz
+// "AO VIVO" no título. Sem isso, só entra se a grade confirmar o jogo naquele canal.
+const gradeConfirma = (v, re) => {
+  const c = classify(v.title), t = Date.parse(v.scheduled || v.started || 0);
+  return gradePre.items.some((g) => [...(g.open || []), ...(g.cable || []), ...(g.stream || [])].some((x) => re.test(x)) &&
+    Math.abs(Date.parse(g.start) - t) <= 3 * 36e5 && sameT(c.home, g.home) && sameT(c.away, g.away));
+};
+const exigeAoVivo = (v) => {
+  const canais = cfg.requireAoVivoChannels || [];
+  if (!canais.some((c) => nk(v.channel).includes(nk(c)))) return null;
+  if (/(^|[^a-z0-9])ao vivo([^a-z0-9]|$)/.test(String(v.title).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase())) return null;
+  const nome = canais.find((c) => nk(v.channel).includes(nk(c)));
+  return gradeConfirma(v, new RegExp(nome.replace(/\s+/g, "\\s*"), "i")) ? null : "sem “AO VIVO” no título (provável replay de jogo antigo)";
+};
 const items = [];
 const rejected = [];
 for (const raw of videos) {
@@ -307,6 +321,7 @@ for (const raw of videos) {
   }
   reason ||= filterReason(v.title, cfg, raw.snippet.description || "", v.channel, gradeAllows(v));
   reason ||= semDireitosSerieA(v);
+  reason ||= exigeAoVivo(v);
   reason ||= windowReason(v.title, v.scheduled || v.started, cfg);
   if (cfg.debugChannel && nk(v.channel).includes(nk(cfg.debugChannel))) {
     console.log(`DEBUG ${v.channel} | ${state} | ${v.scheduled || v.started} | dur=${durationSec}s | ${reason || "PASSA"} | ${v.title} | ${raw.snippet.description?.slice(0, 120).replace(/\s+/g, " ")}`);

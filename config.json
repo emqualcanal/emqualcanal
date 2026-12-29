@@ -178,5 +178,8 @@
     "Canal GOL Brasil"
   ],
   "premiereMinSeconds": 1200,
-  "debugChannel": "Canal GOL Brasil"
+  "debugChannel": "Canal GOL Brasil",
+  "requireAoVivoChannels": [
+    "Canal GOL Brasil"
+  ]
 }
