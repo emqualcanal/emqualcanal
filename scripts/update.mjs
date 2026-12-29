@@ -308,6 +308,9 @@ for (const raw of videos) {
   reason ||= filterReason(v.title, cfg, raw.snippet.description || "", v.channel, gradeAllows(v));
   reason ||= semDireitosSerieA(v);
   reason ||= windowReason(v.title, v.scheduled || v.started, cfg);
+  if (cfg.debugChannel && nk(v.channel).includes(nk(cfg.debugChannel))) {
+    console.log(`DEBUG ${v.channel} | ${state} | ${v.scheduled || v.started} | dur=${durationSec}s | ${reason || "PASSA"} | ${v.title} | ${raw.snippet.description?.slice(0, 120).replace(/\s+/g, " ")}`);
+  }
   if (reason) rejected.push({ ...v, reason });
   else items.push({ ...v, ...classify(v.title) });
 }
