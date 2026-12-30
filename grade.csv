@@ -20,9 +20,8 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 30/12/2026;17:15;Premier League;Aston Villa;Liverpool;;ESPN 4;Disney+;18ª rodada
 30/12/2026;17:15;Premier League;Ipswich Town;Chelsea;;;Disney+;18ª rodada
 # Quinta 31/12/2026
-31/12/2026;10:10;Campeonato Saudita;Al Ettifaq;Al Fayha;;;A definir;17ª rodada
-31/12/2026;12:10;Campeonato Saudita;Al Kholood;Al Hazem;;;A definir;17ª rodada
-31/12/2026;14:00;Campeonato Saudita;Al Ittihad;Al Taawon;;;A definir;17ª rodada
+31/12/2026;10:10;Campeonato Saudita;Al Ettifaq;Al Fayha;;;GOAT (YouTube);17ª rodada
+31/12/2026;14:00;Campeonato Saudita;Al Ittihad;Al Taawon;;SporTV;GOAT (YouTube);17ª rodada
 # Sexta 01/01/2027
 01/01/2027;09:30;EFL Championship;Millwall;Wolverhampton;;;Disney+;
 01/01/2027;09:50;Campeonato Saudita;Abha;Al Fateh;;;A definir;17ª rodada
