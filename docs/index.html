@@ -255,7 +255,7 @@ return out}
 
 /* ---------- grade de TV ---------- */
 const fold=s=>String(s||'').replace(/ø/gi,'o').replace(/æ/gi,'ae').replace(/ß/g,'ss').replace(/ł/gi,'l').replace(/đ/gi,'d');
-const TKA=[[/\bman\.? ?(united|utd|city)\b/g,'manchester $1'],[/\bnott'?m\.?(?=\s|$)/g,'nottingham'],[/^e\.? ?frankfurt/,'eintracht frankfurt'],[/^a\.? ?bielefeld/,'arminia bielefeld'],[/^d\.? ?dresden/,'dynamo dresden'],[/m'?gladbach|monchengladbach/,'gladbach'],[/^dep\.? /,'deportivo '],[/^ne revolution/,'new england revolution'],[/\bqpr\b/,'queens park rangers'],[/inter (?:de )?mil(?:ao|an)/,'inter'],[/ saf$/,'']];
+const TKA=[[/^(?:1\.? ?fc )?koln$/,'cologne'],[/\bman\.? ?(united|utd|city)\b/g,'manchester $1'],[/\bnott'?m\.?(?=\s|$)/g,'nottingham'],[/^e\.? ?frankfurt/,'eintracht frankfurt'],[/^a\.? ?bielefeld/,'arminia bielefeld'],[/^d\.? ?dresden/,'dynamo dresden'],[/m'?gladbach|monchengladbach/,'gladbach'],[/^dep\.? /,'deportivo '],[/^ne revolution/,'new england revolution'],[/\bqpr\b/,'queens park rangers'],[/inter (?:de )?mil(?:ao|an)/,'inter'],[/ saf$/,'']];
 const tk=s=>TKA.reduce((a,[re,to])=>a.replace(re,to),norm(fold(s))).replace(/^(?:fc|vfl|vfb|sc|ac|as|cd|sd|fk)[\s.]+/,'').replace(/[^a-z0-9]/g,'').replace(/redbull/g,'rb').replace(/mineiro/g,'mg').replace(/paranaense/g,'pr').replace(/goianiense/g,'go').replace(/^psg$/,'parissaintgermain');
 const catOf=l=>{l=norm(l||'');return (/femini/.test(l)?'F':'M')+((l.match(/sub[- ]?(\d+)/)||[])[1]||'')};
 const catOk=(a,b)=>catOf(a)===catOf(b);
