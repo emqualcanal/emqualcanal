@@ -23,22 +23,11 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 31/12/2026;10:10;Campeonato Saudita;Al Ettifaq;Al Fayha;;;GOAT (YouTube);17ª rodada
 31/12/2026;14:00;Campeonato Saudita;Al Ittihad;Al Taawon;;SporTV;GOAT (YouTube);17ª rodada
 # Sexta 01/01/2027
-01/01/2027;09:30;EFL Championship;Millwall;Wolverhampton;;;Disney+;
-01/01/2027;09:50;Campeonato Saudita;Abha;Al Fateh;;;A definir;17ª rodada
-01/01/2027;11:00;Campeonato Saudita;Neom;Al Ahli;;;A definir;17ª rodada
-01/01/2027;12:00;EFL Championship;Birmingham City;Portsmouth;;;Disney+;
-01/01/2027;12:00;EFL Championship;Bristol City;West Ham United;;;Disney+;
-01/01/2027;12:00;EFL Championship;Derby County;Blackburn Rovers;;;Disney+;
-01/01/2027;12:00;EFL Championship;Middlesbrough;Preston North End;;;Disney+;
-01/01/2027;12:00;EFL Championship;Norwich City;Lincoln City;;;Disney+;
-01/01/2027;12:00;EFL Championship;Southampton;Cardiff City;;;Disney+;
-01/01/2027;12:00;EFL Championship;Swansea City;Charlton;;;Disney+;
-01/01/2027;12:00;EFL Championship;Watford;Queens Park Rangers;;;Disney+;
-01/01/2027;12:00;EFL Championship;West Bromwich Albion;Stoke City;;;Disney+;
-01/01/2027;12:00;EFL Championship;Wrexham;Bolton Wanderers;;;Disney+;
-01/01/2027;13:30;Campeonato Saudita;Al Nassr;Al Hilal;;;A definir;17ª rodada
-01/01/2027;14:30;EFL Championship;Burnley;Sheffield United;;;Disney+;
-01/01/2027;17:00;Premier League;Leeds United;Everton;;;Disney+;19ª rodada
+01/01/2027;11:00;Campeonato Saudita;Neom;Al Ahli;;Band Sports/X Sports;GOAT (YouTube);17ª rodada
+01/01/2027;12:00;EFL League Two;Accrington Stanley;Shrewsbury Town;;;Disney+;
+01/01/2027;13:30;Campeonato Saudita;Al Nassr;Al Hilal;;Band Sports/X Sports;GOAT (YouTube);17ª rodada
+01/01/2027;14:30;EFL Championship;Burnley;Sheffield United;;ESPN;Disney+;
+01/01/2027;17:00;Premier League;Leeds United;Everton;;ESPN;Disney+;19ª rodada
 # Sábado 02/01/2027
 02/01/2027;08:30;Campeonato Italiano;Cagliari;Genoa;;;Disney+;17ª rodada
 02/01/2027;09:30;Premier League;Brighton;Manchester United;;;Disney+;19ª rodada
