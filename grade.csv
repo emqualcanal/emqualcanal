@@ -2,6 +2,7 @@
 # data (dd/mm/aaaa);hora (Brasília);campeonato;mandante;visitante;TV aberta;TV fechada;streaming;rodada (opcional)
 # Vários canais na mesma coluna: separe com / . Exemplo: SporTV/Premiere
 # As lives do YouTube entram sozinhas no site (link Assistir). Na grade, coloque só o canal de TV/streaming; se o canal também passa no YouTube, o link aparece junto no mesmo cartão.
+# SportyNet é TV por assinatura E canal gratuito no YouTube. Se a arte do EQC trouxer "sportynet" duas vezes no mesmo jogo, uma é a TV fechada e a outra o YouTube: tv fechada "SportyNet" + streaming "SportyNet (YouTube)". (Regra do Rand, 30/12/2026.)
 data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Atualização de 27/12/2026: jogos de 27/12/2026 a 10/01/2027 revisados; jogos já realizados removidos. Horário de Brasília.
 # Copinha 2027 e Copa do Brasil 2027: Paulistão (YouTube) com partes ainda incompletas. Catarinense e Carioca 2027: canais (e horários do Carioca) a definir.
