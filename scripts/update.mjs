@@ -375,6 +375,7 @@ try {
   await writeFile(`${OUT}/tabelas.json`, JSON.stringify({ generatedAt, ligas: tab.ligas }));
   console.log(tab.resumo);
   tab.log.forEach((l) => console.log("  tabela: " + l));
+  Object.entries(tab.ligas).forEach(([k, v]) => console.log(`  tabela-times ${k}: ` + v.map((t) => `${t.p}=${t.n}${t.c ? "/" + t.c : ""}`).join(" | ")));
 } catch (e) { console.log("  tabela: falhou (" + (e.message || e) + ")"); }
 await writeFile(`${OUT}/lives.json`, JSON.stringify({ generatedAt, quotaUsed: quota, paidStreaming: cfg.streamingPago || [], items }));
 await writeFile(`${OUT}/channels.json`, JSON.stringify(cache));
