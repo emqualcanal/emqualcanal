@@ -142,6 +142,7 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:2px solid va
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background:#0b0e12 radial-gradient(120% 60% at 85% 0%,#2a2f38 0%,#0b0e12 55%) fixed}}
 :root[data-theme="dark"] body{background:#0b0e12 radial-gradient(120% 60% at 85% 0%,#2a2f38 0%,#0b0e12 55%) fixed}
 .it.clk{cursor:pointer;position:relative;margin-right:4px;margin-bottom:12px;transition:transform .08s;-webkit-tap-highlight-color:transparent}.it.clk::before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:-1;transform:translate(4px,4px);background:linear-gradient(135deg,transparent 30%,var(--sh) 100%);transition:opacity .08s;pointer-events:none}.it.clk:active{transform:translate(3px,3px)}.it.clk:active::before{opacity:0}:root{--sh:#8a978d}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sh:#4a5361}}:root[data-theme="dark"]{--sh:#4a5361}.chl{height:28px;width:auto;max-width:96px;object-fit:contain;vertical-align:middle;margin-left:6px;background:#0b0e12;border-radius:7px;padding:4px 7px;box-sizing:border-box}.tvl .chl:first-child{margin-left:0}.det{display:none;grid-area:auto;grid-column:1/-1;border-top:1px solid var(--line);margin-top:6px;padding-top:10px;text-align:left;cursor:default}.it.open .det{display:block}.dr{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-bottom:1px solid var(--line)}.dk{color:var(--muted)}.dv{font-weight:700;text-align:right}.dv .pg{color:var(--live)}.dbt{display:flex;gap:8px;margin-top:10px}.dbt button{flex:1;font:inherit;font-size:13px;font-weight:700;padding:9px 6px;border-radius:10px;background:var(--chip);color:var(--fg);border:1px solid var(--line);cursor:pointer}
+.blk{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}.blk.first{margin-top:2px;padding-top:0;border-top:0;margin-bottom:10px}.bh{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}.bh small{text-transform:none;letter-spacing:0;font-weight:600;font-size:11px}.pos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pc{display:flex;align-items:center;gap:10px;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-weight:700;font-size:13px;min-width:0}.pc img{width:22px;height:22px;object-fit:contain;flex:none}.pc .pn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pc .n{margin-left:auto;font-size:18px;color:var(--accent);font-variant-numeric:tabular-nums}.op{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;border:1px solid var(--line);border-radius:10px;overflow:hidden}.op th,.op td{padding:7px 10px;text-align:center;border-bottom:1px solid var(--line)}.op th{background:var(--chip);color:var(--muted);font-size:12px;font-weight:700}.op td:first-child,.op th:first-child{text-align:left;font-weight:700}.op tr:last-child td{border-bottom:0}.op td b{font-variant-numeric:tabular-nums;font-size:14px}.op td+td,.op th+th{border-left:1px solid var(--line)}.opn{font-size:11px;color:var(--muted);margin-top:6px}
 </style>
 </head>
 <body>
@@ -222,7 +223,7 @@ function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 function flag(code){if(!code)return null;const i=el('img');i.src=code.startsWith('logo-')?'escudos/'+code+'.png':'https://flagcdn.com/w40/'+code+'.png';i.alt='';i.loading='lazy';i.onerror=()=>i.remove();return i}
 
 /* ---------- escudos ---------- */
-let E={};
+let E={};let CT=[],TAB={};
 const ek=s=>norm(s).replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const badge=n=>{const e=E[ek(n)];return e&&e.url?e.url:null};
 function bimg(n){const u=badge(n);if(!u)return null;const i=el('img','bd');i.src=u;i.alt='';i.loading='lazy';i.onerror=()=>i.remove();return i}
@@ -381,11 +382,20 @@ const CHL={};
 const chBase=s=>{const m=String(s).match(/^(.*?)\s*\(\s*youtube\s*\)\s*$/i);return m?m[1].trim():String(s).trim()};
 const chKey=x=>pk(chBase(x)).replace(/^canal(?=.)/,'').replace(/brasil$/,'');
 function gameText(v,names){const L=[];L.push('⚽ '+(v.home&&v.away?v.home+' x '+v.away:v.title));const lg=[key(v),v.round].filter(Boolean).join(' · ');if(lg)L.push(lg);const t=v.scheduled||v.kick;if(t)L.push('🕓 '+ds(t)+(v.tbd?' · horário a definir':', '+tm(t)));if(names.length)L.push('📺 '+names.map(n=>chBase(n)).join(' · '));L.push('Veja onde assistir: '+location.origin+location.pathname);return L.join('\n')}
+function posTabela(v){
+if(!v.home||!v.away||v.home2||/femin|women|\bwsl\b/i.test((v.title||'')+' '+(v.league||'')+' '+(v.round||'')))return null;
+const L=TAB[v.league];if(!L||!L.length)return null;
+const f=n=>{const t=tk(n);let c=L.filter(r=>tk(r.n)===t||(r.c&&tk(r.c)===t));if(!c.length)c=L.filter(r=>sameTeam(n,r.n)||(r.c&&r.c.length>3&&sameTeam(n,r.c)));return c.length===1?c[0].p:null};
+const a=f(v.home),b=f(v.away);return a&&b?{home:a,away:b,total:L.length}:null}
+function numCanais(names){
+const rows=[],seen=new Set();
+(names||[]).forEach(n=>{const k=pk(String(n).replace(/\s*\(\s*youtube\s*\)\s*$/i,''));const c=(CT.canais||[]).find(x=>x.alias.includes(k));if(c&&!seen.has(c.nome)){seen.add(c.nome);rows.push(c)}});return rows}
 function detPanel(v,names){
 const d=el('div','det'),t0=v.kick||v.scheduled||gstart(v),tv=v.tv||{open:[],cable:[],stream:[]};
 const line=(k,val)=>{if(!val||(Array.isArray(val)&&!val.length))return;const r=el('div','dr');r.append(el('span','dk',k));const b=el('span','dv');if(Array.isArray(val))val.forEach((n,i)=>{if(i)b.append(', ');b.append(isPaid(n)?el('span','pg',n):document.createTextNode(n))});else b.append(val);r.append(b);d.append(r)};
-line('Campeonato',[key(v),v.round].filter(Boolean).join(' · '));
-if(t0)line('Data e hora',ds(t0)+' · '+(v.tbd?'horário a definir':tm(t0)));
+const ps=posTabela(v);
+if(ps){const b=el('div','blk first'),h=el('div','bh');h.append(el('span',null,'Na tabela'),el('small',null,key(v)));b.append(h);const g=el('div','pos');
+[[v.home,ps.home],[v.away,ps.away]].forEach(([n,p])=>{const c=el('div','pc'),i=bimg(n);if(i){i.removeAttribute('class');c.append(i)}c.append(el('span','pn',n),el('span','n',p+'º'));g.append(c)});b.append(g);d.append(b)}
 const tbd=[...tv.open,...tv.cable,...(tv.stream||[])].some(n=>/^a definir$/i.test(String(n).trim()));
 if(tbd)line('Transmissão',['A definir']);else{line('TV aberta',tv.open);line('TV fechada',tv.cable)}
 const sp=(tv.stream||[]).filter(isPaid),sf=(tv.stream||[]).filter(n=>!isPaid(n)&&!/^a definir$/i.test(String(n).trim()));
@@ -393,6 +403,11 @@ if(!tbd)line('Streaming pago',sp);
 const yt=(v.links&&v.links.length?v.links.map(l=>l.channel):(v.tvOnly?[]:[v.channel])).filter(Boolean);
 const fr=[];[...sf,...yt].forEach(n=>{if(!fr.some(x=>chKey(x)===chKey(n)))fr.push(n)});
 line('Grátis (YouTube e outros)',fr);
+const nc=numCanais(tv.cable);
+if(nc.length&&CT.canais){const b=el('div','blk'),h=el('div','bh');h.append(el('span',null,'Número do canal na TV por assinatura'),el('small',null,'confira na sua região'));b.append(h);
+const tb=el('table','op'),hr=tb.insertRow();['Canal','Sky','Claro','Vivo'].forEach(x=>{const th=document.createElement('th');th.textContent=x;hr.append(th)});
+let dv=false;nc.forEach(c=>{const r=tb.insertRow(),a=r.insertCell();a.textContent=c.nome;['sky','claro','vivo'].forEach(o=>{const td=r.insertCell(),val=c[o]||'';if(val){const bb=document.createElement('b');bb.textContent=val;td.append(bb);if(/\*$/.test(val))dv=true}else td.textContent='—'})});
+b.append(tb);if(dv)b.append(el('div','opn','* as fontes divergem; confirme na sua operadora.'));d.append(b)}
 const bt=el('div','dbt');
 const sh=el('button',null,'↗ Compartilhar');sh.type='button';
 sh.addEventListener('click',async e=>{e.stopPropagation();const text=gameText(v,names);try{if(navigator.share){await navigator.share({text})}else{await navigator.clipboard.writeText(text);sh.textContent='✓ Copiado';setTimeout(()=>sh.textContent='↗ Compartilhar',1800)}}catch(_){}});
@@ -466,6 +481,8 @@ let G=[];try{const gr=await fetch('data/grade.json?t='+Date.now(),{cache:'no-sto
 PAID=new Set([...((D.paidStreaming&&D.paidStreaming.length)?D.paidStreaming:[]),...PAID_DEFAULT].map(pk));
 D.items=mergeGrade(mergeLives(D.items),G);
 try{const er=await fetch('data/escudos.json?t='+Date.now(),{cache:'no-store'});if(er.ok)E=(await er.json()).escudos||{}}catch(e){}
+try{const cr=await fetch('data/canais-tv.json?t='+Date.now(),{cache:'no-store'});if(cr.ok)CT=await cr.json()}catch(e){}
+try{const tr=await fetch('data/tabelas.json?t='+Date.now(),{cache:'no-store'});if(tr.ok)TAB=(await tr.json()).ligas||{}}catch(e){}
 }catch(e){
 if(!D)$('meta').textContent='Aguardando a primeira atualização dos dados. Volte em alguns minutos.';
 return}

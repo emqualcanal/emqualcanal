@@ -1,0 +1,19 @@
+{
+  "atualizado": "2026-12-30",
+  "obs": "Numeração em HD. Pode variar por cidade e plano. Um * depois do número significa que as fontes divergem e vale confirmar na sua operadora. Faixas como 721–728 são os vários sinais do Premiere.",
+  "canais": [
+    { "nome": "ESPN",        "alias": ["espn", "espnhd"],          "sky": "595", "claro": "570", "vivo": "570*" },
+    { "nome": "ESPN 2",      "alias": ["espn2", "espn2hd"],        "sky": "596", "claro": "571", "vivo": "571*" },
+    { "nome": "ESPN 3",      "alias": ["espn3", "espn3hd"],        "sky": "597", "claro": "572", "vivo": "572*" },
+    { "nome": "ESPN 4",      "alias": ["espn4", "espn4hd"],        "sky": "598", "claro": "573", "vivo": "573*" },
+    { "nome": "ESPN 5",      "alias": ["espn5", "espn5hd"],        "sky": "599", "claro": "569", "vivo": "" },
+    { "nome": "ESPN 6",      "alias": ["espn6", "espn6hd"],        "sky": "600", "claro": "574", "vivo": "" },
+    { "nome": "SporTV",      "alias": ["sportv", "sportv1", "sportvhd"], "sky": "439", "claro": "539", "vivo": "539" },
+    { "nome": "SporTV 2",    "alias": ["sportv2"],                 "sky": "438", "claro": "538", "vivo": "538" },
+    { "nome": "SporTV 3",    "alias": ["sportv3"],                 "sky": "437", "claro": "537", "vivo": "537" },
+    { "nome": "Premiere",    "alias": ["premiere", "premierefc"],  "sky": "632–640", "claro": "721–728", "vivo": "721–728*" },
+    { "nome": "TNT Sports",  "alias": ["tnt", "tntsports", "tnthd"], "sky": "508", "claro": "651", "vivo": "648" },
+    { "nome": "Band Sports", "alias": ["bandsports", "bandsportshd"], "sky": "610", "claro": "575", "vivo": "575" },
+    { "nome": "X Sports",    "alias": ["xsports", "xsportsbrasil"], "sky": "416", "claro": "568", "vivo": "522" }
+  ]
+}

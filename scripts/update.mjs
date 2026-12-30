@@ -3,6 +3,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { filterReason, windowReason } from "./filter.mjs";
 import { classify } from "./leagues.mjs";
+import { buscarTabelas } from "./tabelas.mjs";
 import { loadGrade } from "./grade.mjs";
 import { buildEscudos } from "./escudos.mjs";
 
@@ -365,6 +366,16 @@ try {
   escData = await buildEscudos([...nm].map(([name, region]) => ({ name, region })), prevEsc, manual, { max: cfg.escudosPorExecucao ?? 20 });
 } catch (e) { escData.erros.push(String(e.message || e)); }
 await writeFile(`${OUT}/escudos.json`, JSON.stringify({ generatedAt, escudos: escData.escudos, erros: escData.erros }));
+try {
+  const ctv = JSON.parse(await readFile(new URL("../canais-tv.json", import.meta.url), "utf8"));
+  await writeFile(`${OUT}/canais-tv.json`, JSON.stringify(ctv));
+} catch (e) { console.log("  canais-tv: " + (e.message || e)); }
+try {
+  const tab = await buscarTabelas(await readPrev("tabelas.json"));
+  await writeFile(`${OUT}/tabelas.json`, JSON.stringify({ generatedAt, ligas: tab.ligas }));
+  console.log(tab.resumo);
+  tab.log.forEach((l) => console.log("  tabela: " + l));
+} catch (e) { console.log("  tabela: falhou (" + (e.message || e) + ")"); }
 await writeFile(`${OUT}/lives.json`, JSON.stringify({ generatedAt, quotaUsed: quota, paidStreaming: cfg.streamingPago || [], items }));
 await writeFile(`${OUT}/channels.json`, JSON.stringify(cache));
 await writeFile(`${OUT}/seen.json`, JSON.stringify(seen));
