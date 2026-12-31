@@ -261,15 +261,18 @@ const catOf=l=>{l=norm(l||'');return (/femini/.test(l)?'F':'M')+((l.match(/sub[-
 const catOk=(a,b)=>catOf(a)===catOf(b);
 const lev=(a,b)=>{const m=a.length,n=b.length,d=Array.from({length:m+1},(_,i)=>[i]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]};
 const preTeam=(a,b)=>{a=tk(a);b=tk(b);let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;return i>=5};
-const sameTeam=(a,b)=>{a=tk(a);b=tk(b);if(a.length<3||b.length<3)return false;if(a.includes(b)||b.includes(a))return true;const L=Math.min(a.length,b.length);return L>=5&&lev(a,b)<=(L>=9?2:1)};
+const stTag=s=>(String(s||'').match(/-([A-Z]{2})$/)||[])[1]||'';
+const tbase=s=>tk(String(s||'').replace(/-[A-Z]{2}$/,'').replace(/\s+(?:futebol clube|esporte clube|futebol)$/i,''));
+const sameTeam=(a,b)=>{const ta=stTag(a),tb=stTag(b);if(ta&&tb&&ta!==tb)return false;const ba=tbase(a);if(ba.length>=2&&ba===tbase(b))return true;a=tk(a);b=tk(b);if(a.length<3||b.length<3)return false;if(a.includes(b)||b.includes(a))return true;const L=Math.min(a.length,b.length);return L>=5&&lev(a,b)<=(L>=9?2:1)};
 function mergeGrade(items,G){
 const out=items.map(v=>({...v,tv:null})),used=new Set();
 (G||[]).forEach((g,i)=>{
 const t=Date.parse(g.start),tv={open:g.open||[],cable:g.cable||[],stream:g.stream||[]};
 let hit=false;
 out.forEach(v=>{if(hit||v.tvOnly)return;
-const vt=Date.parse(v.scheduled||v.started);if(g.tbd?dk(vt)!==dk(t):!(Math.abs(vt-t)<=3*36e5))return;
-const near=g.tbd||Math.abs(vt-t)<=45*6e4,cat=catOk(v.league,g.league),ok=(cat||near)&&(v.home&&v.away?((sameTeam(v.home,g.home)&&sameTeam(v.away,g.away))||(sameTeam(v.home,g.away)&&sameTeam(v.away,g.home))||(cat&&near&&((sameTeam(v.home,g.home)&&preTeam(v.away,g.away))||(sameTeam(v.away,g.away)&&preTeam(v.home,g.home))||(sameTeam(v.home,g.away)&&preTeam(v.away,g.home))||(sameTeam(v.away,g.home)&&preTeam(v.home,g.away))))):(sameTeam(v.title,g.home)&&sameTeam(v.title,g.away)));
+const vt=Date.parse(v.scheduled||v.started);const dt=Math.abs(vt-t);if(g.tbd?dk(vt)!==dk(t):dt>8*36e5)return;
+const near=g.tbd||dt<=45*6e4,cat=catOk(v.league,g.league);if(!g.tbd&&dt>3*36e5&&!(cat&&v.home&&v.away&&((sameTeam(v.home,g.home)&&sameTeam(v.away,g.away))||(sameTeam(v.home,g.away)&&sameTeam(v.away,g.home)))))return;
+const ok=(cat||near)&&(v.home&&v.away?((sameTeam(v.home,g.home)&&sameTeam(v.away,g.away))||(sameTeam(v.home,g.away)&&sameTeam(v.away,g.home))||(cat&&near&&((sameTeam(v.home,g.home)&&preTeam(v.away,g.away))||(sameTeam(v.away,g.away)&&preTeam(v.home,g.home))||(sameTeam(v.home,g.away)&&preTeam(v.away,g.home))||(sameTeam(v.away,g.home)&&preTeam(v.home,g.away))))):(sameTeam(v.title,g.home)&&sameTeam(v.title,g.away)));
 if(ok){const adopt=n=>{if(!/-[A-Z]{2}$/.test(n||''))return;if(v.home&&sameTeam(v.home,n))v.home=n;else if(v.away&&sameTeam(v.away,n))v.away=n};adopt(g.home);adopt(g.away);if(!cat&&g.league){v.league=g.league;v.region=g.region;v.flag=g.flag}if(!v.round&&g.round)v.round=g.round;if(cat&&g.league&&v.league&&g.league!==v.league&&g.league.startsWith(v.league)){v.league=g.league;v.region=g.region;v.flag=g.flag}if((!v.league||v.league==='Outros campeonatos')&&g.league&&g.league!=='Outros campeonatos'){v.league=g.league;v.region=g.region;v.flag=g.flag}{const o=v.scheduled||v.started;if(o&&!g.tbd&&Math.abs(Date.parse(o)-t)>20*6e4){v.opens=o;v.kick=g.start;if(v.state!=='live')v.scheduled=g.start}}v.tv=v.tv?{open:[...new Set([...v.tv.open,...tv.open])],cable:[...new Set([...v.tv.cable,...tv.cable])],stream:[...new Set([...v.tv.stream,...tv.stream])]}:tv;hit=true}});
 if(!hit)out.push({id:'tv-'+i,tvOnly:true,tbd:!!g.tbd,state:'scheduled',scheduled:g.start,home:g.home,away:g.away,round:g.round||null,title:g.home+' x '+g.away,league:g.league,region:g.region,flag:g.flag,channel:'Somente TV/streaming',tv})});
 return out}
