@@ -22,8 +22,8 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 # Sábado 02/01/2027
 02/01/2027;08:30;Campeonato Italiano;Cagliari;Genoa;;;Disney+;17ª rodada
 02/01/2027;09:30;Premier League;Brighton;Manchester United;;;Disney+;19ª rodada
+02/01/2027;09:30;La Liga 2;Eibar;Real Sociedad B;;;DAZN;
 02/01/2027;10:00;LaLiga;Rayo Vallecano;Atlético de Madrid;;;CazéTV;18ª rodada
-02/01/2027;10:30;Campeonato Saudita;Al Faisaly;Al Riyadh;;;A definir;17ª rodada
 02/01/2027;11:00;Campeonato Italiano;Fiorentina;Lazio;;;Disney+;17ª rodada
 02/01/2027;11:00;Campeonato Italiano;Torino;Venezia;;;Disney+;17ª rodada
 02/01/2027;11:55;Campeonato Saudita;Al Diriyah;Al Shabab;;;A definir;17ª rodada
@@ -33,12 +33,13 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 02/01/2027;12:00;Premier League;Nottingham Forest;Fulham;;;Disney+;19ª rodada
 02/01/2027;12:00;Premier League;Sunderland;Hull City;;;Disney+;19ª rodada
 02/01/2027;12:15;LaLiga;Levante;Valencia;;;CazéTV;18ª rodada
-02/01/2027;12:45;Copinha;América-SP;Athletic-MG;;;Paulistão (YouTube);1ª fase
+02/01/2027;08:45;Copinha;América-SP;Athletic-MG;;;Paulistão (YouTube);1ª fase
 02/01/2027;13:00;Campeonato Francês;Brest;Olympique de Marseille;;;A definir;15ª rodada
 02/01/2027;13:30;Campeonato Saudita;Al Qadsiah;Al Khaleej;;;A definir;17ª rodada
 02/01/2027;14:00;Campeonato Italiano;Roma;Frosinone;;;Disney+;17ª rodada
 02/01/2027;14:30;LaLiga;Real Sociedad;Osasuna;;;CazéTV;18ª rodada
 02/01/2027;14:30;Premier League;Bournemouth;Aston Villa;;;Disney+;19ª rodada
+02/01/2027;14:30;La Liga 2;Real Valladolid;Burgos;;;DAZN;
 02/01/2027;15:00;Copinha;Grêmio;Araucária-PR;;;Paulistão (YouTube);1ª fase
 02/01/2027;16:30;Campeonato Pernambucano;Sport;Decisão;;;A definir;1ª rodada
 02/01/2027;16:45;Campeonato Italiano;Monza;Milan;;;Disney+;17ª rodada
@@ -56,6 +57,7 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 03/01/2027;08:45;Copinha;Real Soccer-SP;Tirol-CE;;;Paulistão (YouTube);1ª fase
 03/01/2027;08:45;Copinha;União Mogi-SP;Barra-SC;;;Paulistão (YouTube);1ª fase
 03/01/2027;10:00;LaLiga;Villarreal;Sevilla;;;CazéTV;18ª rodada
+03/01/2027;10:00;La Liga 2;Córdoba;Andorra;;;DAZN;
 03/01/2027;11:00;Campeonato Francês;Le Mans;Lyon;;;A definir;15ª rodada
 03/01/2027;11:00;Campeonato Italiano;Como;Lecce;;;Disney+;17ª rodada
 03/01/2027;11:00;Campeonato Italiano;Udinese;Atalanta;;;Disney+;17ª rodada
@@ -64,7 +66,10 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 03/01/2027;11:00;Copinha;Vasco;Camaçariense-BA;Record;;;1ª fase
 03/01/2027;11:00;Premier League;Chelsea;Newcastle;;;Disney+;19ª rodada
 03/01/2027;12:15;LaLiga;Real Madrid;Getafe;;;CazéTV;18ª rodada
-03/01/2027;12:30;Liga Portugal;Moreirense;Académico de Viseu;;;Disney+;
+03/01/2027;12:15;La Liga 2;Cádiz;Albacete;;;DAZN;
+03/01/2027;14:30;La Liga 2;Las Palmas;Tenerife;;;DAZN;
+03/01/2027;14:30;La Liga 2;Real Oviedo;Castellón;;;DAZN;
+03/01/2027;14:30;La Liga 2;Mallorca;Sporting Gijón;;;DAZN;
 03/01/2027;15:00;Copinha;Comercial Tietê-SP;Macapá;;;Paulistão (YouTube);1ª fase
 03/01/2027;08:45;Copinha;José Bonifácio-SP;Olímpico-SE;;;Paulistão (YouTube);1ª fase
 03/01/2027;08:45;Copinha;Juventus-SP;Canaã-DF;;;Paulistão (YouTube);1ª fase
@@ -81,7 +86,7 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 03/01/2027;15:00;Copinha;Chapecoense;Bangu;;;Paulistão (YouTube);1ª fase
 03/01/2027;15:00;Copinha;Criciúma;EC São Bernardo;;;Paulistão (YouTube);1ª fase
 03/01/2027;15:00;Copinha;Cuiabá;Coimbra-MG;;;Paulistão (YouTube);1ª fase
-03/01/2027;15:00;Copinha;Náutico;Ituano;;;Paulistão (YouTube);1ª fase
+03/01/2027;17:15;Copinha;Náutico;Ituano;;;Paulistão (YouTube);1ª fase
 03/01/2027;15:00;Copinha;Referência-SP;Monte Roraima;;;Paulistão (YouTube);1ª fase
 03/01/2027;16:00;Campeonato Paranaense;Paraná;Paranavaí;;;FPF TV (YouTube);1ª rodada
 03/01/2027;16:00;Campeonato Pernambucano;Petrolina;Santa Cruz-PE;;;A definir;1ª rodada
@@ -95,8 +100,6 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 03/01/2027;17:00;LaLiga;Celta de Vigo;Deportivo La Coruña;;;CazéTV;18ª rodada
 03/01/2027;17:15;Copinha;América-RN;Sertãozinho;;;Paulistão (YouTube);1ª fase
 03/01/2027;17:15;Copinha;Grêmio Prudente;Rio Branco-ES;;;Paulistão (YouTube);1ª fase
-03/01/2027;17:30;Liga Portugal;Vitória de Guimarães;Rio Ave;;;Disney+;
-03/01/2027;17:45;Copinha;Olímpia-SP;Juventude Samas-MA;;;Paulistão (YouTube);1ª fase
 03/01/2027;18:15;Campeonato Pernambucano;Náutico;Central;;;A definir;1ª rodada
 03/01/2027;18:15;Copinha;Fortaleza;Mirassol;;;Paulistão (YouTube);1ª fase
 03/01/2027;18:15;Copinha;VOCEM-SP;Fluminense-PI;;;Paulistão (YouTube);1ª fase
@@ -107,7 +110,7 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 03/01/2027;20:30;Campeonato Pernambucano;Retrô-PE;Vitória-PE;;;A definir;1ª rodada
 03/01/2027;21:00;Copinha;Botafogo;Capivariano;;;CazéTV;1ª fase
 03/01/2027;21:15;Copinha;União São João;Porto Vitória-ES;;;Paulistão (YouTube);1ª fase
-03/01/2027;A definir;Campeonato Goiano;Anapolina;Agro;;;A definir;1ª rodada
+03/01/2027;17:00;Campeonato Goiano;Anapolina;Agro;;;A definir;1ª rodada
 # Segunda 04/01/2027
 04/01/2027;08:45;Copinha;Nacional-SP;Patriotas-PR;;;Paulistão (YouTube);1ª fase
 04/01/2027;11:00;Copinha;Sport;São Bernardo FC;;;Paulistão (YouTube);1ª fase
