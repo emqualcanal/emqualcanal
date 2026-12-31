@@ -44,7 +44,6 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 02/01/2027;16:45;Campeonato Italiano;Monza;Milan;;;Disney+;17ª rodada
 02/01/2027;17:00;Campeonato Francês;Lorient;Auxerre;;;A definir;15ª rodada
 02/01/2027;17:00;Campeonato Francês;Monaco;Nice;;;CazéTV;15ª rodada
-02/01/2027;17:00;Campeonato Francês;Paris FC;Le Havre;;;A definir;15ª rodada
 02/01/2027;17:00;Campeonato Francês;Toulouse;Angers;;;A definir;15ª rodada
 02/01/2027;17:00;Campeonato Francês;Troyes;Rennes;;;A definir;15ª rodada
 02/01/2027;17:00;LaLiga;Espanyol;Barcelona;;;CazéTV;18ª rodada
@@ -66,12 +65,13 @@ data;hora;campeonato;mandante;visitante;tv aberta;tv fechada;streaming;rodada
 03/01/2027;11:00;Premier League;Chelsea;Newcastle;;;Disney+;19ª rodada
 03/01/2027;12:15;LaLiga;Real Madrid;Getafe;;;CazéTV;18ª rodada
 03/01/2027;12:30;Liga Portugal;Moreirense;Académico de Viseu;;;Disney+;
-03/01/2027;12:45;Copinha;Comercial Tietê-SP;Macapá;;;Paulistão (YouTube);1ª fase
-03/01/2027;12:45;Copinha;José Bonifácio-SP;Olímpico-SE;;;Paulistão (YouTube);1ª fase
-03/01/2027;12:45;Copinha;Juventus-SP;Canaã-DF;;;Paulistão (YouTube);1ª fase
-03/01/2027;12:45;Copinha;Meia Noite-SP;CSE-AL;;;Paulistão (YouTube);1ª fase
-03/01/2027;12:45;Copinha;Paulinense-SP;São José-RS;;;Paulistão (YouTube);1ª fase
+03/01/2027;08:45;Copinha;Comercial Tietê-SP;Macapá;;;Paulistão (YouTube);1ª fase
+03/01/2027;08:45;Copinha;José Bonifácio-SP;Olímpico-SE;;;Paulistão (YouTube);1ª fase
+03/01/2027;08:45;Copinha;Juventus-SP;Canaã-DF;;;Paulistão (YouTube);1ª fase
+03/01/2027;08:45;Copinha;Meia Noite-SP;CSE-AL;;;Paulistão (YouTube);1ª fase
+03/01/2027;08:45;Copinha;Paulinense-SP;São José-RS;;;Paulistão (YouTube);1ª fase
 03/01/2027;13:15;Campeonato Francês;Lille;Strasbourg;;;A definir;15ª rodada
+03/01/2027;13:15;Campeonato Francês;Paris FC;Le Havre;;;A definir;15ª rodada
 03/01/2027;13:30;Premier League;Manchester City;Tottenham;;;Disney+;19ª rodada
 03/01/2027;14:00;Campeonato Italiano;Parma;Napoli;;;Disney+;17ª rodada
 03/01/2027;14:30;LaLiga;Málaga;Elche;;;CazéTV;18ª rodada
