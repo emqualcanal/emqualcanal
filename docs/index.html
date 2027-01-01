@@ -7,6 +7,11 @@
 <meta name="description" content="Em Qual Canal? O jogo vai passar em qual canal? Transmissões de futebol na TV aberta, na TV fechada, no streaming e no YouTube, atualizadas automaticamente.">
 <meta property="og:title" content="Em Qual Canal?">
 <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+try{if(localStorage.getItem('eqc-consent')==='granted')gtag('consent','update',{analytics_storage:'granted'})}catch(e){}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-TW79D9NV"></script>
+<script>gtag('js',new Date());</script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0e12">
 <meta name="mobile-web-app-capable" content="yes">
@@ -194,7 +199,7 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:2px solid va
 <ul>
 <li>Como funciona</li>
 <li><a href="mailto:emqualcanal@gmail.com">Contato — emqualcanal@gmail.com</a></li>
-<li>Política de privacidade</li>
+<li><a href="privacidade.html">Política de privacidade</a></li>
 </ul>
 </nav>
 </div>
@@ -375,7 +380,7 @@ if(!v.tvOnly)(v.links&&v.links.length?v.links.map(l=>l.channel):[v.channel]).for
 const side=el('div','right');
 if(names.length){const d=el('div','tvl');let prevTxt=false;names.forEach(n=>{const lf=CHL[kk(base(n))];if(lf){const im=el('img','chl');im.src='canais/'+lf+'.png';im.alt=n;im.title=n;im.loading='lazy';if(isPaid(n))im.classList.add('paid');d.append(im);prevTxt=false}else{if(prevTxt)d.append(', ');d.append(isPaid(n)?el('span','pg',n):document.createTextNode(n));prevTxt=true}});side.append(d)}
 if(!v.tvOnly){const ls=v.links&&v.links.length?v.links:[{id:v.id,channel:v.channel}];
-const lk=el('div','lks');ls.forEach(l=>{const a=el('a',null,'▶ '+(ls.length>1?'Assistir · '+l.channel:'Assistir'));a.href='https://www.youtube.com/watch?v='+encodeURIComponent(l.id);a.target='_blank';a.rel='noopener';lk.append(a)});lv.append(lk)}
+const lk=el('div','lks');ls.forEach(l=>{const a=el('a',null,'▶ '+(ls.length>1?'Assistir · '+l.channel:'Assistir'));a.href='https://www.youtube.com/watch?v='+encodeURIComponent(l.id);a.addEventListener('click',()=>ev('assistir',{canal:l.channel,jogo:v.home&&v.away?v.home+' x '+v.away:v.title}));a.target='_blank';a.rel='noopener';lk.append(a)});lv.append(lk)}
 if(side.childNodes.length)r.append(side);
 if(lv.childNodes.length)r.append(lv);
 r.append(detPanel(v,names));r.classList.add('clk');
@@ -413,9 +418,9 @@ let dv=false;nc.forEach(c=>{const r=tb.insertRow(),a=r.insertCell();a.textConten
 b.append(tb);if(dv)b.append(el('div','opn','* as fontes divergem; confirme na sua operadora.'));d.append(b)}
 const bt=el('div','dbt');
 const sh=el('button',null,'↗ Compartilhar');sh.type='button';
-sh.addEventListener('click',async e=>{e.stopPropagation();const text=gameText(v,names);try{if(navigator.share){await navigator.share({text})}else{await navigator.clipboard.writeText(text);sh.textContent='✓ Copiado';setTimeout(()=>sh.textContent='↗ Compartilhar',1800)}}catch(_){}});
+sh.addEventListener('click',async e=>{e.stopPropagation();ev('compartilhar',{jogo:v.home&&v.away?v.home+' x '+v.away:v.title,metodo:navigator.share?'nativo':'copiar'});const text=gameText(v,names);try{if(navigator.share){await navigator.share({text})}else{await navigator.clipboard.writeText(text);sh.textContent='✓ Copiado';setTimeout(()=>sh.textContent='↗ Compartilhar',1800)}}catch(_){}});
 const cal=el('button',null,'📅 Calendário');cal.type='button';
-cal.addEventListener('click',e=>{e.stopPropagation();const s=new Date(t0||Date.now()),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EQC//PT','BEGIN:VEVENT','UID:'+(v.id||Math.random())+'@emqualcanal','DTSTAMP:'+f(new Date()),...(v.tbd?['DTSTART;VALUE=DATE:'+dk(s).replace(/-/g,''),'DTEND;VALUE=DATE:'+dk(new Date(s.getTime()+864e5)).replace(/-/g,'')]:['DTSTART:'+f(s),'DTEND:'+f(new Date(s.getTime()+2*36e5))]),'SUMMARY:'+(v.home&&v.away?v.home+' x '+v.away:v.title),'DESCRIPTION:'+names.map(n=>chBase(n)).join(' / '),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='jogo.ics';document.body.append(a);a.click();a.remove()});
+cal.addEventListener('click',e=>{e.stopPropagation();ev('calendario',{jogo:v.home&&v.away?v.home+' x '+v.away:v.title});const s=new Date(t0||Date.now()),f=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EQC//PT','BEGIN:VEVENT','UID:'+(v.id||Math.random())+'@emqualcanal','DTSTAMP:'+f(new Date()),...(v.tbd?['DTSTART;VALUE=DATE:'+dk(s).replace(/-/g,''),'DTEND;VALUE=DATE:'+dk(new Date(s.getTime()+864e5)).replace(/-/g,'')]:['DTSTART:'+f(s),'DTEND:'+f(new Date(s.getTime()+2*36e5))]),'SUMMARY:'+(v.home&&v.away?v.home+' x '+v.away:v.title),'DESCRIPTION:'+names.map(n=>chBase(n)).join(' / '),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='jogo.ics';document.body.append(a);a.click();a.remove()});
 bt.append(sh,cal);d.append(bt);return d}
 function roundsText(list){
 if(!list.length||!list.every(v=>v.round))return{text:'',single:false};
@@ -511,6 +516,17 @@ function paintTheme(){const dark=effTheme()==='dark';$('theme').innerHTML=dark?S
 $('theme').addEventListener('click',()=>{const t=effTheme()==='dark'?'light':'dark';root.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}paintTheme()});
 load();setInterval(load,3e5);
 paintTheme();
+</script>
+<script>
+function ev(n,p){try{if(window.gtag)gtag('event',n,p)}catch(e){}}
+(function(){var k;try{k=localStorage.getItem('eqc-consent')}catch(e){return}if(k)return;
+var d=document.createElement('div');d.setAttribute('role','dialog');d.setAttribute('aria-label','Aviso de cookies');
+d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;z-index:9999;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 8px 28px rgba(0,0,0,.35);font-size:14px;line-height:1.45';
+d.innerHTML='<div style="margin-bottom:10px">Usamos cookies para medir o uso do site e melhorar a experiência. Veja a <a href="privacidade.html" style="color:var(--accent)">política de privacidade</a>.</div><div style="display:flex;gap:8px;justify-content:flex-end"></div>';
+function b(t,prim,fn){var x=document.createElement('button');x.type='button';x.textContent=t;x.style.cssText='font:inherit;font-weight:700;padding:9px 16px;border-radius:10px;cursor:pointer;border:1px solid var(--line);'+(prim?'background:var(--accent);color:var(--on);border-color:var(--accent)':'background:transparent;color:var(--fg)');x.onclick=fn;d.lastChild.appendChild(x)}
+function done(v){try{localStorage.setItem('eqc-consent',v)}catch(e){}if(v==='granted')gtag('consent','update',{analytics_storage:'granted'});d.remove()}
+b('Recusar',false,function(){done('denied')});b('Aceitar',true,function(){done('granted')});
+document.body.appendChild(d)})();
 </script>
 <script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
 </body>
